@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fichas: personajes y lugares — Manual de Corpustory</title>
+<meta name="description" content="Las fichas de personaje y de lugar en Corpustory: qué guardan, cómo se vinculan entre sí y con la cronología.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Materiales del proyecto</p>
+      <h1>Fichas: personajes y lugares</h1>
+      <p class="lead">Una ficha es un documento con nombre propio, más un resumen corto y unos cuantos vínculos. Sirve para tener a mano lo que hay que recordar de alguien o de algún sitio mientras escribís.</p>
+
+      <h2>Dos secciones, la misma herramienta</h2>
+      <p>En el árbol hay dos secciones separadas que guardan lo mismo por dentro: <strong>Personajes</strong> y <strong>Lugares</strong>. Es una separación para tu comodidad, no una diferencia técnica. Los botones dicen <span class="ui">Nuevo personaje</span> y <span class="ui">Nuevo lugar</span>.</p>
+
+      <h2>Qué tiene una ficha</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Parte</th><th>Para qué sirve</th></tr></thead>
+          <tbody>
+            <tr><td>Nombre</td><td>El título en el árbol. Si el personaje cambia de nombre a mitad de la novela, este es el que buscás.</td></tr>
+            <tr><td>Descripción</td><td>Una línea, la que aparece debajo del nombre en algunos lugares.</td></tr>
+            <tr><td>Sinopsis de la ficha</td><td>El resumen que se ve en el esquema y en los tableros. Es la parte que «se lee de un vistazo».</td></tr>
+            <tr><td>Etiquetas</td><td>Para agrupar: «protagonista», «familia», «Antagonista».</td></tr>
+            <tr><td>El documento</td><td>La ficha completa, un archivo <code>.md</code> con todo lo que quieras escribir.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Al hacer clic en una ficha del árbol se abre su documento. Ahí no hay campos fijos: es un documento como cualquier otro, así que conviene darle una forma propia y repetirla.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Truco</span>
+        <p>Una buena plantilla de personaje, escrita con títulos para que se lea rápido: <em>Aspecto</em>, <em>Historia</em>, <em>Qué quiere</em>, <em>Qué teme</em>, <em>Relaciones</em>, <em>Notas del autor</em>. Copiala en cada ficha nueva y el proyecto entero se vuelve predecible.</p>
+      </div>
+
+      <h2>Vínculos con otras fichas</h2>
+      <p>En el formulario de edición hay una sección <span class="ui">Vínculos con otras fichas</span>. Es la forma de decir «Ana es hermana de Bruno» sin escribir una novela en cada ficha.</p>
+      <p>Se elige la ficha con <span class="ui">Vincular</span> y el desplegable <span class="ui">Elegí una ficha</span>. Los vínculos son de ida y vuelta: si vinculás a Ana con Bruno, Bruno aparece vinculado con Ana. Cada vínculo tiene un botón <span class="ui">Quitar</span>.</p>
+      <p>Si todavía no hay ninguno, lo dice: «Todavía no está vinculada con otra ficha».</p>
+
+      <h2>La ficha y la cronología</h2>
+      <p>Una ficha puede pertenecer a una o varias cronologías. En el formulario hay una sección <span class="ui">Cronologías</span> con las que tiene el proyecto, y dos campos por cada una: <span class="ui">Inicio</span> y <span class="ui">Fin</span>.</p>
+      <p>Eso sirve para lo obvio: un personaje que nace y muere, una ciudad que existe entre dos fechas. Si la cronología no tiene escala definida, la ficha se marca igual pero sin fechas finas. La sección vacía dice: «Este proyecto todavía no tiene cronologías.»</p>
+      <p>Al editar, además aparece la sección <span class="ui">Eventos</span>: los eventos de la cronología que afectan a esta ficha. Se cargan desde el lado del evento (campo <span class="ui">Afecta a</span>); acá solo se ven.</p>
+
+      <h2>Crear, editar y eliminar</h2>
+      <div class="split two">
+        <div>
+          <h3>Crear</h3>
+          <p>El <span class="ui">+</span> de la sección abre el formulario con <span class="ui">Nuevo personaje</span> o <span class="ui">Nuevo lugar</span>. El campo <span class="ui">Contenido</span> permite empezar en blanco o traer un archivo que ya tengas.</p>
+        </div>
+        <div>
+          <h3>Editar</h3>
+          <p>La opción <span class="ui">Editar ficha</span> abre el mismo formulario con los datos actuales, más las secciones de cronologías, eventos y vínculos. El documento con el texto se abre desde la fila.</p>
+        </div>
+      </div>
+      <p><span class="ui">Eliminar</span> pregunta «¿Eliminar la ficha «nombre»?». El archivo <code>.md</code> queda en el disco y los vínculos con otras fichas se rompen.</p>
+
+      <h2>Cuando la ficha crece demasiado</h2>
+      <p>Si una ficha se vuelve un ensayo, hay dos caminos dentro de la misma aplicación:</p>
+      <ul>
+        <li><strong>Notas de investigación</strong>, si el material es externo (documentación, entrevistas, recortes). Se explica en <a href="09-notas-y-glosario.html">Notas y glosario</a>.</li>
+        <li><strong>Un tablero</strong>, si lo que necesitás es ver relaciones espaciales entre personajes. Se explica en <a href="12-tableros.html">Tableros</a>.</li>
+      </ul>
+      <p>Lo que no conviene es convertir el manuscrito en el lugar de las fichas: el texto que se exporta es el manuscrito, y una ficha de veinte páginas dentro del libro se publica.</p>
+
+      <h2>Imágenes en una ficha</h2>
+      <p>No hay un campo de retrato ni de mapa. Si querés una imagen, se inserta dentro del documento con <span class="ui">Insertar imagen</span>, como en cualquier otro texto, y queda copiada en la carpeta del proyecto.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="07-buscar-y-reemplazar.html"><span class="dir">Anterior</span>Buscar y reemplazar</a>
+      <a class="next" href="09-notas-y-glosario.html"><span class="dir">Siguiente</span>Notas y glosario</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esquema del proyecto — Manual de Corpustory</title>
+<meta name="description" content="La tabla del manuscrito completo en Corpustory: escenas, palabras, fuentes, etiquetas y avisos, en una sola vista.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Terminar y ajustar</p>
+      <h1>Esquema del proyecto</h1>
+      <p class="lead">Es el manuscrito entero en una sola tabla: capítulos y escenas, con sus palabras, sus etiquetas, sus fuentes y sus avisos. Sirve para ver el conjunto sin abrir nada.</p>
+
+      <h2>Cómo se abre</h2>
+      <p>Desde <span class="path"><span>Ver</span><span class="sep">›</span><span>Esquema del proyecto</span></span>. Aparece como una pestaña fija al final de la barra de pestañas, con el nombre <span class="ui">Esquema</span>.</p>
+      <p>Esa pestaña es especial: no se cierra con <span class="ui">Cerrar otras pestañas</span> y no se puede arrastrar a otro lugar. Su aspa dice <span class="ui">Cerrar Esquema</span> y devuelve la zona de trabajo al documento que estabas mirando.</p>
+
+      <h2>Qué muestra</h2>
+      <p>Una fila por capítulo, numerada, y debajo las escenas de cada capítulo, con sangría:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Columna</th><th>Qué contiene</th></tr></thead>
+          <tbody>
+            <tr><td>Escena</td><td>El nombre del capítulo o de la escena, con la sangría que dice a quién pertenece.</td></tr>
+            <tr><td>Palabras</td><td>La cuenta de cada documento. Una escena vacía dice <span class="ui">sin escribir</span>.</td></tr>
+            <tr><td>Fuentes</td><td>Cuántas fuentes bibliográficas distintas se citan ahí.</td></tr>
+            <tr><td>Etiquetas</td><td>Los puntos de color de las etiquetas, igual que en el árbol.</td></tr>
+            <tr><td>Avisos</td><td>Los avisos de bibliografía pendientes en ese documento.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>El pie resume el proyecto: <code>Total — 48 escenas · 12 capítulos</code>, con las palabras totales, las filas que citan fuentes y los avisos pendientes.</p>
+
+      <h2>Para qué se usa</h2>
+      <ul>
+        <li><strong>Encontrar el hueco.</strong> Buscar la escena que dice «sin escribir» y el capítulo con cuatrocientas palabras donde debería haber cuatro mil.</li>
+        <li><strong>Verificar el equilibrio.</strong> Comparar la longitud de los capítulos de un vistazo, en lugar de uno por uno.</li>
+        <li><strong>Revisar la bibliografía.</strong> Ver en qué escenas hay citas y en cuáles no. Combinado con los avisos, alcanza para una pasada de revisión.</li>
+        <li><strong>Ver las etiquetas en conjunto.</strong> Saber si un hilo argumental quedó repartido de forma despareja.</li>
+      </ul>
+
+      <h2>Qué se puede hacer desde acá</h2>
+      <p>Una sola cosa, y es la importante: <strong>hacer clic en una fila</strong> abre ese documento. La pestaña se abre a la izquierda del esquema, en segundo plano, y la vista sigue en el esquema para que puedas seguir mirando la tabla.</p>
+      <p>Si la fila es el capítulo de bibliografía, se abre la lista generada, no un documento editable.</p>
+
+      <h2>Qué no es</h2>
+      <p>El esquema es una vista, no una planilla:</p>
+      <ul>
+        <li>No se edita en la tabla: para cambiar un nombre o un texto, se abre el documento.</li>
+        <li>No ordena por columnas ni filtra.</li>
+        <li>No se pueden ocultar columnas.</li>
+        <li>No hay columna de estado: la estructura no se marca desde acá.</li>
+      </ul>
+      <p>Si el proyecto está vacío, el esquema lo dice: «Sin capítulos. Crea el primero desde el árbol del proyecto».</p>
+
+      <h2>Esquema contra tablero</h2>
+      <div class="split two">
+        <div>
+          <h3>Esquema</h3>
+          <p>Datos, orden y cantidades. Una vista de control para saber cómo está el manuscrito. No se toca: se lee.</p>
+        </div>
+        <div>
+          <h3>Tablero</h3>
+          <p>Fichas que se mueven, conexiones y notas. Una vista de pensamiento para probar estructuras que todavía no existen.</p>
+        </div>
+      </div>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="12-tableros.html"><span class="dir">Anterior</span>Tableros</a>
+      <a class="next" href="14-exportar.html"><span class="dir">Siguiente</span>Exportar</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

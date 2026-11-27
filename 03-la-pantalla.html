@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La pantalla — Manual de Corpustory</title>
+<meta name="description" content="Mapa de la ventana de Corpustory: barra superior, menús, barra lateral, pestañas, cabecera del documento, barra de estado y avisos.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Empezar</p>
+      <h1>La pantalla</h1>
+      <p class="lead">La ventana siempre tiene las mismas zonas, aunque cambie lo que muestran. Reconocerlas es la mitad del trabajo: sabés dónde mirar sin buscarlo.</p>
+
+      <h2>Mapa de la ventana</h2>
+      <div class="schematic" role="img" aria-label="Esquema de la ventana con sus seis zonas numeradas">
+        <div class="sch-bar">
+          <span class="sch-dots"><i></i><i></i><i></i></span>
+          <span style="margin-left: 6px;">☰ &nbsp; <strong>Corpustory</strong> · Mi novela</span>
+          <span style="margin-left: auto;">Archivo &nbsp; Editar &nbsp; Ver &nbsp; Apariencia &nbsp; Idioma &nbsp; Ayuda</span>
+          <span style="margin-left: 10px; border: 1px solid var(--line-2); border-radius: 999px; padding: 1px 7px;">Guardado</span>
+        </div>
+        <div class="sch-body">
+          <div class="sch-side">
+            <div class="sch-slot">Buscar en el proyecto…</div>
+            <div class="sch-line short"></div>
+            <div class="sch-line mid"></div>
+            <div class="sch-line"></div>
+            <div class="sch-line mid"></div>
+            <div class="sch-line short"></div>
+          </div>
+          <div class="sch-main">
+            <div class="sch-tabs">
+              <span class="sch-slot" style="padding: 3px 8px;">Capítulo 1 ×</span>
+              <span class="sch-slot" style="padding: 3px 8px;">Ana ×</span>
+              <span class="sch-slot" style="padding: 3px 8px;">Esquema</span>
+            </div>
+            <div class="sch-slot"><strong>Capítulo 1</strong> &nbsp; · &nbsp; ‹ › &nbsp; · &nbsp; Visual | Markdown</div>
+            <div class="sch-slot" style="font-size: 0.72rem;">Párrafo · B I S Código · Listas · Cita · Tabla · Insertar</div>
+            <div class="sch-line head"></div>
+            <div class="sch-line"></div>
+            <div class="sch-line mid"></div>
+            <div class="sch-line"></div>
+            <div class="sch-line short"></div>
+          </div>
+        </div>
+        <div class="sch-foot"><span>1.240 palabras · ≈ 6 min de lectura</span><span>Español · Markdown</span></div>
+      </div>
+      <figcaption>De arriba abajo: barra superior con menús y guardado; barra lateral; pestañas, cabecera y barra de formato del documento; barra de estado.</figcaption>
+
+      <h2>La barra superior</h2>
+      <p>Va de izquierda a derecha:</p>
+      <ul>
+        <li>El botón <strong>☰</strong> que muestra u oculta la barra lateral.</li>
+        <li>El nombre <strong>Corpustory</strong> y, al lado, el del proyecto abierto. Si ves un proyecto que no esperabas, ese es el problema.</li>
+        <li>Los seis menús: <strong>Archivo</strong>, <strong>Editar</strong>, <strong>Ver</strong>, <strong>Apariencia</strong>, <strong>Idioma</strong> y <strong>Ayuda</strong>.</li>
+        <li>El indicador de guardado: <span class="ui">Guardado</span> o <span class="ui">Sin guardar</span>, con un punto de color. Pasando el mouse por encima dice si hay cambios pendientes.</li>
+        <li>Un botón de <strong>instantáneas</strong>, que por ahora está desactivado y muestra «Instantáneas (próximamente)».</li>
+      </ul>
+
+      <h2>Los seis menús, uno por uno</h2>
+
+      <h3>Archivo</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Opción</th><th>Qué hace</th></tr></thead>
+          <tbody>
+            <tr><td>Nuevo proyecto</td><td>Abre la ventana de alta de proyecto.</td></tr>
+            <tr><td>Abrir proyecto</td><td>Selector de carpeta para abrir un proyecto existente.</td></tr>
+            <tr><td>Módulos del proyecto…</td><td>Casillas para mostrar u ocultar secciones del árbol. Deshabilitado si no hay proyecto.</td></tr>
+            <tr><td>Guardar</td><td>Escribe en el disco el documento abierto. Es lo mismo que <kbd>Ctrl</kbd> + <kbd>S</kbd>.</td></tr>
+            <tr><td>Exportar…</td><td>Abre la ventana de exportación (Word, EPUB, HTML, LaTeX, InDesign, OpenDocument).</td></tr>
+            <tr><td>Índice del documento</td><td>Arma el índice con los títulos del documento abierto y lo deja listo para copiar. Se habilita cuando hay un documento abierto.</td></tr>
+            <tr><td>Índice del proyecto</td><td>Lo mismo, pero con los títulos de todos los documentos del proyecto.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Los dos índices muestran cuántos encabezados encontraron (<span class="ui">12 encabezado(s)</span>), permiten <span class="ui">Copiar</span> el resultado y avisan si algún archivo no se pudo leer.</p>
+
+      <h3>Editar</h3>
+      <p>Tiene <span class="ui">Deshacer</span>, <span class="ui">Rehacer</span> y <span class="ui">Buscar y reemplazar…</span>. Los dos primeros están desactivados a propósito (dicen «Próximamente»): deshacer y rehacer funcionan dentro del editor, con <kbd>Ctrl</kbd> + <kbd>Z</kbd> y <kbd>Ctrl</kbd> + <kbd>Y</kbd>, y desde los botones de la barra de formato.</p>
+
+      <h3>Ver</h3>
+      <ul>
+        <li><span class="ui">Esquema del proyecto</span> — abre la tabla del manuscrito completo en una pestaña fija.</li>
+        <li><span class="ui">Modo sin distracciones</span> — deshabilitado, «Próximamente». Mientras tanto, ocultá la barra lateral.</li>
+        <li><span class="ui">Mostrar barra lateral</span> / <span class="ui">Ocultar barra lateral</span> — el mismo botón ☰ de arriba.</li>
+      </ul>
+
+      <h3>Apariencia</h3>
+      <p>Seis perfiles visuales, con una tilde en el activo: <strong>Claro</strong>, <strong>Oscuro</strong>, <strong>Sepia</strong>, <strong>Alto contraste</strong>, <strong>Nord</strong> y <strong>Sistema</strong>. Cada uno tiene una descripción; se explican en <a href="15-apariencia-e-idioma.html">Apariencia e idioma</a>.</p>
+
+      <h3>Idioma</h3>
+      <p><strong>Español</strong>, <strong>English</strong> o <strong>Deutsch</strong>. Cambia el idioma de la interfaz, no el de tu texto.</p>
+
+      <h3>Ayuda</h3>
+      <p><span class="ui">Atajos de teclado</span> y <span class="ui">Acerca de</span> están deshabilitados por ahora. Los atajos que funcionan están en <a href="16-atajos-de-teclado.html">Atajos de teclado</a>.</p>
+
+      <h2>La barra lateral</h2>
+      <p>Es la columna de la izquierda. Arriba tiene el buscador del proyecto; debajo, las secciones del proyecto con su contador. Se oculta con el botón ☰ o desde el menú Ver, y la aplicación recuerda cómo la dejaste.</p>
+      <p>Se explica completa en <a href="04-el-arbol.html">El árbol del proyecto</a>.</p>
+
+      <h2>La zona de trabajo</h2>
+      <p>Es todo el centro. Puede mostrar tres cosas:</p>
+      <ul>
+        <li><strong>Un documento</strong>, con sus pestañas arriba, su cabecera y su editor.</li>
+        <li><strong>Un tablero</strong>, cuando abrís uno desde la barra lateral.</li>
+        <li><strong>Una pantalla vacía</strong>, con el logo y el aviso de que no hay nada abierto.</li>
+      </ul>
+
+      <h3>Las pestañas</h3>
+      <p>Cada documento que abrís queda en una pestaña. La pestaña muestra el nombre; un punto indica <span class="ui">Cambios sin guardar</span>. A la derecha de cada pestaña hay una flechita con tres opciones: <span class="ui">Cerrar</span>, <span class="ui">Cerrar otras pestañas</span> y <span class="ui">Cerrar todas las pestañas</span>.</p>
+      <p>La última pestaña, la de <span class="ui">Esquema</span>, es especial: no se cierra con las demás y siempre está al final. Su aspa dice «Cerrar Esquema».</p>
+
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>Cerrar una pestaña con cambios sin guardar pregunta antes: «Este documento tiene cambios sin guardar. ¿Deseas cerrarlo y descartarlos?». Si aceptás, lo escrito desde el último guardado se pierde. Guardá antes de cerrar.</p>
+      </div>
+
+      <h3>La cabecera del documento</h3>
+      <p>Debajo de las pestañas, de izquierda a derecha:</p>
+      <ul>
+        <li>La ruta: <strong>Proyecto › sección</strong>.</li>
+        <li>Flechas <strong>‹</strong> y <strong>›</strong> para ir al documento anterior o siguiente. Al pasar el mouse dicen cuál es.</li>
+        <li>La etiqueta y, en escenas, el nombre del capítulo al que pertenece.</li>
+        <li>El selector de <strong>ancho de trabajo</strong>: <span class="ui">Amplio</span>, <span class="ui">Cómodo</span> o <span class="ui">Página</span>.</li>
+        <li>El conmutador <span class="ui">Visual</span> / <span class="ui">Markdown</span>.</li>
+      </ul>
+
+      <h3>La barra de estado</h3>
+      <p>Abajo del todo, en gris: las <strong>palabras</strong> del documento, los <strong>minutos de lectura</strong> estimados y, a la derecha, el idioma (<span class="ui">Español</span>) y el formato (<span class="ui">Markdown</span>). Si la bibliografía tiene avisos pendientes, aparece también un contador de <span class="ui">sin resolver</span>.</p>
+
+      <h2>Avisos: los mensajes de la aplicación</h2>
+      <p>Los errores y confirmaciones aparecen abajo a la derecha, apilados, como tarjetas flotantes. Cada una dice qué pasó, con la etiqueta <span class="ui">Listo</span> o <span class="ui">Error</span>, y se puede cerrar con su aspa.</p>
+      <ul>
+        <li>Las buenas noticias se van solas a los pocos segundos.</li>
+        <li>Los errores esperan a que los cierres. Cuando la operación se puede reintentar, traen el botón <span class="ui">Reintentar</span>.</li>
+        <li>Cuando el mensaje técnico sirve para pedir ayuda, traen <span class="ui">Copiar detalle</span>.</li>
+      </ul>
+      <p>Los avisos no bloquean: podés seguir escribiendo con un error en pantalla.</p>
+
+      <h2>Cuándo pregunta antes de hacer algo</h2>
+      <p>Tres situaciones muestran una ventana de confirmación, con la posibilidad de cancelar:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Situación</th><th>Qué pregunta</th></tr></thead>
+          <tbody>
+            <tr><td>Cerrar la ventana con cambios</td><td>«Hay cambios sin guardar. ¿Deseas cerrar y descartarlos?»</td></tr>
+            <tr><td>Dejar el proyecto o reemplazar trabajo</td><td>«Hay cambios sin guardar. ¿Deseas continuar y descartarlos?»</td></tr>
+            <tr><td>Cambiar el archivo de un documento con cambios</td><td>«Este documento tiene cambios sin guardar. ¿Deseas continuar? Los cambios se guardarán en el archivo que elijas.»</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Cancelar siempre es la opción segura: no se pierde nada y volvés donde estabas.</p>
+
+      <h2>El tamaño de la ventana</h2>
+      <p>Abre en 1200 × 800 píxeles, centrada, y no se puede achicar más de 800 × 600. Si trabajás en una pantalla chica, ocultá la barra lateral: el área de escritura se ensancha.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="02-tu-primer-proyecto.html"><span class="dir">Anterior</span>Tu primer proyecto</a>
+      <a class="next" href="04-el-arbol.html"><span class="dir">Siguiente</span>El árbol del proyecto</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

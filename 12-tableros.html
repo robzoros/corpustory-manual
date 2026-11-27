@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableros — Manual de Corpustory</title>
+<meta name="description" content="Los tableros de Corpustory: fichas del proyecto sobre un lienzo, notas adhesivas, agrupaciones y conexiones con etiqueta.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Materiales del proyecto</p>
+      <h1>Tableros</h1>
+      <p class="lead">Un tablero es un lienzo grande donde ponés las piezas del proyecto —escenas, personajes, lugares, notas— y las movés con el mouse hasta que la estructura se ve. Es la herramienta para pensar, no para escribir.</p>
+
+      <h2>Para qué sirve de verdad</h2>
+      <ul>
+        <li><strong>Ver la estructura.</strong> Todas las escenas de un acto, en orden, con su sinopsis.</li>
+        <li><strong>Probar un orden distinto.</strong> Mover las fichas antes de tocar el manuscrito.</li>
+        <li><strong>Mapear relaciones.</strong> Quién traiciona a quién, con una línea y una etiqueta que lo dice.</li>
+        <li><strong>Guardar dudas.</strong> Una nota adhesiva que dice «¿y si el final es en el faro?» no ensucia el manuscrito.</li>
+      </ul>
+      <p>Nada de lo que ponés en un tablero se exporta ni se publica. Es una vista de trabajo sobre tus datos.</p>
+
+      <h2>Crear un tablero</h2>
+      <p>El <span class="ui">+</span> de la sección Tableros se llama <span class="ui">Nuevo tablero</span>. Tiene dos campos:</p>
+      <ul>
+        <li><span class="ui">Nombre del tablero</span>: «Acto II», «Relaciones familiares».</li>
+        <li><span class="ui">Propósito (subtramas, relaciones…)</span>: una línea que aparece debajo del nombre y sirve para acordarte de por qué lo creaste.</li>
+      </ul>
+      <p>Si la sección está vacía: «Aún no hay tableros en este proyecto».</p>
+
+      <h2>Abrir y cerrar</h2>
+      <p>Se abre haciendo clic en su fila: el tablero ocupa la zona de trabajo, con su nombre y su propósito arriba. El aspa <span class="ui">×</span> lo cierra y vuelve al documento que estabas mirando.</p>
+      <p>Hay un tablero por vez. Al abrir un documento, el tablero se cierra; al abrir otro tablero, se cierra el anterior. La aplicación recuerda cuál fue el último de cada proyecto y en qué posición estaba el lienzo.</p>
+      <p>Si no abriste ninguno todavía, la zona de trabajo dice: «Selecciona o crea un tablero en el árbol del proyecto».</p>
+
+      <h2>Poner fichas en el lienzo</h2>
+      <p>No hay un menú de «agregar ficha». Se arrastra desde el árbol del proyecto y se suelta en el lienzo: mientras arrastrás, el tablero dice <span class="ui">Suelta para añadir la ficha al tablero</span>.</p>
+      <p>Se puede arrastrar cualquier cosa del árbol: <strong>escenas</strong>, <strong>capítulos</strong>, <strong>fichas</strong> de personaje y lugar, <strong>notas</strong>, <strong>términos</strong> del glosario y <strong>eventos</strong> de la cronología.</p>
+      <p>La misma ficha no se puede repetir en el mismo tablero: si la arrastrás dos veces, no pasa nada.</p>
+
+      <h3>Qué muestra una ficha</h3>
+      <ul>
+        <li>Su tipo (Escena, Capítulo, Ficha, Nota, Término, Evento) y su cantidad de palabras.</li>
+        <li>El título.</li>
+        <li>Sus etiquetas.</li>
+        <li>Su sinopsis, editable ahí mismo, cuando el zoom está cerca.</li>
+      </ul>
+      <p>Un <strong>doble clic</strong> abre el elemento: la escena se abre en su pestaña, la ficha en la suya. El <span class="ui">×</span> de la ficha solo la saca del tablero: el documento no se toca.</p>
+
+      <h2>Notas adhesivas</h2>
+      <p>El botón <span class="ui">+ Nota adhesiva</span> pone un papelito amarillo en el lienzo. Se escribe adentro, con el texto de ejemplo «¿Y si…?».</p>
+      <p>Cada nota se puede girar (<span class="ui">Girar la nota</span>) y cambiar de color entre cinco tonos (<span class="ui">Cambiar el color</span>). Se borra con su <span class="ui">×</span>.</p>
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>Una nota adhesiva no tiene documento detrás: vive solo en el tablero. Si la borrás, se va. Si lo que escribiste vale, pasalo a una nota de investigación.</p>
+      </div>
+
+      <h2>Agrupaciones</h2>
+      <p>Un rectángulo con nombre para encerrar un conjunto de fichas: «Acto I», «La familia», «Pendiente de decidir». Se crea con <span class="ui">+ Agrupación</span> y arranca llamándose <span class="ui">Agrupación</span>; se renombra con doble clic.</p>
+      <ul>
+        <li>Muestra cuántas fichas tiene: <code>6 fichas</code>.</li>
+        <li>Se agranda arrastrando su esquina (<span class="ui">Redimensionar</span>) y cambia de color con el mismo control que las notas.</li>
+        <li>Al mover la agrupación, sus fichas se mueven con ella, todas juntas.</li>
+        <li>Si sacás una ficha del rectángulo, deja de pertenecer al grupo.</li>
+        <li>Al borrar la agrupación lo avisa: <span class="ui">Eliminar la agrupación (las fichas se quedan)</span>.</li>
+      </ul>
+      <p>Para meter una ficha en un grupo, se la suelta dentro del rectángulo. Las agrupaciones no cambian nada en el manuscrito: son geografía del lienzo.</p>
+
+      <h2>Conexiones</h2>
+      <p>Para unir dos fichas, se arrastra desde el borde de una hasta la otra: el borde de la ficha tiene el asa <span class="ui">Arrastra hasta otra ficha para conectarlas</span>.</p>
+      <p>La conexión se dibuja como una línea con una etiqueta en el medio. Con doble clic en la etiqueta se escribe qué significa: «causa», «revela», «traiciona», «ocurre antes». Su <span class="ui">×</span> la elimina.</p>
+      <p>Una conexión sin etiqueta no dice nada: es la mitad del trabajo. Escribila.</p>
+
+      <h2>Mover la vista</h2>
+      <p>Los botones <span class="ui">−</span> y <span class="ui">+</span> alejan y acercan, con el porcentaje de zoom al lado. La rueda del mouse también hace zoom sobre el punto donde está el cursor, y arrastrando sobre el fondo vacío se desplaza el lienzo.</p>
+      <p>Si el lienzo se ve vacío y creés que perdiste todo: probá alejar. Es la causa más común.</p>
+
+      <h2>Renombrar y eliminar un tablero</h2>
+      <p>El menú de la fila tiene <span class="ui">Renombrar</span> y <span class="ui">Eliminar</span>. La confirmación es explícita: «Se elimina el tablero y todo lo colocado en él. Los documentos del proyecto no se tocan.»</p>
+      <p>Eso último es la tranquilidad importante: las fichas, las escenas y las notas siguen existiendo. Lo que se pierde son las posiciones, las conexiones, las agrupaciones y las notas adhesivas.</p>
+
+      <h2>Lo que un tablero no hace</h2>
+      <ul>
+        <li>No exporta a imagen ni a PDF.</li>
+        <li>No filtra por etiqueta.</li>
+        <li>No se sincroniza con el orden del manuscrito: mover una ficha acá no mueve la escena en el árbol.</li>
+        <li>No hay columnas tipo kanban ni plantillas: el lienzo es libre.</li>
+      </ul>
+      <p>Si necesitás una tabla ordenada del manuscrito, eso es el <a href="13-esquema.html">Esquema del proyecto</a>.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="11-bibliografia.html"><span class="dir">Anterior</span>Bibliografía y citas</a>
+      <a class="next" href="13-esquema.html"><span class="dir">Siguiente</span>Esquema del proyecto</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escribir — Manual de Corpustory</title>
+<meta name="description" content="El editor de Corpustory: guardar, vistas visual y Markdown, toda la barra de formato, imágenes, notas al pie, comentarios, tablas y enlaces.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">El día a día</p>
+      <h1>Escribir</h1>
+      <p class="lead">Para escribir, hacé clic en cualquier documento del árbol. Se abre en una pestaña y aparece el editor. Es la pantalla donde vas a pasar la mayor parte del tiempo, así que conviene conocerla entera.</p>
+
+      <h2>Lo primero: cuándo se guarda</h2>
+      <p>Esto no es un detalle menor, y es la única cosa de este manual que te va a doler si la olvidás.</p>
+      <p>Mientras escribís, cada tecla se guarda al instante en la <strong>memoria</strong> de la aplicación. Eso protege tu trabajo si cambiás de documento, si abrís una ficha y volvés, o si te distraés. Pero la memoria no es el disco: si cerrás la aplicación, eso se va.</p>
+      <p>Para que el texto quede en el archivo hay que guardar de verdad:</p>
+      <ul>
+        <li><kbd>Ctrl</kbd> + <kbd>S</kbd> (en macOS, <kbd>⌘</kbd> + <kbd>S</kbd>).</li>
+        <li>O <span class="path"><span>Archivo</span><span class="sep">›</span><span>Guardar</span></span>.</li>
+      </ul>
+      <p>El indicador de la barra superior dice en qué situación estás: <span class="ui">Guardado</span> cuando no hay nada pendiente, <span class="ui">Sin guardar</span> cuando escribiste y todavía no guardaste. Cada pestaña muestra además un punto cuando tiene cambios sin guardar.</p>
+
+      <div class="callout danger">
+        <span class="callout-title">Cuidado</span>
+        <p>La aplicación <strong>no guarda sola</strong> cada tanto. No hay autoguardado con temporizador. Guardá seguido: <kbd>Ctrl</kbd> + <kbd>S</kbd> después de cada tanda de trabajo, y siempre antes de cerrar.</p>
+      </div>
+
+      <p>Si el guardado falla, aparece el aviso <strong>No se pudo guardar el documento</strong> abajo a la derecha, con el botón <span class="ui">Reintentar</span>. El texto sigue en memoria: no lo perdiste, pero tampoco está en el disco. Reintentá, o copiá el texto antes de cerrar.</p>
+
+      <h3>Qué pasa cuando cerrás una pestaña</h3>
+      <p>Cerrar una pestaña con cambios sin guardar pregunta antes. Si aceptás descartarlos, lo escrito desde el último guardado se pierde y <em>no se puede recuperar</em>. Cerrar una pestaña descarta también la copia en memoria.</p>
+      <p>Cambiar de documento, en cambio, no pierde nada: al volver a abrirlo, encontrás exactamente lo que dejaste, guardado o no.</p>
+
+      <h2>Vista visual y vista Markdown</h2>
+      <p>Arriba a la derecha de la cabecera hay un conmutador de dos posiciones: <span class="ui">Visual</span> y <span class="ui">Markdown</span>.</p>
+      <div class="cards two">
+        <div class="card">
+          <span class="tag">Visual</span>
+          <h3>El texto formateado</h3>
+          <p>Muestra el documento como va a leerse: títulos grandes, negritas, listas con viñetas, imágenes. Es la vista para escribir.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Markdown</span>
+          <h3>Las marcas a la vista</h3>
+          <p>Muestra el archivo tal como se guarda, con sus marcas (<code>##</code> para un título, <code>**</code> para negrita). Es la vista para revisar y para arreglar cosas raras.</p>
+        </div>
+      </div>
+      <p>Las dos vistas editan el mismo documento. Podés cambiar de una a otra sin perder nada: incluso el cursor queda donde estaba. Cada documento recuerda en qué vista lo dejaste.</p>
+
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>Algunas tablas complejas se guardan como bloques de HTML para no deformarse al pasar de una vista a otra. Se ven bien y se exportan bien; si abrís la vista Markdown, las vas a ver con etiquetas. No es un error.</p>
+      </div>
+
+      <h2>La barra de formato, grupo por grupo</h2>
+      <p>Está arriba del texto, en la vista Visual. Los botones se agrupan por tarea, y cada grupo tiene su nombre visible: <strong>Estilo</strong>, <strong>Énfasis</strong>, <strong>Estructura</strong>, <strong>Insertar</strong>, <strong>Historial</strong> y <strong>Documento</strong>.</p>
+
+      <h3>Estilo</h3>
+      <p>Un desplegable, <span class="ui">Estilo de párrafo</span>, con siete opciones: <strong>Párrafo</strong> (texto normal) y <strong>Título 1</strong> a <strong>Título 6</strong>. Los títulos arman la estructura del documento: son los que después aparecen en el esquema, en los índices y en la tabla de contenido de la exportación. Un texto sin títulos se exporta como una sola masa.</p>
+
+      <h3>Énfasis</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Botón</th><th>Qué hace</th><th>Atajo</th></tr></thead>
+          <tbody>
+            <tr><td>Negrita</td><td>Resalta lo importante.</td><td><kbd>Ctrl</kbd>+<kbd>B</kbd></td></tr>
+            <tr><td>Cursiva</td><td>Títulos de obras, palabras en otro idioma, énfasis suave.</td><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td></tr>
+            <tr><td>Tachado</td><td>Texto tachado, para lo descartado sin borrar.</td><td>—</td></tr>
+            <tr><td>Código en línea</td><td>Fragmentos técnicos con tipografía de máquina.</td><td>—</td></tr>
+            <tr><td>Resaltar</td><td>Fondo amarillo de marcador (está en «Más énfasis»).</td><td>—</td></tr>
+            <tr><td>Subíndice / Superíndice</td><td>H<sub>2</sub>O, notas al cuadrado. En «Más énfasis».</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Estructura</h3>
+      <ul>
+        <li><strong>Lista con viñetas</strong>, <strong>Lista numerada</strong> y, en «Más estructura», <strong>Lista de tareas</strong> (con casillas que se pueden tildar).</li>
+        <li><strong>Cita en bloque</strong>: sangría de cita, para epígrafes y fragmentos citados.</li>
+        <li><strong>Bloque de código</strong>: recuadro con tipografía fija, en «Más estructura».</li>
+        <li><strong>Tabla</strong>: su botón abre un menú con <span class="ui">Insertar tabla (2×2)</span>, un submenú <strong>Fila</strong> (insertar arriba, insertar abajo, eliminar), un submenú <strong>Columna</strong> (insertar antes, insertar después, eliminar), <span class="ui">Fila de encabezado</span>, <span class="ui">Celda de encabezado</span> y <span class="ui">Eliminar tabla</span>.</li>
+      </ul>
+      <p>Algunos botones se deshabilitan cuando no tienen sentido, y el tooltip lo explica: «No disponible dentro de una lista», «No disponible en este bloque», «No disponible dentro de una tabla».</p>
+
+      <h3>Insertar</h3>
+      <p>Cada elemento se explica abajo, en <a href="#insertar-cosas">Insertar cosas en el texto</a>.</p>
+
+      <h3>Historial</h3>
+      <p><span class="ui">Deshacer</span> y <span class="ui">Rehacer</span>, con <kbd>Ctrl</kbd>+<kbd>Z</kbd>, <kbd>Ctrl</kbd>+<kbd>Y</kbd> y <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>. El historial es por documento y guarda unos 200 pasos: alcanza de sobra para deshacer una sesión de trabajo.</p>
+
+      <h3>Documento</h3>
+      <p>El botón <span class="ui">Instantáneas</span> está deshabilitado («Próximamente»). El historial de versiones todavía no existe.</p>
+
+      <h2 id="insertar-cosas">Insertar cosas en el texto</h2>
+
+      <h3>Aviso</h3>
+      <p>Un recuadro destacado con un rótulo, para advertencias y notas al margen dentro del texto. Se inserta en el lugar del cursor y se escribe adentro. En la vista Markdown se ve como una cita que empieza con <code>[!NOTE]</code>.</p>
+      <p>Hoy la aplicación inserta siempre el mismo tipo de aviso. Los otros tipos del formato existen, pero todavía no hay un botón para elegirlos.</p>
+
+      <h3>Salto de escena</h3>
+      <p>La línea horizontal que separa dos momentos dentro de un mismo documento. Si preferís separar en escenas distintas, cada escena es un archivo propio (ver <a href="06-capitulos-y-escenas.html">Capítulos y escenas</a>).</p>
+
+      <h3>Imagen</h3>
+      <p><span class="ui">Insertar imagen</span> abre el selector de archivos con el título <strong>Selecciona una imagen</strong> y acepta <code>png</code>, <code>jpg</code>, <code>jpeg</code>, <code>gif</code>, <code>webp</code> y <code>bmp</code>.</p>
+      <p>La imagen se <strong>copia dentro del proyecto</strong>, en una carpeta <code>assets/</code> junto al documento, y el texto guarda una referencia relativa. Esto tiene dos consecuencias buenas: el proyecto queda completo consigo mismo, y podés mover la carpeta de lugar sin romper las imágenes. Si elegís una imagen que ya está en esa carpeta, la reutiliza en vez de duplicarla.</p>
+      <p>Necesita un proyecto abierto: fuera de un proyecto, el aviso dice <strong>No se puede insertar la imagen</strong> y explica que hace falta un proyecto.</p>
+      <p>Si después movés o borrás el archivo de la imagen, en su lugar aparece el texto <strong>No se encuentra la imagen</strong> con la ruta. La imagen está perdida; el resto del documento no.</p>
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>El diálogo no pide texto alternativo. Si el documento va a publicarse en HTML, conviene escribirlo a mano en la vista Markdown, entre corchetes, para que quien no puede ver la imagen sepa qué es.</p>
+      </div>
+
+      <h3>Nota al pie</h3>
+      <p>Inserta la referencia en el cursor y la definición al final del documento. La numeración se calcula sola: busca el primer número libre, así que nunca repite dos veces el mismo. Se escribe la nota en la línea que se agrega al final.</p>
+
+      <h3>Comentario</h3>
+      <p>Pide el texto en una ventanita (<strong>Texto del comentario</strong>) y lo guarda en una marca invisible dentro del párrafo. En la vista visual se ve como un chip «Comentario: …».</p>
+      <p>Tres cosas que conviene saber:</p>
+      <ul>
+        <li>No hay una lista de comentarios ni una forma de marcarlos como resueltos: se leen donde están escritos.</li>
+        <li>No se exportan: son para vos, no para el lector.</li>
+        <li>No pueden contener dos guiones seguidos. Si los tienen, la aplicación avisa: «El comentario no puede contener «--» porque los comentarios Markdown no podrían interpretarse correctamente».</li>
+      </ul>
+
+      <h3>Enlace</h3>
+      <p>Con texto seleccionado, el botón abre un globo con <span class="ui">Dirección del enlace</span>. Acepta direcciones que empiezan con <code>http</code>, <code>https</code>, <code>mailto:</code> o <code>tel:</code>. Si escribís otra cosa, avisa «Introduce una URL válida» y no lo aplica. Los botones son <span class="ui">Aplicar</span> y <span class="ui">Quitar enlace</span>.</p>
+      <p>En la vista visual, <kbd>Ctrl</kbd> + <kbd>K</kbd> abre el mismo globo. Los enlaces no se abren con un clic: se abren desde el texto exportado.</p>
+
+      <h3>Cita bibliográfica</h3>
+      <p><span class="ui">Insertar cita</span> o <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>. En el texto aparece como un chip con la cita ya formateada; al hacer clic se puede editar. Se explica completo en <a href="11-bibliografia.html">Bibliografía y citas</a>.</p>
+
+      <h2>Ancho de trabajo</h2>
+      <p>En la cabecera, el selector <span class="ui">Ancho de trabajo</span> tiene tres valores:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo conviene</th></tr></thead>
+          <tbody>
+            <tr><td>Amplio</td><td>Aprovecha todo el ancho disponible.</td><td>Pantallas grandes, tablas anchas.</td></tr>
+            <tr><td>Cómodo</td><td>Equilibra espacio de trabajo y longitud de línea.</td><td>El uso normal.</td></tr>
+            <tr><td>Página</td><td>Imita el ancho de una página de lectura.</td><td>Revisar cómo se va a leer.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>La elección se recuerda entre sesiones y es la misma para todos los documentos.</p>
+
+      <h2>Lo que dice la barra de estado</h2>
+      <p>Abajo del documento: <strong>cantidad de palabras</strong>, <strong>minutos de lectura</strong> estimados (a un ritmo promedio de lectura), el idioma de la interfaz y el formato. La cuenta de palabras se actualiza mientras escribís y se usa también en el árbol y en el esquema.</p>
+      <p>Si la bibliografía tiene avisos pendientes, aparece un contador de <span class="ui">sin resolver</span> que funciona como recordatorio.</p>
+
+      <h2>Escribir en un archivo suelto</h2>
+      <p>Si abrís un archivo <code>.md</code> desde el explorador de archivos de tu sistema, Corpustory lo abre en un modo más simple: el nombre del archivo, un botón <span class="ui">Guardar</span>, un botón <span class="ui">Abrir proyecto</span> y el mismo editor con sus dos vistas.</p>
+      <p>En ese modo no hay árbol, ni fichas, ni etiquetas, ni buscador de proyecto. Si el archivo no es Markdown, la aplicación lo rechaza con el aviso «El archivo seleccionado no es un archivo Markdown (.md)».</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="04-el-arbol.html"><span class="dir">Anterior</span>El árbol del proyecto</a>
+      <a class="next" href="06-capitulos-y-escenas.html"><span class="dir">Siguiente</span>Capítulos y escenas</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

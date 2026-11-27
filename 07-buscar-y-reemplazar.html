@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscar y reemplazar — Manual de Corpustory</title>
+<meta name="description" content="Buscar en el documento, en las pestañas abiertas o en todo el proyecto, y reemplazar sin romper nada.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">El día a día</p>
+      <h1>Buscar y reemplazar</h1>
+      <p class="lead">Un solo panel sirve para tres búsquedas distintas: en el documento que estás leyendo, en las pestañas abiertas o en todo el proyecto. Cambia el alcance, no la herramienta.</p>
+
+      <h2>Cómo abrirlo</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Para buscar…</th><th>Atajo</th><th>Alcance con el que abre</th></tr></thead>
+          <tbody>
+            <tr><td>En el documento actual</td><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td><span class="ui">Documento actual</span></td></tr>
+            <tr><td>Y reemplazar en el documento</td><td><kbd>Ctrl</kbd>+<kbd>H</kbd></td><td><span class="ui">Documento actual</span></td></tr>
+            <tr><td>En las pestañas abiertas</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td><td><span class="ui">Pestañas abiertas</span></td></tr>
+            <tr><td>En todo el proyecto</td><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td><span class="ui">Todo el proyecto</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>También se abre desde <span class="path"><span>Editar</span><span class="sep">›</span><span>Buscar y reemplazar…</span></span>, desde el buscador de la barra lateral y con <kbd>Ctrl</kbd>+<kbd>K</kbd> desde cualquier punto.</p>
+
+      <h2>El panel</h2>
+      <p>Se llama <strong>Buscar y reemplazar</strong> y aparece debajo de la cabecera del documento.</p>
+      <ul>
+        <li><span class="ui">Buscar en</span>: el alcance. Tres opciones: <span class="ui">Documento actual</span>, <span class="ui">Pestañas abiertas</span> y <span class="ui">Todo el proyecto</span>.</li>
+        <li><span class="ui">Buscar</span>: la caja de texto, con el ejemplo «Texto a buscar». Busca mientras escribís; no hace falta presionar nada.</li>
+        <li>Flechas para ir a la coincidencia <strong>anterior</strong> y <strong>siguiente</strong>.</li>
+        <li>El contador: <span class="ui">1 coincidencia</span>, <span class="ui">7 coincidencias</span>, <span class="ui">Sin resultados</span> o la posición actual como <span class="ui">3 de 7</span>.</li>
+        <li>Dos casillas: <span class="ui">Distinguir mayúsculas y minúsculas</span> y <span class="ui">Solo palabras completas</span>.</li>
+        <li><span class="ui">Reemplazar con</span>: el texto nuevo, y los botones <span class="ui">Reemplazar</span> y <span class="ui">Reemplazar todo</span>.</li>
+        <li>Un aspa para <span class="ui">Cerrar la búsqueda</span>.</li>
+      </ul>
+
+      <h3>Las dos casillas, con ejemplo</h3>
+      <p>Buscando <code>luna</code> con «Distinguir mayúsculas y minúsculas» tildado, <em>luna</em> aparece y <em>Luna</em> no. Destildada, aparecen las dos.</p>
+      <p>Buscando <code>sol</code> con «Solo palabras completas», <em>sol</em> aparece y <em>solo</em>, <em>consolar</em> o <em>Soledad</em> no.</p>
+
+      <h2>Qué pasa cuando elegís una coincidencia</h2>
+      <p>Al hacer clic en un resultado, el texto se selecciona en la vista que tengas abierta y la pantalla se desplaza hasta ahí. El resultado muestra la línea (<code>L84</code>) y el fragmento con la palabra resaltada.</p>
+      <p>La selección se ve con el color de selección normal del texto. No hay un resaltado permanente de todas las coincidencias a la vez: se ve la que estás mirando.</p>
+
+      <h2>Reemplazar</h2>
+      <p>Con <span class="ui">Reemplazar</span> cambiás la coincidencia actual, una por una. Con <span class="ui">Reemplazar todo</span>, todas las de ese documento de una vez.</p>
+      <p>Después de reemplazar, el panel avisa cuántas cambió: «Se reemplazó 1 coincidencia», «Se reemplazaron 12 coincidencias» o «No hay ninguna coincidencia que reemplazar».</p>
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>Si mientras buscabas el documento cambió por otro motivo, la aplicación lo detecta y actualiza los resultados antes de mostrar una posición que ya no existe: «El documento cambió: se actualizaron los resultados de la búsqueda».</p>
+      </div>
+
+      <h2>Reemplazar en todo el proyecto</h2>
+      <p>El botón <span class="ui">Reemplazar en el proyecto…</span> abre una ventana aparte, con título <strong>Reemplazar en todo el proyecto</strong>. No reemplaza de inmediato: primero lee todos los documentos y muestra qué va a pasar.</p>
+      <ol class="steps">
+        <li>Mientras lee, dice <span class="ui">Leyendo los documentos…</span>.</li>
+        <li>Después resume: «Se reemplazará «viejo» por «nuevo»» y «12 coincidencia(s) en 5 documento(s)».</li>
+        <li>Si no hay nada que cambiar, lo dice: «Ningún documento cambia: las coincidencias ya no están».</li>
+        <li>Si hay documentos abiertos con cambios sin guardar, avisa que se van a guardar: «1 documento abierto se guardará con el texto que ves ahora».</li>
+        <li>Confirmás con <span class="ui">Reemplazar en el proyecto</span> o cerrás con <span class="ui">Cancelar</span>.</li>
+      </ol>
+
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>Reemplazar en todo el proyecto es la operación más peligrosa del programa después de eliminar: toca archivos que no estás mirando. Leé el resumen antes de confirmar, y tené una copia de la carpeta del proyecto si el cambio es grande. No hay deshacer global.</p>
+      </div>
+
+      <h2>Búsquedas truncadas</h2>
+      <p>Si un proyecto es enorme y hay cientos de coincidencias, la lista de resultados se corta y avisa «(lista truncada)». El reemplazo igual alcanza a todas: el corte es solo de la vista.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="06-capitulos-y-escenas.html"><span class="dir">Anterior</span>Capítulos y escenas</a>
+      <a class="next" href="08-fichas.html"><span class="dir">Siguiente</span>Fichas: personajes y lugares</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

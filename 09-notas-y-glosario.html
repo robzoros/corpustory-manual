@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notas y glosario — Manual de Corpustory</title>
+<meta name="description" content="Notas de investigación y glosario de términos en Corpustory: qué guarda cada uno y cómo se convierten en fuentes bibliográficas.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Materiales del proyecto</p>
+      <h1>Notas y glosario</h1>
+      <p class="lead">Son las dos secciones donde va todo lo que no es manuscrito ni ficha: la investigación suelta y las definiciones cortas que querés tener siempre a mano.</p>
+
+      <h2>Notas de investigación</h2>
+      <p>Una nota es un documento más: tiene nombre, etiquetas y un archivo <code>.md</code> donde escribís. La diferencia es dónde vive: en la sección <strong>Notas</strong>, separada del manuscrito, para que no se confunda con el libro.</p>
+      <p>Se crea con <span class="ui">Nueva nota</span>. El formulario es el de siempre. Si la sección está vacía, dice «Sin notas de investigación».</p>
+
+      <h3>Para qué sirven</h3>
+      <ul>
+        <li>Documentación de fondo: lo que leíste, lo que averiguaste, lo que te contaron.</li>
+        <li>Entrevistas y transcripciones.</li>
+        <li>Recortes de ideas que todavía no son escena.</li>
+        <li>Material de un tema que aparece en varios capítulos.</li>
+      </ul>
+      <p>Las notas no se exportan con el manuscrito: son material de trabajo, no parte del libro. Si algo de una nota tiene que llegar al lector, se escribe en el manuscrito.</p>
+
+      <h3>Convertir una nota en fuente</h3>
+      <p>Cuando una nota resulta ser una fuente citable —una entrevista, un documento, una página web—, su menú ofrece <span class="ui">Convertir en fuente</span>. Crea la fuente bibliográfica y la vincula con la nota, para saber de dónde salió.</p>
+      <p>Es el camino corto: no hace falta cargar la fuente a mano y después buscar la nota. Se explica en <a href="11-bibliografia.html">Bibliografía y citas</a>.</p>
+
+      <h3>Eliminar una nota</h3>
+      <p><span class="ui">Eliminar</span> pregunta «¿Eliminar la nota «nombre»?». El archivo queda en el disco y la fuente vinculada, si la había, sigue existiendo.</p>
+
+      <h2>Glosario</h2>
+      <p>Un término es un nombre y una definición: «Ley de la frontera: la norma que impide cruzar el río sin permiso». Nada más. Es la sección para el vocabulario propio, los nombres inventados y los conceptos que necesitás que signifiquen siempre lo mismo.</p>
+      <p>Se crea con <span class="ui">Nuevo término</span>. Si la sección está vacía: «Sin términos en el glosario».</p>
+
+      <h3>La definición vive adentro de la aplicación</h3>
+      <p>Esto distingue al glosario de todo lo demás: la definición <strong>no</strong> es un archivo. Se guarda dentro del proyecto, en la base de datos, y se escribe en el campo <span class="ui">Definición</span> del formulario.</p>
+      <p>Puede tener formato Markdown (negritas, listas, enlaces), pero no se abre como documento: se edita en el formulario.</p>
+
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>Al editar un término, la definición no aparece en el formulario: la aplicación avisa «La definición se edita en su propia pestaña». El término se abre como documento y ahí se corrige la definición.</p>
+      </div>
+
+      <h3>El documento asociado a un término</h3>
+      <p>Un término puede tener, además, un documento largo propio: la historia completa de un concepto, no la definición de dos líneas. Eso es opcional y se maneja desde el menú de la fila:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Opción</th><th>Qué hace</th></tr></thead>
+          <tbody>
+            <tr><td>Abrir documento asociado</td><td>Abre el documento largo en su propia pestaña. Aparece solo si el término tiene uno.</td></tr>
+            <tr><td>Asociar documento… / Cambiar archivo…</td><td>Elige el archivo <code>.md</code> que acompaña al término.</td></tr>
+            <tr><td>Desasociar documento</td><td>Quita el documento del término. El archivo no se borra del disco y la definición sigue existiendo.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>La pestaña del documento se llama como el término y es independiente de la definición: son dos textos distintos, no una copia uno del otro.</p>
+
+      <h3>Cuándo usar glosario y cuándo nota</h3>
+      <div class="split two">
+        <div>
+          <h3>Glosario</h3>
+          <p>Vocabulario que el lector podría necesitar, o que vos necesitás que no se te escape: nombres propios, términos técnicos, reglas del mundo. Definiciones cortas y estables.</p>
+        </div>
+        <div>
+          <h3>Notas</h3>
+          <p>Material de trabajo que crece, con fuentes, citas y dudas. Nada de eso se publica; todo eso te sirve mientras escribís.</p>
+        </div>
+      </div>
+
+      <h2>Las dos secciones en el árbol</h2>
+      <p>Cada fila muestra el nombre y sus etiquetas, igual que el resto del proyecto, y tiene el mismo menú de tres puntos con <span class="ui">Editar</span> y <span class="ui">Eliminar</span>. El orden se cambia arrastrando con el asa.</p>
+      <p>El buscador del proyecto (<kbd>Ctrl</kbd>+<kbd>K</kbd>) encuentra las dos cosas: el texto de las notas y el de las definiciones del glosario.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="08-fichas.html"><span class="dir">Anterior</span>Fichas: personajes y lugares</a>
+      <a class="next" href="10-cronologia.html"><span class="dir">Siguiente</span>Cronología</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

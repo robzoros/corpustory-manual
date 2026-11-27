@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glosario de términos — Manual de Corpustory</title>
+<meta name="description" content="Las palabras que usa Corpustory, explicadas en una línea: documento, Markdown, escala, localizador, snapshot y todo lo demás.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Terminar y ajustar</p>
+      <h1>Glosario de términos</h1>
+      <p class="lead">Las palabras que aparecen en la aplicación, en el manual y en los avisos, explicadas en una o dos líneas. Agrupadas por el lugar donde las vas a encontrar.</p>
+
+      <h2>El proyecto y sus archivos</h2>
+      <dl>
+        <dt>Proyecto</dt>
+        <dd>Una carpeta en tu computadora que reúne todos los materiales de una obra: textos, fichas, notas, cronología, bibliografía y el índice que los ordena. Un proyecto por obra.</dd>
+
+        <dt>Módulo</dt>
+        <dd>Una sección del proyecto que se puede activar o desactivar: Manuscrito, Tableros, Personajes, Lugares, Notas, Glosario, Cronología, Bibliografía. Apagarlo esconde su bloque; no borra nada.</dd>
+
+        <dt>Documento</dt>
+        <dd>Cualquier cosa que se abra en una pestaña y se pueda escribir: una escena, un capítulo con texto, una ficha, una nota, un término con documento, la bibliografía generada.</dd>
+
+        <dt>Markdown</dt>
+        <dd>La forma en que se guardan tus textos: texto común con unas pocas marcas para títulos, negritas y listas. Se lee sin programas especiales y no encierra nada en un formato propietario. Se abre con la extensión <code>.md</code>.</dd>
+
+        <dt>Borrador (copia en memoria)</dt>
+        <dd>Lo que escribiste y todavía no está en el disco. Vive mientras la pestaña esté abierta. Se pierde al cerrar la pestaña sin guardar.</dd>
+
+        <dt><code>project.db</code></dt>
+        <dd>El índice del proyecto: nombres, orden, vínculos y etiquetas. No guarda el texto de tus documentos, que vive en los archivos <code>.md</code>. Es el archivo que hace que una carpeta sea un proyecto.</dd>
+
+        <dt><code>assets/</code></dt>
+        <dd>La carpeta donde se copian las imágenes que insertás, para que el proyecto quede completo consigo mismo.</dd>
+
+        <dt>Instantánea</dt>
+        <dd>Una copia congelada de un documento en un momento del tiempo. En esta versión está anunciada como «próximamente» y todavía no funciona.</dd>
+      </dl>
+
+      <h2>El texto y el editor</h2>
+      <dl>
+        <dt>Vista visual</dt>
+        <dd>El documento con el formato aplicado: títulos grandes, negritas, listas. Es la vista para escribir.</dd>
+
+        <dt>Vista Markdown</dt>
+        <dd>El mismo documento, mostrado como se guarda, con sus marcas. Es la vista para revisar y corregir.</dd>
+
+        <dt>Aviso (callout)</dt>
+        <dd>Un recuadro destacado dentro del texto, con un rótulo, para advertencias y notas al margen. No confundir con los avisos de error de la aplicación, que son las tarjetas flotantes.</dd>
+
+        <dt>Salto de escena</dt>
+        <dd>Una línea horizontal que separa dos momentos dentro del mismo documento.</dd>
+
+        <dt>Comentario</dt>
+        <dd>Una nota invisible dentro del párrafo, para vos. No se exporta y se lee donde está escrito.</dd>
+
+        <dt>Nota al pie</dt>
+        <dd>Una aclaración numerada que va al final del documento, con su referencia en el texto. La numeración se calcula sola.</dd>
+
+        <dt>Ancho de trabajo</dt>
+        <dd>Cuánto ancho ocupa el texto en pantalla: <span class="ui">Amplio</span>, <span class="ui">Cómodo</span> o <span class="ui">Página</span>.</dd>
+
+        <dt>Pestaña</dt>
+        <dd>Cada documento abierto tiene la suya, arriba del área de trabajo. Cerrar una pestaña sin guardar descarta sus cambios en memoria.</dd>
+      </dl>
+
+      <h2>El manuscrito</h2>
+      <dl>
+        <dt>Capítulo</dt>
+        <dd>El nivel superior del manuscrito. Puede tener su propio texto o ser solo un agrupador.</dd>
+
+        <dt>Capítulo contenedor</dt>
+        <dd>Un capítulo sin archivo propio: no se escribe dentro, solo agrupa escenas. Se puede convertir en contenedor o revertir.</dd>
+
+        <dt>Escena / Sección</dt>
+        <dd>La unidad dentro de un capítulo. Se llama escena en una novela y sección en una tesis, un manual o un artículo. Siempre tiene su propio archivo.</dd>
+
+        <dt>Sinopsis</dt>
+        <dd>El resumen corto de una ficha o una escena. Es lo que se ve en el esquema y en los tableros, y lo que se puede editar sobre una ficha de tablero.</dd>
+
+        <dt>Esquema del proyecto</dt>
+        <dd>La tabla con todas las filas del manuscrito: palabras, fuentes, etiquetas y avisos. Una vista de control, no editable.</dd>
+      </dl>
+
+      <h2>Materiales</h2>
+      <dl>
+        <dt>Ficha</dt>
+        <dd>El documento de un personaje o de un lugar, con nombre, sinopsis, etiquetas y vínculos con otras fichas.</dd>
+
+        <dt>Vínculo</dt>
+        <dd>Una relación de ida y vuelta entre dos fichas («Ana es hermana de Bruno»). También se usa para unir una fuente con una nota, una ficha, un término o un evento.</dd>
+
+        <dt>Término (glosario)</dt>
+        <dd>Un nombre y una definición. La definición vive dentro de la aplicación, no en un archivo, y puede tener además un documento largo asociado.</dd>
+
+        <dt>Nota de investigación</dt>
+        <dd>Un documento de trabajo al margen del manuscrito: documentación, entrevistas, ideas. No se exporta con el libro.</dd>
+
+        <dt>Cronología</dt>
+        <dd>Una línea de tiempo con eventos y un calendario propio. Un proyecto puede tener varias.</dd>
+
+        <dt>Escala</dt>
+        <dd>El calendario de una cronología: una escalera de niveles (era, año, mes, día) con sus unidades y duraciones.</dd>
+
+        <dt>Hilo</dt>
+        <dd>Cada una de las cronologías que se muestran en paralelo en la vista de hilos de la cronología.</dd>
+
+        <dt>Correspondencia (relación)</dt>
+        <dd>El punto que equivale entre dos cronologías distintas. Permite verlas alineadas.</dd>
+
+        <dt>Tablero</dt>
+        <dd>Un lienzo libre donde se ponen fichas arrastradas del árbol, notas adhesivas, agrupaciones y conexiones con etiqueta. No se exporta.</dd>
+      </dl>
+
+      <h2>Bibliografía y citas</h2>
+      <dl>
+        <dt>Fuente</dt>
+        <dd>Un libro, artículo, página, entrevista o cualquier cosa citable, cargada una vez en la biblioteca del proyecto.</dd>
+
+        <dt>Cita</dt>
+        <dd>La marca dentro del texto que dice «acá se cita esta fuente». Se ve formateada según el estilo activo. Por dentro es una marca de Pandoc.</dd>
+
+        <dt>Clave de cita</dt>
+        <dd>El nombre corto de una fuente dentro del proyecto: <code>garcia2021</code>. Cambiarla actualiza sola las citas que la usaban.</dd>
+
+        <dt>Clave / localizador</dt>
+        <dd>La página o sección exacta de la fuente que se está citando: «p. 23».</dd>
+
+        <dt>Estilo de citación</dt>
+        <dd>La norma que decide cómo se escribe cada cita y cómo se ordena la lista: APA 7, Harvard, Chicago, MLA 9, IEEE, Vancouver, ISO 690 o formato simple.</dd>
+
+        <dt>Lista final</dt>
+        <dd>El capítulo de bibliografía, generado solo a partir de las fuentes citadas. No se escribe: se corrige editando las fuentes.</dd>
+
+        <dt>DOI / ISBN</dt>
+        <dd>Los números internacionales de un artículo o un libro. Sirven para completar los datos de una fuente automáticamente, con conexión a internet.</dd>
+
+        <dt>Aviso de bibliografía</dt>
+        <dd>Un recordatorio sobre la biblioteca: cita rota, fuente sin citar, campo faltante, posible duplicado. Se puede silenciar con «Es intencional».</dd>
+      </dl>
+
+      <h2>Exportar y sistema</h2>
+      <dl>
+        <dt>Exportar</dt>
+        <dd>Convertir el proyecto en un archivo para otro programa: <code>.docx</code>, <code>.odt</code>, <code>.epub</code>, <code>.html</code>, <code>.tex</code> o <code>.icml</code>.</dd>
+
+        <dt>Alcance</dt>
+        <dd>Qué parte del proyecto se exporta: todo, un capítulo, un capítulo con sus escenas, o solo el documento abierto.</dd>
+
+        <dt>Pandoc</dt>
+        <dd>El conversor que la aplicación usa por separado para generar los formatos de exportación. No está integrado al programa: se invoca como una herramienta externa.</dd>
+
+        <dt>Perfil de apariencia</dt>
+        <dd>Cómo se ve la aplicación: Claro, Oscuro, Sepia, Alto contraste, Nord o Sistema.</dd>
+
+        <dt>Aviso (tarjeta flotante)</dt>
+        <dd>El mensaje de la aplicación abajo a la derecha. Los de información se van solos; los de error esperan y ofrecen <span class="ui">Reintentar</span> cuando se puede.</dd>
+      </dl>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="17-problemas-frecuentes.html"><span class="dir">Anterior</span>Problemas frecuentes</a>
+      <a class="next" href="index.html"><span class="dir">Volver a la</span>Portada</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

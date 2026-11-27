@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibliografía y citas — Manual de Corpustory</title>
+<meta name="description" content="La biblioteca de fuentes de Corpustory: estilos de citación, tipos de fuente, citas en el texto, avisos y lista final generada.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Materiales del proyecto</p>
+      <h1>Bibliografía y citas</h1>
+      <p class="lead">La aplicación guarda las fuentes una sola vez y arma sola las citas, la lista final y el formato de cada una según el estilo que elijas. Vos escribís el texto; la sintaxis no la tocás.</p>
+
+      <h2>Las tres piezas</h2>
+      <div class="cards two">
+        <div class="card">
+          <span class="tag">Biblioteca</span>
+          <h3>Las fuentes</h3>
+          <p>Cada libro, artículo, página o entrevista que vas a citar. Se cargan una vez y se reutilizan.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Texto</span>
+          <h3>Las citas</h3>
+          <p>Marcas dentro del manuscrito que dicen «acá se cita esta fuente». Se insertan desde el editor.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Resultado</span>
+          <h3>La lista final</h3>
+          <p>El capítulo de bibliografía, generado a partir de las citas. No se escribe: se corrige editando las fuentes.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Reglas</span>
+          <h3>El estilo</h3>
+          <p>APA, Harvard, Chicago, MLA, IEEE, Vancouver… Decide cómo se escribe cada cita y cómo se ordena la lista.</p>
+        </div>
+      </div>
+
+      <h2>Ajustes de la biblioteca</h2>
+      <p>Arriba del panel de bibliografía hay cuatro ajustes. Cambian cómo se formatean todas las citas del proyecto.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ajuste</th><th>Opciones</th><th>Qué decide</th></tr></thead>
+          <tbody>
+            <tr><td>Perfil</td><td>Académico · General</td><td>El punto de partida de las reglas: más estricto para un trabajo académico, más flexible para un libro general.</td></tr>
+            <tr><td>Estilo de citación</td><td>APA 7 · Harvard · Chicago (autor-fecha) · MLA 9 · IEEE · Vancouver · Chicago (notas-bibliografía) · ISO 690 · Formato simple</td><td>Cómo se escribe cada cita en el texto y en la lista.</td></tr>
+            <tr><td>Lista final</td><td>Solo fuentes citadas · Citadas y consultadas</td><td>Qué fuentes entran en la lista: las que citaste, o también las que leíste sin citar.</td></tr>
+            <tr><td>Idioma del documento</td><td>Español · Inglés</td><td>Las palabras que la propia norma traduce: «y», «et al.», «p.» / «pp.».</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Hay además una casilla: <span class="ui">Incluir la bibliografía en el recuento de palabras</span>. Sirve para que el conteo del proyecto diga la verdad cuando la lista forma parte del documento entregado.</p>
+
+      <h3>Antes de guardar los ajustes</h3>
+      <p>Mientras no confirmes, la aplicación muestra una propuesta y lo dice: «Propuesta según la clase del proyecto; todavía no se ha guardado». El botón <span class="ui">Usar estos ajustes</span> la fija.</p>
+      <p>Si cambiás de familia de estilo (por ejemplo de APA 7 a IEEE), aparece una confirmación que compara <span class="ui">Estilo actual</span> y <span class="ui">Estilo nuevo</span>: <span class="ui">Aplicar estilo</span> o <span class="ui">Cancelar</span>. Es un cambio que toca todas las citas del proyecto, así que conviene decidirlo temprano.</p>
+
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>La aplicación aplica la norma de citación y sus reglas generales, no cada excepción de la norma ni las variantes de cada revista. Si tu institución pide algo muy particular, revisá la lista antes de entregar. Lo avisa también en el panel.</p>
+      </div>
+
+      <h2>Cargar una fuente</h2>
+      <p>El <span class="ui">+</span> de la sección Bibliografía se llama <span class="ui">Nueva fuente</span>. El formulario cambia según el tipo, pero casi siempre tiene estas partes:</p>
+
+      <h3>Los datos</h3>
+      <ul>
+        <li><span class="ui">Tipo de fuente</span>: Libro, Capítulo de libro, Artículo de revista, Tesis o trabajo académico, Página web, Informe, Otro, Artículo de prensa, Ponencia de congreso, Entrada de blog, Entrevista, Película o vídeo, Obra legal o normativa, Archivo o manuscrito.</li>
+        <li><span class="ui">Título</span>. Es lo único realmente imprescindible.</li>
+        <li><span class="ui">Autoría</span>: se agrega una persona con <span class="ui">Añadir autor</span> o una institución con <span class="ui">Añadir autoría literal</span>. Cada autor tiene su botón de quitar.</li>
+        <li><span class="ui">Año o fecha</span>, <span class="ui">Idioma</span>, <span class="ui">DOI</span>, <span class="ui">ISBN</span>, <span class="ui">URL</span>.</li>
+        <li><span class="ui">Campos de «tipo»</span>: los que ese tipo necesita (editorial, volumen, páginas, congreso, jurisdicción…). Cambian según el tipo elegido.</li>
+        <li><span class="ui">Notas propias</span>: para vos, no se citan.</li>
+      </ul>
+
+      <h3>La clave de cita</h3>
+      <p>Es el nombre corto que la aplicación usa por dentro: <code>garcia2021</code>. Se propone sola a partir del autor y el año (<span class="ui">Vista previa generada: garcia2021</span>) y se puede escribir a mano. Se permiten letras y números, sin acentos, espacios ni signos.</p>
+      <p>Si la cambiás, la aplicación avisa cuántas citas existentes se actualizaron: «La clave «garcia2021» se cambió por «garcia2022». Citas actualizadas: 7 en 3 documento(s)», o «Ninguna cita la usaba».</p>
+
+      <h3>Las dos vistas previas</h3>
+      <p>El formulario muestra cómo va a quedar: <span class="ui">Cita en el texto · APA 7</span> y <span class="ui">Referencia en la lista</span>. Ves el resultado antes de guardar, con el estilo activo.</p>
+      <p>Si falta algo que la norma necesita, avisa sin bloquear: «Faltan campos para «título»: Editorial, Año. Puedes guardar de todas formas.»</p>
+
+      <h3>Completar automáticamente</h3>
+      <p>Arriba del formulario hay un campo: <span class="ui">Completar desde un DOI, un ISBN o una dirección web</span>. Pegás el dato y elegís:</p>
+      <ul>
+        <li><span class="ui">Buscar en Crossref</span> para DOIs de artículos y libros académicos.</li>
+        <li><span class="ui">Buscar en Open Library</span> para ISBNs de libros.</li>
+        <li><span class="ui">Usar esta dirección</span> para una página web.</li>
+      </ul>
+      <p>Mientras consulta dice <span class="ui">Consultando…</span>. Esto <strong>usa internet</strong>: la aplicación envía el dato que pegaste al servicio correspondiente. Si no tenés conexión, cargá los campos a mano.</p>
+
+      <h2>Organizar la biblioteca</h2>
+      <p>Las filas muestran <code>Autor (año) · Título</code>, con <span class="ui">Autor desconocido</span> o <span class="ui">s. f.</span> cuando falta el dato, más sus etiquetas de color, un punto si la fuente tiene avisos y el número de citas.</p>
+
+      <h3>Colecciones</h3>
+      <p>Son carpetas dentro de la biblioteca: «marco teórico», «entrevistas», «fuentes primarias». Se crean escribiendo el nombre y pulsando <span class="ui">Crear</span>. Si no hay ninguna: «Aún no hay colecciones».</p>
+      <p>Eliminar una colección pide confirmación y lo aclara: «¿Eliminar esta colección? Las fuentes permanecerán en la biblioteca.»</p>
+
+      <h3>Adjuntos y vínculos</h3>
+      <p>Al editar una fuente aparecen dos partes más:</p>
+      <ul>
+        <li><span class="ui">Adjuntos</span>: el PDF o la fotocopia de la fuente, con <span class="ui">Añadir adjunto…</span> y <span class="ui">Desvincular</span>.</li>
+        <li><span class="ui">Vinculada con</span>: notas de investigación, fichas, términos del glosario y eventos de la cronología, con <span class="ui">Vincular</span> y <span class="ui">Quitar vínculo</span>.</li>
+      </ul>
+      <p>Además, cada fuente lista dónde se la cita, en la sección <span class="ui">Citada en</span>. Si no se la cita todavía: «Todavía no se cita en el manuscrito».</p>
+
+      <h2>Los avisos de la bibliografía</h2>
+      <p>La aplicación revisa la biblioteca y avisa cuando algo no cierra. Los grupos de avisos son:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Aviso</th><th>Qué detecta</th></tr></thead>
+          <tbody>
+            <tr><td>Citas rotas</td><td>Una cita en el texto que apunta a una fuente que ya no existe. El aviso lleva al documento.</td></tr>
+            <tr><td>Fuentes sin citar</td><td>Fuentes en la biblioteca que no se citan en ningún documento.</td></tr>
+            <tr><td>Campos faltantes</td><td>Datos que el estilo necesita y no están.</td></tr>
+            <tr><td>Posibles duplicados</td><td>Dos fuentes que parecen la misma obra.</td></tr>
+            <tr><td>Autores inconsistentes</td><td>El mismo autor escrito de dos maneras.</td></tr>
+            <tr><td>Citas sin localizador</td><td>Citas sin página o sección, cuando la norma lo pide.</td></tr>
+            <tr><td>Sin fecha de consulta</td><td>Páginas web citadas sin la fecha en que las consultaste.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Si no hay nada: «Sin avisos por ahora».</p>
+
+      <h3>Silenciar un aviso</h3>
+      <p>Cada aviso tiene el botón <span class="ui">Es intencional</span>. Lo silencia para siempre, solo para esa fuente y ese aviso. Es la forma de decir «ya lo sé, lo dejé así a propósito» sin que el recordatorio vuelva en cada sesión.</p>
+
+      <h2>Insertar una cita en el texto</h2>
+      <p>En el editor, con el cursor donde va la cita: <span class="ui">Insertar cita</span> o <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>. Se abre la ventana <strong>Insertar cita</strong>.</p>
+      <ol class="steps">
+        <li>Buscá la fuente con <span class="ui">Buscar fuentes</span>: por autor, título, año o clave. Si la biblioteca está vacía lo dice, y hay un botón <span class="ui">Crear fuente nueva</span> para no salir de ahí.</li>
+        <li>Para cada fuente elegida, ajustá <span class="ui">Modo</span>: <span class="ui">Entre paréntesis</span>, <span class="ui">Narrativa</span> (el autor como sujeto de la frase) o <span class="ui">Solo año</span>.</li>
+        <li>Completá <span class="ui">Localizador</span> (la página), <span class="ui">Prefijo</span> y <span class="ui">Sufijo</span> si hace falta.</li>
+        <li><span class="ui">Insertar cita</span>.</li>
+      </ol>
+      <p>En el texto aparece como un chip con la cita ya formateada: «(García, 2021, p. 23)». Al hacer clic se abre <strong>Editar cita</strong>, donde se cambia el modo, el localizador o la fuente, o se elige <span class="ui">Eliminar cita</span>.</p>
+      <p>Si la fuente de una cita desaparece, el chip queda marcado como <strong>cita rota</strong> y muestra el texto crudo. Se arregla editando la cita y eligiendo otra fuente, o restaurando la que faltaba.</p>
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>No se puede insertar una cita dentro de una celda de tabla que tiene varios párrafos: la aplicación lo impide con un aviso. Si necesitás citar ahí, dejá la celda en un solo párrafo.</p>
+      </div>
+
+      <h2>La lista final</h2>
+      <p>El capítulo de bibliografía aparece en el manuscrito cuando lo agregás con <span class="ui">Añadir bibliografía</span> (ver <a href="06-capitulos-y-escenas.html">Capítulos y escenas</a>). Se abre como un documento, pero se comporta distinto:</p>
+      <ul>
+        <li>Su contenido se genera solo, a partir de las fuentes citadas.</li>
+        <li>No se escribe encima: si algo está mal, se corrige en la fuente.</li>
+        <li>Su posición en el árbol decide dónde aparece en la exportación.</li>
+      </ul>
+      <p>Si todavía no hay nada que mostrar, el documento lo dice: «Todavía no hay fuentes citadas en el manuscrito» o «Elige un perfil y un estilo de citación en la biblioteca para ver la lista».</p>
+
+      <h2>El archivo espejo</h2>
+      <p>La biblioteca se copia sola a un archivo <code>sources.json</code> dentro de la carpeta del proyecto. Ese archivo no es la verdad: es una copia para que puedas llevarte tus datos a otro programa (Zotero, por ejemplo).</p>
+      <p>Si alguien edita ese archivo a mano, la aplicación lo detecta y avisa: «El archivo CSL del proyecto no coincide con la biblioteca; no se ha modificado ninguno de los dos». Se resuelve con <span class="ui">Regenerar el archivo</span>, que lo vuelve a escribir desde la biblioteca.</p>
+
+      <h2>Eliminar una fuente</h2>
+      <p>Pregunta con el dato que importa: «Se cita en 4 lugares. ¿Eliminar «título»?». Si aceptás, esas citas quedan rotas y hay que arreglarlas.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="10-cronologia.html"><span class="dir">Anterior</span>Cronología</a>
+      <a class="next" href="12-tableros.html"><span class="dir">Siguiente</span>Tableros</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

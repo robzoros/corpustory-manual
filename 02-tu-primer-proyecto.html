@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu primer proyecto — Manual de Corpustory</title>
+<meta name="description" content="Cómo crear un proyecto en Corpustory: nombre, clase, módulos y carpeta. Y cómo volver a abrirlo después.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Empezar</p>
+      <h1>Tu primer proyecto</h1>
+      <p class="lead">La primera pantalla de Corpustory, cuando todavía no hay nada abierto, tiene el logo, una frase y dos botones: <span class="ui">Nuevo proyecto</span> y <span class="ui">Abrir proyecto</span>. Todo empieza ahí.</p>
+
+      <h2>Abrir la aplicación por primera vez</h2>
+      <p>Si es la primera vez, verás esa pantalla de bienvenida y nada más. No hay asistentes, ni tutoriales, ni cuentas: la aplicación abre y espera.</p>
+      <p>Cuando ya hayas trabajado, al abrirla volverá sola al último proyecto, en el mismo lugar donde lo dejaste. Para cambiar de proyecto, el menú <span class="path"><span>Archivo</span><span class="sep">›</span><span>Abrir proyecto</span></span>.</p>
+
+      <h2>Crear un proyecto: la ventana «Nuevo proyecto»</h2>
+      <p>Se abre desde <span class="ui">Nuevo proyecto</span> en la pantalla inicial, o desde <span class="path"><span>Archivo</span><span class="sep">›</span><span>Nuevo proyecto</span></span>. Tiene cinco partes.</p>
+
+      <h3>Nombre y descripción</h3>
+      <p><span class="ui">Nombre</span> es el nombre que vas a ver en la barra superior y en el árbol. Puede llevar acentos y espacios: «La casa de las mareas» vale perfectamente.</p>
+      <p><span class="ui">Descripción (opcional)</span> es una línea para vos: de qué se trata, en qué etapa está. No aparece en el manuscrito ni en la exportación.</p>
+
+      <h3>Clase de proyecto</h3>
+      <p>La clase no es una etiqueta decorativa: cambia cómo se llama la sección principal del árbol, cómo se llaman las unidades dentro de un capítulo y qué perfil de bibliografía se propone.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Clase</th><th>Para qué sirve</th><th>La sección principal se llama</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Novela</td><td>Ficción larga</td><td>Manuscrito, con <strong>escenas</strong></td></tr>
+            <tr><td>Tesis</td><td>Trabajo académico largo</td><td>Tesis, con <strong>secciones</strong></td></tr>
+            <tr><td>Manual de juego</td><td>Manuales de juegos de mesa</td><td>Manual, con <strong>secciones</strong></td></tr>
+            <tr><td>Artículo científico</td><td>Publicación breve con bibliografía</td><td>Artículo, con <strong>secciones</strong></td></tr>
+            <tr><td>Ensayo</td><td>Texto de argumentación</td><td>Manuscrito, con <strong>secciones</strong></td></tr>
+            <tr><td>Campaña de rol / World Building</td><td>Materiales de un mundo o una campaña</td><td>Manuscrito, con <strong>escenas</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="font-size: 0.9rem;">La palabra «escena» o «sección» es la que vas a ver en los botones: <span class="ui">Nueva escena</span> o <span class="ui">Nueva sección</span>. Se elige sola según la clase.</p>
+
+      <h3>Módulos</h3>
+      <p>Cada módulo es una sección del árbol: <strong>Manuscrito</strong> (siempre activo, no se puede apagar), <strong>Tableros</strong>, <strong>Personajes</strong>, <strong>Lugares</strong>, <strong>Notas</strong>, <strong>Glosario</strong>, <strong>Cronología</strong> y <strong>Bibliografía</strong>.</p>
+      <p>Tildá los que vayas a usar. Si dudás, dejá todo activo: no molesta, y siempre podés apagar lo que no uses.</p>
+
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>Apagar un módulo solo esconde su bloque en el árbol. Su contenido no se borra y vuelve a aparecer cuando lo activás de nuevo. La aplicación lo dice con estas palabras: «Desactivar un módulo solo oculta su bloque: su contenido no se elimina y vuelve a aparecer si lo activás de nuevo».</p>
+      </div>
+
+      <h3>Dónde se guarda</h3>
+      <p><span class="ui">Carpeta</span> muestra <span class="ui">Sin seleccionar</span> hasta que elegís dónde crear el proyecto con <span class="ui">Elegir carpeta…</span>. Después aparece la pregunta <strong>¿Dónde quieres crear el proyecto?</strong> con dos respuestas:</p>
+      <ul>
+        <li><strong>En una subcarpeta</strong> — crea una carpeta nueva dentro de la elegida, con el nombre que escribas en <span class="ui">Nombre de la subcarpeta</span>. Es la opción recomendada: cada proyecto en su propia carpeta.</li>
+        <li><strong>En la carpeta elegida</strong> — usa esa carpeta tal cual. Conviene solo si la carpeta está vacía y es exclusiva del proyecto.</li>
+      </ul>
+      <p>El nombre de la subcarpeta se propone solo como <code>mi-novela.corpustory</code>. Podés cambiarlo, pero dejarlo así tiene una ventaja: a simple vista se ve que esa carpeta es un proyecto y no una carpeta cualquiera.</p>
+
+      <h3>Crear</h3>
+      <p>El botón <span class="ui">Crear proyecto</span> se pone en <span class="ui">Creando…</span> mientras trabaja. Si falta algo, no crea nada y avisa: «Escribe un nombre para el proyecto» o «Selecciona una carpeta donde se creará el proyecto».</p>
+      <p><span class="ui">Cancelar</span> cierra la ventana sin crear nada.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Truco</span>
+        <p>Guardá el proyecto en una carpeta que ya respalde: el escritorio, una carpeta de documentos que copiás, o una carpeta de nube. Como el proyecto entero es una carpeta, respaldarlo es copiarlo.</p>
+      </div>
+
+      <h2>Abrir un proyecto que ya existe</h2>
+      <p><span class="ui">Abrir proyecto</span> —en la pantalla inicial o en <span class="path"><span>Archivo</span><span class="sep">›</span><span>Abrir proyecto</span></span>— abre el selector de carpetas del sistema. Elegí la carpeta del proyecto (la que contiene <code>project.db</code>) y listo.</p>
+      <p>Si elegís una carpeta que no es un proyecto, la aplicación no la abre y muestra el aviso <strong>No se pudo abrir el proyecto</strong> abajo a la derecha.</p>
+
+      <h2>Cambiar los módulos después</h2>
+      <p>En cualquier momento: <span class="path"><span>Archivo</span><span class="sep">›</span><span>Módulos del proyecto…</span></span>. Es la misma lista de casillas del alta, con el mismo aviso de que apagar no borra. Al confirmar con <span class="ui">Guardar módulos</span> el árbol se rearma al instante; <span class="ui">Cancelar</span> no cambia nada.</p>
+
+      <h2>Qué mirar apenas el proyecto está creado</h2>
+      <ol class="steps">
+        <li>Arriba a la izquierda, el nombre del proyecto junto a «Corpustory». Si no coincide, abriste otro proyecto.</li>
+        <li>A la izquierda, el árbol con las secciones que tildaste. Si falta alguna, revisá <span class="path"><span>Archivo</span><span class="sep">›</span><span>Módulos del proyecto…</span></span>.</li>
+        <li>En el centro, un espacio vacío con un aviso. Todavía no hay nada para leer: el primer capítulo se crea desde el árbol.</li>
+      </ol>
+      <p>Y con eso ya estás listo para escribir. El siguiente capítulo explica la pantalla completa; el árbol del proyecto, la columna de la izquierda.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="01-antes-de-empezar.html"><span class="dir">Anterior</span>Antes de empezar</a>
+      <a class="next" href="03-la-pantalla.html"><span class="dir">Siguiente</span>La pantalla</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

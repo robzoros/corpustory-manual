@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulos y escenas — Manual de Corpustory</title>
+<meta name="description" content="Cómo se organiza el manuscrito en Corpustory: capítulos, capítulos contenedores, escenas o secciones, orden y archivos.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">El día a día</p>
+      <h1>Capítulos y escenas</h1>
+      <p class="lead">El manuscrito es una escalera de dos peldaños: capítulos arriba, escenas adentro. Los dos son documentos que se abren y se escriben igual; lo que cambia es cómo se ordenan.</p>
+
+      <h2>Dos niveles, y nada más</h2>
+      <p>No hay partes, ni tomos, ni actos dentro del manuscrito. Hay capítulos, y dentro de cada capítulo, unidades más chicas. Si necesitás agrupar de otra manera, se resuelve con etiquetas o con un tablero.</p>
+      <p>La unidad de adentro se llama distinto según la clase del proyecto:</p>
+      <ul>
+        <li><strong>Escena</strong> en una novela o en una campaña de rol.</li>
+        <li><strong>Sección</strong> en una tesis, un manual de juego, un artículo o un ensayo.</li>
+      </ul>
+      <p>Es la misma cosa con dos nombres. Los botones dirán <span class="ui">Nueva escena</span> o <span class="ui">Nueva sección</span> según corresponda, y este manual explica el caso de la novela.</p>
+
+      <h2>Crear un capítulo</h2>
+      <p>El <span class="ui">+</span> de la sección Manuscrito se llama <span class="ui">Nuevo capítulo</span>. El formulario pide lo de siempre —nombre, descripción, etiquetas— y además una decisión importante: <span class="ui">Contenido</span>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Opción</th><th>Qué significa</th></tr></thead>
+          <tbody>
+            <tr><td>Sin contenido</td><td>El capítulo es solo un agrupador: no tiene archivo propio, no se puede escribir dentro. Es lo que normalmente se elige para un capítulo de novela.</td></tr>
+            <tr><td>En blanco</td><td>Crea un archivo nuevo vacío para escribir directamente en el capítulo. Sirve para una tesis, donde el capítulo lleva el texto.</td></tr>
+            <tr><td>Desde un archivo…</td><td>Usa un archivo <code>.md</code> que ya tenés en tu computadora, sin tener que volver a escribirlo.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Al editar un capítulo, la ficha muestra una chapa que dice en qué situación está: <span class="ui">Con archivo vinculado</span> o <span class="ui">Sin contenido (capítulo contenedor)</span>.</p>
+
+      <h3>Convertir un capítulo en contenedor</h3>
+      <p>Si un capítulo tiene archivo propio y querés que pase a ser solo un agrupador, su menú ofrece <span class="ui">Convertir en contenedor</span>. Pregunta antes, y el botón de confirmación dice <span class="ui">Sí, convertir capítulo</span>.</p>
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>Antes de convertir, guardá el texto que haya adentro: el capítulo va a dejar de tener archivo propio. Si el texto era valioso, movelo a una escena o dejalo en un archivo aparte.</p>
+      </div>
+
+      <h2>Crear una escena</h2>
+      <p>Dentro de un capítulo, el botón <span class="ui">+ escenas</span> agrega una escena al final. La escena siempre tiene su propio archivo: es donde va el texto.</p>
+      <p>Un capítulo sin escenas muestra: «Este capítulo no tiene escenas». Un manuscrito sin nada muestra: «Sin capítulos. Crea el primero».</p>
+      <p>Si una escena te queda chica y preferís escribir un capítulo entero en un documento, hay tres formas: escribir en un capítulo con archivo, crear la escena y no pensar en ella como escena, o partir el capítulo en varias escenas. La estructura es flexible, pero conviene elegir una y sostenerla: el esquema y la exportación la respetan.</p>
+
+      <h2>El orden</h2>
+      <p>El orden del árbol es el orden del manuscrito. Se cambia arrastrando con el asa <span class="ui">⠿</span>:</p>
+      <ul>
+        <li>Arrastrá un capítulo arriba o abajo de otro para reordenar la obra.</li>
+        <li>Arrastrá una escena dentro de su capítulo para cambiar el orden de las escenas.</li>
+        <li>Arrastrá una escena sobre otro capítulo para moverla allí; se agrega al final.</li>
+      </ul>
+      <p>Mientras arrastrás, una línea muestra dónde va a caer. Para mover una escena con el menú, en lugar del mouse, está <span class="ui">Mover a capítulo…</span>.</p>
+      <p>El orden importa en tres lugares: la navegación con las flechas ‹ › de la cabecera, el esquema del proyecto y la exportación.</p>
+
+      <h2>Qué muestra cada fila</h2>
+      <div class="split two">
+        <div>
+          <h3>Un capítulo</h3>
+          <ul>
+            <li>Su nombre y sus etiquetas.</li>
+            <li>La cantidad de fuentes citadas en sus escenas: <code>3 fuente(s)</code>, si hay alguna.</li>
+            <li>La cantidad de palabras del capítulo completo.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Una escena</h3>
+          <ul>
+            <li>Su nombre y sus etiquetas.</li>
+            <li>Las fuentes que cita: <code>2 fuentes</code>.</li>
+            <li>Sus palabras.</li>
+          </ul>
+        </div>
+      </div>
+      <p>El contador de la sección Manuscrito resume el conjunto: <code>12 cap. · 48.320</code> significa doce capítulos y cuarenta y ocho mil trescientas veinte palabras.</p>
+
+      <h2>Cambiar el archivo de un documento</h2>
+      <p>Cuando un capítulo o una escena ya existe pero querés que use otro archivo, el menú tiene <span class="ui">Cambiar archivo</span> (o <span class="ui">Asociar documento</span> si todavía no tiene ninguno).</p>
+      <p>Si el documento tiene cambios sin guardar, la aplicación pregunta: «Este documento tiene cambios sin guardar. ¿Deseas continuar? Los cambios se guardarán en el archivo que elijas.» Cancelar es la opción segura.</p>
+      <p>Esto también sirve para recuperar un documento eliminado: creás el capítulo o la escena de nuevo y le asociás el <code>.md</code> que quedó en la carpeta.</p>
+
+      <h2>Eliminar capítulos y escenas</h2>
+      <p>El menú de cada fila tiene <span class="ui">Eliminar</span>, con confirmación por nombre. El archivo <code>.md</code> no se borra del disco. Lo que sí se va son los vínculos: las citas de bibliografía que estaban en ese documento dejan de contar, y los eventos de cronología que lo mencionaban pierden el enlace.</p>
+
+      <h2>La marca de estado</h2>
+      <p>La cabecera de un documento puede mostrar una marca de estado (por ejemplo, «borrador» o «revisado») y la fila del árbol puede mostrarla en el árbol. Hoy no hay ningún campo en la aplicación para escribirla: aparece solo si el dato existe por otra vía. En la práctica, no la vas a ver, y no hace falta que la busques.</p>
+
+      <h2>La bibliografía dentro del manuscrito</h2>
+      <p>Si el proyecto tiene bibliografía activa y todavía no generó su lista, al final de la lista de capítulos aparece el botón <span class="ui">Añadir bibliografía</span>. Crea un capítulo especial, con su propio nombre, que no tiene archivo: su contenido se genera solo a partir de las fuentes citadas.</p>
+      <p>Ese documento se abre como cualquier otro, pero no se escribe: se corrige editando las fuentes. Su posición en el árbol decide dónde aparece la lista en el libro exportado.</p>
+      <p>Los detalles están en <a href="11-bibliografia.html">Bibliografía y citas</a>.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="05-escribir.html"><span class="dir">Anterior</span>Escribir</a>
+      <a class="next" href="07-buscar-y-reemplazar.html"><span class="dir">Siguiente</span>Buscar y reemplazar</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

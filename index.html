@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de Corpustory</title>
+<meta name="description" content="Manual de uso de Corpustory para personas no técnicas: todas las opciones de la aplicación explicadas paso a paso.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Manual de uso</p>
+      <h1>Todo Corpustory, explicado sin tecnicismos</h1>
+      <p class="lead">Este manual recorre la aplicación completa: cada menú, cada botón, cada ventana. Está escrito para alguien que quiere escribir y organizar su trabajo, no para programadores. Si algo no está acá, es porque la aplicación tampoco lo tiene.</p>
+
+      <h2>Qué es Corpustory y para qué sirve</h2>
+      <p>Corpustory es un programa de escritorio para llevar proyectos de escritura largos: una novela, una tesis, un manual de juego de mesa. Su fuerza no es el texto en sí, sino la organización.</p>
+      <p>Todo el material del proyecto vive junto y a mano:</p>
+      <ul>
+        <li>El <strong>manuscrito</strong>, dividido en capítulos y escenas.</li>
+        <li>Las <strong>fichas</strong> de personajes y lugares.</li>
+        <li>Las <strong>notas</strong> de investigación y el <strong>glosario</strong> de términos.</li>
+        <li>La <strong>cronología</strong> de los hechos, con sus fechas y sus cruces.</li>
+        <li>La <strong>bibliografía</strong> con sus fuentes y sus citas.</li>
+        <li>Los <strong>tableros</strong>, para pensar con las piezas sobre la mesa.</li>
+      </ul>
+      <p>Y al final, la exportación: el manuscrito completo sale a Word, EPUB, PDF de lectura (HTML), LaTeX o InDesign, con índice y bibliografía incluidos.</p>
+
+      <h2>Tres cosas que conviene saber desde el primer día</h2>
+      <div class="cards two">
+        <div class="card">
+          <span class="tag">Guardar</span>
+          <h3>Guardar es tuyo</h3>
+          <p>La aplicación <strong>no guarda sola en el disco</strong>. Mientras escribís, tu texto queda en memoria y sobrevive a los cambios de documento, pero para que quede en un archivo hay que guardar: <kbd>Ctrl</kbd> + <kbd>S</kbd> o <span class="path"><span>Archivo</span><span class="sep">›</span><span>Guardar</span></span>.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Archivos</span>
+          <h3>Tus textos son archivos comunes</h3>
+          <p>Cada documento es un archivo de texto Markdown (<code>.md</code>). Se puede abrir con cualquier editor y se lee incluso sin Corpustory. Nadie te encierra adentro de un formato raro.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Copia de seguridad</span>
+          <h3>Todo vive en una carpeta</h3>
+          <p>El proyecto entero cabe en una carpeta. Copiarla a un pendrive es una copia de seguridad completa. Movida de lugar, se abre desde la nueva ubicación.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Sin internet</span>
+          <h3>Funciona sin conexión</h3>
+          <p>Escribir, organizar y exportar no necesita internet. Solo una cosa lo usa: completar los datos de una fuente bibliográfica a partir de su DOI, ISBN o dirección web.</p>
+        </div>
+      </div>
+
+      <h2>Cómo leer este manual</h2>
+      <p>Las palabras que aparecen enmarcadas así — <span class="ui">Guardado</span>, <span class="ui">Nuevo capítulo</span> — son exactamente las que vas a ver en la pantalla. Cuando el manual diga «el botón <span class="ui">+</span> de Manuscrito», buscá ese botón con ese nombre.</p>
+      <p>Las rutas de menú se muestran como una cadena: <span class="path"><span>Archivo</span><span class="sep">›</span><span>Exportar…</span></span> significa «abrí el menú Archivo y elegí Exportar».</p>
+      <p>Los recuadros con color avisan cosas que conviene no pasar por alto:</p>
+      <div class="callout tip">
+        <span class="callout-title">Truco</span>
+        <p>Un atajo o una forma más rápida de hacer lo mismo.</p>
+      </div>
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>Algo que puede hacerte perder trabajo o dar un resultado que no esperabas.</p>
+      </div>
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>Un detalle que aclara cómo funciona la aplicación por dentro, sin tecnicismos.</p>
+      </div>
+
+      <h2>Mapa del manual</h2>
+      <ol class="steps">
+        <li><a href="01-antes-de-empezar.html">Antes de empezar</a> — qué es un proyecto, qué necesitás para abrirlo y qué no hace falta saber.</li>
+        <li><a href="02-tu-primer-proyecto.html">Tu primer proyecto</a> — crear el proyecto, elegir su clase y sus módulos, entender la carpeta que se genera.</li>
+        <li><a href="03-la-pantalla.html">La pantalla</a> — las partes de la ventana, los seis menús, el indicador de guardado y los avisos.</li>
+        <li><a href="04-el-arbol.html">El árbol del proyecto</a> — la columna de la izquierda: crear, editar, ordenar, etiquetar y eliminar.</li>
+        <li><a href="05-escribir.html">Escribir</a> — pestañas, vista visual y vista Markdown, toda la barra de formato y qué hace cada botón.</li>
+        <li><a href="06-capitulos-y-escenas.html">Capítulos y escenas</a> — la estructura del manuscrito, los capítulos contenedores y el orden.</li>
+        <li><a href="07-buscar-y-reemplazar.html">Buscar y reemplazar</a> — buscar en un documento, en las pestañas abiertas o en todo el proyecto.</li>
+        <li><a href="08-fichas.html">Fichas: personajes y lugares</a> — qué guarda una ficha, cómo se vincula con otras y con la cronología.</li>
+        <li><a href="09-notas-y-glosario.html">Notas y glosario</a> — investigación suelta y términos con definición y documento propio.</li>
+        <li><a href="10-cronologia.html">Cronología</a> — escalas, eventos, hilos paralelos y cómo se relacionan dos cronologías.</li>
+        <li><a href="11-bibliografia.html">Bibliografía y citas</a> — fuentes, estilos de citación, avisos y la lista final generada.</li>
+        <li><a href="12-tableros.html">Tableros</a> — pensar el proyecto con fichas, notas adhesivas y conexiones.</li>
+        <li><a href="13-esquema.html">Esquema del proyecto</a> — la tabla que muestra el manuscrito completo de un vistazo.</li>
+        <li><a href="14-exportar.html">Exportar</a> — los seis formatos, las opciones y el alcance de cada exportación.</li>
+        <li><a href="15-apariencia-e-idioma.html">Apariencia e idioma</a> — seis perfiles visuales, tres idiomas y el ancho de trabajo.</li>
+        <li><a href="16-atajos-de-teclado.html">Atajos de teclado</a> — la lista completa, separada por dónde funciona cada uno.</li>
+        <li><a href="17-problemas-frecuentes.html">Problemas frecuentes</a> — qué hacer cuando algo no aparece, no guarda o no exporta.</li>
+        <li><a href="18-glosario.html">Glosario de términos</a> — las palabras que usa la aplicación, explicadas.</li>
+      </ol>
+
+      <h2>Lo que todavía no existe</h2>
+      <p>La aplicación muestra algunas opciones que todavía no están terminadas y que aparecen en gris o con la palabra «próximamente». Este manual las nombra donde corresponda, pero no las explica como si funcionaran:</p>
+      <ul>
+        <li>El historial de <strong>instantáneas</strong> de documentos.</li>
+        <li>Los comandos <span class="ui">Deshacer</span> y <span class="ui">Rehacer</span> del menú Editar (los del editor sí funcionan).</li>
+        <li>El <strong>modo sin distracciones</strong>.</li>
+        <li>Las ayudas <span class="ui">Atajos de teclado</span> y <span class="ui">Acerca de</span> del menú Ayuda.</li>
+      </ul>
+
+      <h2>Una advertencia honesta</h2>
+      <p>Este manual describe una versión concreta de la aplicación. Si dentro de un mes aparece un botón nuevo, el botón manda: la aplicación es la que dice la verdad, y este texto la acompaña.</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a class="next" href="01-antes-de-empezar.html"><span class="dir">Siguiente</span>Antes de empezar</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

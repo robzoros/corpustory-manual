@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cronología — Manual de Corpustory</title>
+<meta name="description" content="La cronología de Corpustory: escalas de niveles y unidades, eventos con fechas, hilos paralelos y correspondencias entre cronologías.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Materiales del proyecto</p>
+      <h1>Cronología</h1>
+      <p class="lead">Una cronología es una línea de tiempo con eventos. Sirve para una saga de novelas, para la historia de un mundo inventado o para ordenar los hechos de una tesis. Lo que la distingue es la <strong>escala</strong>: el calendario que usás para decir cuándo pasa cada cosa.</p>
+
+      <h2>Crear una cronología</h2>
+      <p>El <span class="ui">+</span> de la sección Cronología se llama <span class="ui">Nueva cronología</span> y pide una sola cosa: <span class="ui">Nombre de la cronología</span>. Si queda vacío, avisa «Escribe un nombre».</p>
+      <p>Podés tener varias en el mismo proyecto: la historia del mundo, la vida de un personaje, los hechos de la trama. Se cuenta cuántas hay y cuántos eventos suman: <code>2 cron. · 14</code>.</p>
+      <p>La fila de cada cronología muestra <span class="ui">Sin escala</span> o la cantidad de niveles (<code>3 niveles</code>), y al desplegarla aparecen sus eventos, cada uno con su fecha o con <span class="ui">Sin fecha</span>.</p>
+
+      <h2>La escala: cómo se cuenta el tiempo</h2>
+      <p>Se abre desde el menú de la fila: <span class="ui">Editar escala</span>. La ventana se llama <strong>Escala de «nombre»</strong>.</p>
+      <p>Una escala es una escalera de niveles, de arriba hacia abajo: por ejemplo <em>Era › Año › Mes › Día</em>, o <em>Ciclo › Estación › Semana</em>. Cada nivel tiene unidades, y cada unidad del nivel superior contiene una cantidad del nivel de abajo.</p>
+
+      <h3>Qué se define en cada nivel</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Campo</th><th>Qué significa</th></tr></thead>
+          <tbody>
+            <tr><td>Nivel n</td><td>El número del nivel en la escalera, contado desde arriba.</td></tr>
+            <tr><td>Tipo de unidad</td><td><span class="ui">Numerado</span> (1, 2, 3…), <span class="ui">Con nombre</span> (un nombre propio por unidad) o <span class="ui">Lista predefinida</span> (una lista cerrada que definís vos).</td></tr>
+            <tr><td>Numeración</td><td><span class="ui">Reinicia en cada unidad superior</span> (el 1 vuelve a empezar en cada era) o <span class="ui">Continúa desde el inicio</span> (los números no se reinician nunca).</td></tr>
+            <tr><td>Unidades del nivel inferior por unidad</td><td>Cuántas unidades del nivel de abajo entran en una de este nivel. Si un año tiene doce meses, acá va 12.</td></tr>
+            <tr><td>Duración</td><td>Cuánto dura una unidad, en la unidad del nivel inferior.</td></tr>
+            <tr><td>Duración en «nivel superior»</td><td>La misma duración expresada más arriba. Dejarla vacía significa <span class="ui">Abierta</span>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Los botones <span class="ui">+ Nivel</span> y <span class="ui">+ Unidad</span> agregan, y las flechas suben y bajan cada pieza. <span class="ui">Eliminar nivel</span> y <span class="ui">Eliminar unidad</span> borran, preguntando con el nombre: <span class="ui">Quitar «nombre» y lo que sigue</span>.</p>
+      <p>Al guardar con <span class="ui">Guardar escala</span>, la aplicación valida: «Cada nivel necesita un nombre», «Cada unidad necesita un nombre», «Cada nivel numerado necesita cuántas unidades del nivel inferior contiene».</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Truco</span>
+        <p>Empezá con dos niveles y crecé cuando haga falta. Una escala de dos niveles (<em>Año › Mes</em>) cubre casi todo; los niveles extra se agregan cuando la historia se mueve también en siglos o en horas.</p>
+      </div>
+
+      <h2>Los eventos</h2>
+      <p>El botón <span class="ui">+ Evento</span> de la cronología agrega uno. El formulario tiene:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Campo</th><th>Qué es</th></tr></thead>
+          <tbody>
+            <tr><td>Título</td><td>El nombre del hecho: «La caída del puente».</td></tr>
+            <tr><td>Fecha</td><td>Texto libre, para un evento antiguo o de fecha imprecisa: «antes de la fundación».</td></tr>
+            <tr><td>Inicio</td><td>La fecha concreta en la escala, elegida con el selector.</td></tr>
+            <tr><td>Fin (opcional)</td><td>Si el evento es un intervalo y no un instante.</td></tr>
+            <tr><td>Descripción</td><td>Qué pasó, en una línea o dos.</td></tr>
+            <tr><td>Sinopsis de la ficha</td><td>El resumen que se usa cuando el evento aparece en fichas y tableros.</td></tr>
+            <tr><td>Afecta a</td><td>Personajes y lugares que participan del evento. Se eligen de las fichas del proyecto; los capítulos y escenas también se pueden enlazar.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>El selector de fecha</h3>
+      <p>Se arma con la escala de la cronología: elegís nivel por nivel. Los botones <span class="ui">Aproximada</span> marcan una fecha dudosa y <span class="ui">Sin fecha</span> la borra. Se agrega con <span class="ui">Añadir fecha</span>.</p>
+      <p>Si la cronología todavía no tiene escala, el selector lo dice: «Esta cronología todavía no tiene una escala definida». En ese caso se puede escribir la fecha como texto libre y dejar la fecha fina para más adelante.</p>
+
+      <h3>Editar y eliminar eventos</h3>
+      <p>El menú de cada evento tiene <span class="ui">Editar</span> y <span class="ui">Eliminar</span>. Los eventos también se reordenan arrastrando. Si una cronología no tiene eventos: «Sin eventos en «nombre»».</p>
+
+      <h2>Ver la cronología</h2>
+      <p>Al hacer clic en una cronología se abre en la zona de trabajo, con la ruta <strong>Cronología › nombre</strong> y dos formas de mirarla, en <span class="ui">Modo de visualización</span>:</p>
+
+      <h3>Hilos</h3>
+      <p>Una columna por cada cronología alineada. Los eventos aparecen como tarjetas sobre la línea del tiempo, con su fecha, su descripción y si son <span class="ui">Instante</span> o <span class="ui">Intervalo</span>. Las filas se agrupan con <span class="ui">Filas por</span>, que toma los niveles de la escala.</p>
+      <p>El pie dice cuántos hilos hay y recuerda que se puede desplazar horizontalmente para ver los demás. Si no hay eventos: «No hay eventos en estas cronologías todavía».</p>
+
+      <h3>Registro</h3>
+      <p>Una tabla ordenada cronológicamente, con las columnas <span class="ui">Fecha</span>, <span class="ui">Evento</span>, <span class="ui">Descripción</span>, <span class="ui">Hilo</span> y <span class="ui">Ubicación</span>. Arriba dice cuántos eventos hay: <code>14 eventos · orden cronológico</code>.</p>
+      <p>Al elegir una fila se abre el <span class="ui">Detalle del evento</span> a la derecha, con su momento, su descripción, qué pasa <span class="ui">Antes</span> y <span class="ui">Después</span>, su ubicación vinculada y los enlaces al capítulo, la escena o la ficha con un botón <span class="ui">Abrir</span>.</p>
+
+      <p>En los dos modos, <span class="ui">Volver al documento</span> regresa al texto y <span class="ui">Relacionar cronologías</span> abre la ventana que se explica abajo.</p>
+
+      <h2>Relacionar dos cronologías</h2>
+      <p>Cuando en un mismo universo conviven dos calendarios —el del mundo y el de una región, o el antes y el después de un cambio de era—, hay que decir qué punto de una equivale a qué punto de la otra.</p>
+      <p>La ventana <strong>Relacionar cronologías</strong> pide:</p>
+      <ul>
+        <li><span class="ui">Otra cronología</span>: con cuál se relaciona.</li>
+        <li><span class="ui">Punto en «nombre»</span>: el momento de la otra cronología con el que se corresponde.</li>
+        <li>El botón <span class="ui">Relacionar</span>, que mientras trabaja dice <span class="ui">Guardando…</span>.</li>
+      </ul>
+      <p>Abajo se listan las <span class="ui">Relaciones existentes</span>, con <span class="ui">Quitar relación</span>. Si no hay ninguna: «Esta cronología todavía no tiene relaciones». Si el proyecto tiene una sola cronología: «No hay otra cronología en este proyecto». Si un punto ya no está disponible, avisa <span class="ui">Punto no disponible</span>.</p>
+      <p>Con una relación hecha, las dos cronologías se pueden ver juntas: las <span class="ui">Cronologías alineadas</span> del modo Hilos son las que comparten un punto.</p>
+
+      <h2>Avisos de la cronología</h2>
+      <p>En el panel de la cronología puede aparecer un bloque <span class="ui">Avisos</span> con un número. Cada aviso trae un código y un botón <span class="ui">Ir</span> que lleva al lugar del problema: una fecha imposible, un evento sin fecha, una relación rota.</p>
+
+      <h2>Eliminar una cronología</h2>
+      <p>Pregunta con el detalle completo: «¿Eliminar la cronología «nombre»? Se eliminarán también sus 14 eventos y las fichas dejarán de aparecer en esta cronología.»</p>
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>Los eventos se van con la cronología y no se pueden recuperar. Las fichas quedan enteras: solo pierden la pertenencia a esa línea de tiempo. Si los eventos importaban, exportá antes una copia del proyecto.</p>
+      </div>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="09-notas-y-glosario.html"><span class="dir">Anterior</span>Notas y glosario</a>
+      <a class="next" href="11-bibliografia.html"><span class="dir">Siguiente</span>Bibliografía y citas</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

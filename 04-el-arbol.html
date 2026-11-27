@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El árbol del proyecto — Manual de Corpustory</title>
+<meta name="description" content="La barra lateral de Corpustory: secciones, contadores, crear, editar, ordenar, etiquetar y eliminar elementos del proyecto.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">El día a día</p>
+      <h1>El árbol del proyecto</h1>
+      <p class="lead">Es la columna de la izquierda: el índice de todo lo que tiene el proyecto. Casi todo lo que creás empieza acá, con un botón <span class="ui">+</span>.</p>
+
+      <h2>Qué tiene arriba de todo</h2>
+      <p>El buscador del proyecto: <span class="ui">Buscar en el proyecto…</span>. Escribí y presioná <kbd>Enter</kbd>, o usá <kbd>Ctrl</kbd> + <kbd>K</kbd> desde cualquier lugar. Busca en todos los documentos a la vez y te muestra el resultado con la línea donde está, listo para abrirlo. Se explica en <a href="07-buscar-y-reemplazar.html">Buscar y reemplazar</a>.</p>
+
+      <h2>Las secciones y sus contadores</h2>
+      <p>Cada módulo activo es una sección plegable. Aparecen siempre en el mismo orden:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Sección</th><th>Contador a la derecha</th><th>Qué contiene</th></tr></thead>
+          <tbody>
+            <tr><td>Tableros</td><td>—</td><td>Los tableros del proyecto.</td></tr>
+            <tr><td>Manuscrito (o Tesis, Manual, Artículo)</td><td><code>3 cap. · 4.210</code></td><td>Capítulos, sus escenas y el total de palabras.</td></tr>
+            <tr><td>Personajes</td><td>número</td><td>Fichas de personaje.</td></tr>
+            <tr><td>Lugares</td><td>número</td><td>Fichas de lugar.</td></tr>
+            <tr><td>Notas</td><td>número</td><td>Notas de investigación.</td></tr>
+            <tr><td>Glosario</td><td>número</td><td>Términos y sus definiciones.</td></tr>
+            <tr><td>Cronología</td><td><code>2 cron. · 14</code></td><td>Cronologías y cantidad de eventos.</td></tr>
+            <tr><td>Bibliografía</td><td><code>23 · 4 avisos</code></td><td>Fuentes y avisos pendientes (los avisos solo aparecen si hay).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Arriba de cada sección hay un <span class="ui">+</span>. Al pasar el mouse dice qué crea: <span class="ui">Nuevo capítulo</span>, <span class="ui">Nueva escena</span>, <span class="ui">Nuevo personaje</span>, <span class="ui">Nueva nota</span>, <span class="ui">Nuevo término</span>, <span class="ui">Nueva cronología</span>, <span class="ui">Nueva fuente</span> o <span class="ui">Nuevo tablero</span>.</p>
+
+      <h3>Plegar y desplegar</h3>
+      <p>La flechita al lado del nombre de la sección la pliega. Plegar no borra nada y no cierra formularios a medio llenar: si estabas creando una nota y plegás la sección, la nota sigue ahí cuando la despliegues.</p>
+
+      <h2>Crear y editar: el mismo formulario</h2>
+      <p>Al crear o editar cualquier elemento del árbol aparece un formulario con estos campos, según el tipo:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Campo</th><th>Qué es</th></tr></thead>
+          <tbody>
+            <tr><td><span class="ui">Nombre</span></td><td>El título que vas a ver en el árbol. Es obligatorio.</td></tr>
+            <tr><td><span class="ui">Descripción</span></td><td>Una línea corta, para vos.</td></tr>
+            <tr><td><span class="ui">Sinopsis de la ficha</span></td><td>Un resumen más largo, que aparece en el esquema y en los tableros. Solo al editar.</td></tr>
+            <tr><td><span class="ui">Etiquetas</span></td><td>Palabras para agrupar: «protagonista», «acto II», «pendiente».</td></tr>
+            <tr><td><span class="ui">Contenido</span></td><td>Tres opciones: <span class="ui">Sin contenido</span>, <span class="ui">En blanco</span> (crea un archivo nuevo vacío) o <span class="ui">Desde un archivo…</span> (usa un <code>.md</code> que ya tengas).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>El botón confirma con <span class="ui">Crear</span> o <span class="ui">Guardar</span>; mientras trabaja dice <span class="ui">Guardando…</span>. <span class="ui">Cancelar</span> cierra sin cambios.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Truco</span>
+        <p>Las etiquetas se escriben como chips: escribís la palabra, <kbd>Enter</kbd> y queda. La aplicación te sugiere las que ya usaste en el proyecto, así no terminás con «protagonista» y «Protagonista» como cosas distintas.</p>
+      </div>
+
+      <h2>El menú de cada fila</h2>
+      <p>Cada fila del árbol tiene un botón de tres puntos que se anuncia como «Acciones de «nombre»». Ahí están todas las operaciones de ese elemento. No hay menú con clic derecho: es esta flechita.</p>
+      <p>Lo que aparece depende del tipo:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Elemento</th><th>Opciones</th></tr></thead>
+          <tbody>
+            <tr><td>Capítulo</td><td>Editar · Cambiar archivo (o Asociar documento si no tiene) · Convertir en contenedor · Eliminar</td></tr>
+            <tr><td>Escena</td><td>Editar · Cambiar archivo · Mover a capítulo… · Eliminar</td></tr>
+            <tr><td>Ficha</td><td>Editar · Eliminar</td></tr>
+            <tr><td>Nota</td><td>Editar · Convertir en fuente · Eliminar</td></tr>
+            <tr><td>Término del glosario</td><td>Editar · Abrir documento asociado · Cambiar/Asociar documento · Desasociar documento · Eliminar</td></tr>
+            <tr><td>Cronología</td><td>Editar escala · Renombrar · Eliminar</td></tr>
+            <tr><td>Fuente bibliográfica</td><td>Editar · Eliminar</td></tr>
+            <tr><td>Tablero</td><td>Renombrar · Eliminar</td></tr>
+            <tr><td>Aviso de bibliografía</td><td>Es intencional (deja de avisar)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Mover, ordenar y arrastrar</h2>
+      <p>El puntito de la izquierda de cada fila (<span class="ui">⠿</span>) es un asa: se arrastra para cambiar el orden.</p>
+      <ul>
+        <li>Los capítulos se reordenan entre sí.</li>
+        <li>Las escenas se reordenan dentro de su capítulo, y se pueden soltar sobre otro capítulo para moverlas allí.</li>
+        <li>Mientras arrastrás, una línea marca dónde va a quedar.</li>
+      </ul>
+      <p>Para mover una escena sin arrastrar: <span class="ui">Mover a capítulo…</span> en su menú. La ventana pregunta «Mover la escena «nombre» al final del capítulo de destino» y tiene un desplegable <span class="ui">Capítulo de destino</span>. La opción está deshabilitada si solo hay un capítulo: no habría a dónde moverla.</p>
+      <p>Las filas también se pueden arrastrar a un tablero abierto, para convertirlas en fichas. Eso se cuenta en <a href="12-tableros.html">Tableros</a>.</p>
+
+      <h2>Etiquetas en el árbol</h2>
+      <p>Las filas muestran hasta tres puntos de color, uno por etiqueta, y un <code>+2</code> si hay más. Los colores se asignan solos y se repiten entre etiquetas distintas; el color no significa nada por sí mismo.</p>
+
+      <h2>Eliminar: qué preguntan y qué se llevan</h2>
+      <p>Nada se borra de un clic. Cada eliminación pide confirmación con el nombre del elemento:</p>
+      <ul>
+        <li><strong>Eliminar capítulo</strong> / «¿Eliminar la escena «nombre»?»</li>
+        <li><strong>Eliminar ficha</strong> / «¿Eliminar la ficha «nombre»?»</li>
+        <li><strong>Eliminar nota</strong> / «¿Eliminar la nota «nombre»?»</li>
+        <li><strong>Eliminar término</strong> / «¿Eliminar el término «nombre»?»</li>
+        <li><strong>Eliminar fuente</strong> — avisa además en cuántos lugares se cita: «Se cita en 4 lugares. ¿Eliminar «título»?»</li>
+        <li><strong>Eliminar cronología</strong> — avisa que se van también sus eventos y que las fichas dejan de aparecer en ella.</li>
+      </ul>
+
+      <div class="callout warn">
+        <span class="callout-title">Cuidado</span>
+        <p>Eliminar un elemento del árbol lo saca del proyecto. El archivo <code>.md</code> de esa ficha o ese capítulo no se borra de tu disco: queda en la carpeta del proyecto. Si te arrepentís, se puede volver a asociar con <span class="ui">Cambiar archivo</span> en un elemento nuevo.</p>
+      </div>
+
+      <p>Las únicas eliminaciones que no se pueden deshacer de ninguna manera son las de contenido que solo existía dentro de la aplicación: definiciones de glosario, eventos de cronología, datos de fuentes y notas adhesivas de un tablero.</p>
+
+      <h2>Secciones vacías</h2>
+      <p>Cada sección explica qué hacer cuando todavía no tiene nada, con una frase corta: «Sin capítulos. Crea el primero», «Sin personajes», «Sin notas de investigación», «Sin términos en el glosario», «Sin fuentes bibliográficas», «Aún no hay tableros en este proyecto».</p>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="03-la-pantalla.html"><span class="dir">Anterior</span>La pantalla</a>
+      <a class="next" href="05-escribir.html"><span class="dir">Siguiente</span>Escribir</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

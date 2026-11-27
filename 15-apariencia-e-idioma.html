@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apariencia e idioma — Manual de Corpustory</title>
+<meta name="description" content="Los seis perfiles de apariencia de Corpustory, el idioma de la interfaz y el ancho de trabajo del editor.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Terminar y ajustar</p>
+      <h1>Apariencia e idioma</h1>
+      <p class="lead">No hay una ventana de preferencias: todo lo que se puede ajustar vive en tres lugares del menú y en la cabecera del documento. Es poco, y es a propósito.</p>
+
+      <h2>Los seis perfiles de apariencia</h2>
+      <p>Están en <span class="path"><span>Apariencia</span></span>. Es una lista con una tilde en el activo, y cada opción tiene su descripción al pasar el mouse:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Perfil</th><th>Cómo se ve</th><th>Cuándo conviene</th></tr></thead>
+          <tbody>
+            <tr><td>Claro</td><td>La apariencia de siempre: papel cálido, texto oscuro, acentos azules.</td><td>Trabajo de día, pantallas bien iluminadas.</td></tr>
+            <tr><td>Oscuro</td><td>Fondo oscuro cálido; la negrita se escribe en naranja.</td><td>Noche, o mucha luz artificial.</td></tr>
+            <tr><td>Sepia</td><td>Papel cálido y tinta marrón.</td><td>Sesiones largas de lectura.</td></tr>
+            <tr><td>Alto contraste</td><td>Texto negro sobre blanco, bordes negros, foco marcado.</td><td>Vista cansada o sensibilidad al contraste.</td></tr>
+            <tr><td>Nord</td><td>Oscuro frío, acentos azul hielo, negrita en azul claro.</td><td>A quien el oscuro cálido le resulta demasiado cálido.</td></tr>
+            <tr><td>Sistema</td><td>Sigue el ajuste claro u oscuro del sistema operativo.</td><td>Cambiar de tema según la hora sin tocar la aplicación.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>El cambio es inmediato y no afecta al documento: es solo cómo se ve. La elección se recuerda al volver a abrir.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Truco</span>
+        <p>«Sistema» es la opción más cómoda a largo plazo: si tu computadora ya cambia a modo oscuro de noche, Corpustory la acompaña sola, en vivo.</p>
+      </div>
+
+      <h2>El idioma de la interfaz</h2>
+      <p>El menú <span class="path"><span>Idioma</span></span> tiene tres opciones: <span class="ui">Español</span> («Toda la interfaz en español»), <span class="ui">English</span> y <span class="ui">Deutsch</span>.</p>
+      <p>Cambia los textos de la aplicación —menús, botones, avisos—, no tu manuscrito ni las fichas. Tu texto queda exactamente como lo escribiste, en el idioma que sea.</p>
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>Las traducciones son del programa, no de tu obra. Si escribís en español y cambiás la interfaz a inglés, el corrector que uses después no tiene nada que ver con esta opción.</p>
+      </div>
+
+      <h2>El ancho de trabajo</h2>
+      <p>Está en la cabecera de cada documento, con el nombre <span class="ui">Ancho de trabajo</span>, y tres valores: <span class="ui">Amplio</span>, <span class="ui">Cómodo</span> y <span class="ui">Página</span>.</p>
+      <p>No es una preferencia global escondida: está donde lo necesitás, mientras escribís. La elección se mantiene entre documentos y sesiones.</p>
+
+      <h2>La barra lateral</h2>
+      <p>Se muestra y se oculta desde el botón ☰ de la barra superior o desde <span class="path"><span>Ver</span><span class="sep">›</span><span>Mostrar barra lateral</span></span>. La aplicación recuerda cómo la dejaste.</p>
+      <p>Ocultarla es la forma más rápida de ganar espacio de escritura mientras el «modo sin distracciones» del menú Ver todavía no existe.</p>
+
+      <h2>Lo que no se puede ajustar</h2>
+      <p>Para que no lo busques:</p>
+      <ul>
+        <li><strong>Tamaño de la tipografía del editor</strong>: no hay control. Se ajusta con el zoom del sistema operativo.</li>
+        <li><strong>Tipografía del editor</strong>: no se elige, viene con cada perfil.</li>
+        <li><strong>Atajos de teclado</strong>: no son configurables.</li>
+        <li><strong>Preferencias por proyecto</strong>: la apariencia y el idioma son de la aplicación, no de cada proyecto.</li>
+      </ul>
+
+      <h2>Dónde se guarda todo esto</h2>
+      <p>Las preferencias se guardan en tu computadora, asociadas a la aplicación, no dentro de la carpeta del proyecto. Eso significa dos cosas:</p>
+      <ul>
+        <li>Si abrís el mismo proyecto en otra computadora, vas a ver la apariencia predeterminada de esa máquina.</li>
+        <li>Copiar la carpeta del proyecto no copia tus preferencias, y está bien: el proyecto es la obra, no la decoración.</li>
+      </ul>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="14-exportar.html"><span class="dir">Anterior</span>Exportar</a>
+      <a class="next" href="16-atajos-de-teclado.html"><span class="dir">Siguiente</span>Atajos de teclado</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

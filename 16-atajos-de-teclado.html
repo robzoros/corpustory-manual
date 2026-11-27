@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atajos de teclado — Manual de Corpustory</title>
+<meta name="description" content="Los atajos de teclado que funcionan hoy en Corpustory, separados por dónde funcionan y con su equivalente en macOS.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Índice del manual">
+    <button class="btn sidebar-close" id="sidebarClose">Cerrar</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Terminar y ajustar</p>
+      <h1>Atajos de teclado</h1>
+      <p class="lead">Son pocos y hacen lo importante. En Windows y Linux se usa <kbd>Ctrl</kbd>; en macOS, la tecla <kbd>⌘</kbd> hace la misma función.</p>
+
+      <div class="callout">
+        <span class="callout-title">Nota</span>
+        <p>El menú <span class="path"><span>Ayuda</span><span class="sep">›</span><span>Atajos de teclado</span></span> todavía está deshabilitado. Esta página es la lista de referencia.</p>
+      </div>
+
+      <h2>En toda la aplicación</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Atajo</th><th>Qué hace</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>Guardar el documento abierto en el disco.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>Buscar en el documento actual.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>H</kbd></td><td>Buscar y reemplazar en el documento actual.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td><td>Buscar en todas las pestañas abiertas.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>Buscar en todo el proyecto.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Escribiendo, en las dos vistas</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Atajo</th><th>Qué hace</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>B</kbd></td><td>Negrita.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td><td>Cursiva.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>Insertar o editar un enlace.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Deshacer.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td>Rehacer.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Rehacer (la otra forma habitual).</td></tr>
+            <tr><td><kbd>Tab</kbd></td><td>Subir un nivel de lista.</td></tr>
+            <tr><td><kbd>Shift</kbd>+<kbd>Tab</kbd></td><td>Bajar un nivel de lista.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Solo en la vista visual</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Atajo</th><th>Qué hace</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd></td><td>Abrir la ventana <strong>Insertar cita</strong>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>En la vista Markdown, el botón <span class="ui">Insertar cita</span> de la barra no está disponible: se cambia a visual, se inserta la cita y se vuelve. O se agrega a mano y se arregla después con un clic.</p>
+
+      <h2>Dos advertencias honestas</h2>
+      <ul>
+        <li><strong>Cerrar una pestaña no pregunta con el teclado.</strong> Cerrar con el aspa sí pregunta si hay cambios; no hay un atajo para cerrar pestañas, justamente para que no se pierda nada por un reflejo.</li>
+        <li><strong>El botón ☰ anuncia «Ctrl+B» en su tooltip, pero ese atajo es la negrita.</strong> La barra lateral se muestra y se oculta desde el botón o desde el menú Ver. Si esperabas que Ctrl+B la ocultara, no es un problema tuyo: es el tooltip el que está mal.</li>
+      </ul>
+
+      <h2>Lo que no tiene atajo</h2>
+      <p>Para que no sigas probando combinaciones:</p>
+      <ul>
+        <li>Ir al documento anterior o siguiente: se usan las flechas ‹ › de la cabecera.</li>
+        <li>Crear un capítulo, una escena o una ficha: se usa el <span class="ui">+</span> de la sección.</li>
+        <li>Cambiar de vista Visual/Markdown: el conmutador de la cabecera.</li>
+        <li>Abrir el esquema del proyecto: el menú Ver.</li>
+        <li>Navegar entre pestañas: clic en la pestaña.</li>
+      </ul>
+    </article>
+
+    <nav class="pager" aria-label="Páginas del manual">
+      <a href="15-apariencia-e-idioma.html"><span class="dir">Anterior</span>Apariencia e idioma</a>
+      <a class="next" href="17-problemas-frecuentes.html"><span class="dir">Siguiente</span>Problemas frecuentes</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="En esta página"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Buscar en el manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>Manual de uso de Corpustory. Las etiquetas enmarcadas como <span class="ui">Guardado</span> son las mismas palabras que vas a ver en la aplicación.</p>
+  <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
+</footer>
+
+<script src="assets/nav.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
