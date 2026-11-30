@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cards: characters and places — Corpustory Manual</title>
+<meta name="description" content="Character and place cards in Corpustory: what they store, how they link to each other and to the timeline.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Project materials</p>
+      <h1>Cards: characters and places</h1>
+      <p class="lead">A card is a document with a name of its own, plus a short summary and a few links. It's for having handy whatever you need to remember about someone or some place while you write.</p>
+
+      <h2>Two sections, the same tool</h2>
+      <p>In the tree there are two separate sections that hold the same thing inside: <strong>Characters</strong> and <strong>Places</strong>. It's a separation for your convenience, not a technical difference. The buttons say <span class="ui">New character</span> and <span class="ui">New place</span>.</p>
+
+      <h2>What a card holds</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Part</th><th>What it's for</th></tr></thead>
+          <tbody>
+            <tr><td>Name</td><td>The title in the tree. If the character changes name halfway through the novel, this is the one you look for.</td></tr>
+            <tr><td>Description</td><td>A line, the one that shows below the name in some places.</td></tr>
+            <tr><td>Card synopsis</td><td>The summary shown in the outline and on the boards. It's the part you “read at a glance”.</td></tr>
+            <tr><td>Tags</td><td>For grouping: “protagonist”, “family”, “Antagonist”.</td></tr>
+            <tr><td>The document</td><td>The full card, a <code>.md</code> file with everything you want to write.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Clicking a card in the tree opens its document. There are no fixed fields there: it's a document like any other, so it's best to give it a shape of its own and repeat it.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Tip</span>
+        <p>A good character template, written with headings so it reads fast: <em>Appearance</em>, <em>Backstory</em>, <em>What they want</em>, <em>What they fear</em>, <em>Relationships</em>, <em>Author's notes</em>. Copy it into each new card and the whole project becomes predictable.</p>
+      </div>
+
+      <h2>Links with other cards</h2>
+      <p>In the edit form there's a section <span class="ui">Links with other cards</span>. It's the way to say “Ana is Bruno's sister” without writing a novel in every card.</p>
+      <p>You pick the card with <span class="ui">Link</span> and the <span class="ui">Pick a card</span> dropdown. Links go both ways: if you link Ana with Bruno, Bruno appears linked with Ana. Each link has a <span class="ui">Remove</span> button.</p>
+      <p>If there are none yet, it says so: “Not linked with another card yet”.</p>
+
+      <h2>The card and the timeline</h2>
+      <p>A card can belong to one or several timelines. The form has a <span class="ui">Timelines</span> section with the project's timelines, and two fields for each one: <span class="ui">Start</span> and <span class="ui">End</span>.</p>
+      <p>That's for the obvious cases: a character who is born and dies, a city that exists between two dates. If the timeline has no defined scale, the card is marked all the same, but without precise dates. The empty section says: “This project has no timelines yet.”</p>
+      <p>When editing, the <span class="ui">Events</span> section also appears: the timeline events that affect this card. They're loaded from the event side (the <span class="ui">Affects</span> field); here you only see them.</p>
+
+      <h2>Create, edit and delete</h2>
+      <div class="split two">
+        <div>
+          <h3>Create</h3>
+          <p>The <span class="ui">+</span> on the section opens the form as <span class="ui">New character</span> or <span class="ui">New place</span>. The <span class="ui">Content</span> field lets you start blank or bring in a file you already have.</p>
+        </div>
+        <div>
+          <h3>Edit</h3>
+          <p>The <span class="ui">Edit card</span> option opens the same form with the current data, plus the timeline, events and links sections. The document with the text opens from the row.</p>
+        </div>
+      </div>
+      <p><span class="ui">Delete</span> asks “Delete the card “name”?”. The <code>.md</code> file stays on disk and the links with other cards break.</p>
+
+      <h2>When a card grows too big</h2>
+      <p>If a card turns into an essay, there are two paths inside the same application:</p>
+      <ul>
+        <li><strong>Research notes</strong>, if the material is external (documentation, interviews, clippings). Explained in <a href="09-notas-y-glosario.html">Notes and glossary</a>.</li>
+        <li><strong>A board</strong>, if what you need is to see spatial relationships between characters. Explained in <a href="12-tableros.html">Boards</a>.</li>
+      </ul>
+      <p>What's not a good idea is turning the manuscript into the home of the cards: the text that gets exported is the manuscript, and a twenty-page card inside the book gets published.</p>
+
+      <h2>Images on a card</h2>
+      <p>There's no portrait or map field. If you want an image, insert it inside the document with <span class="ui">Insert image</span>, like in any other text, and it gets copied into the project's folder.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="07-buscar-y-reemplazar.html"><span class="dir">Previous</span>Find and replace</a>
+      <a class="next" href="09-notas-y-glosario.html"><span class="dir">Next</span>Notes and glossary</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

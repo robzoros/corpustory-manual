@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boards — Corpustory Manual</title>
+<meta name="description" content="Corpustory boards: project cards on a canvas, sticky notes, groupings and connections with a label.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Project materials</p>
+      <h1>Boards</h1>
+      <p class="lead">A board is a big canvas where you put the project's pieces —scenes, characters, places, notes— and move them with the mouse until the structure shows itself. It's the tool for thinking, not for writing.</p>
+
+      <h2>What it's really for</h2>
+      <ul>
+        <li><strong>Seeing the structure.</strong> All the scenes of an act, in order, with their synopsis.</li>
+        <li><strong>Trying a different order.</strong> Moving the cards before touching the manuscript.</li>
+        <li><strong>Mapping relationships.</strong> Who betrays whom, with a line and a label that says it.</li>
+        <li><strong>Keeping doubts.</strong> A sticky note that says “what if the ending is at the lighthouse?” doesn't dirty the manuscript.</li>
+      </ul>
+      <p>Nothing you put on a board gets exported or published. It's a working view over your data.</p>
+
+      <h2>Creating a board</h2>
+      <p>The <span class="ui">+</span> on the Boards section is called <span class="ui">New board</span>. It has two fields:</p>
+      <ul>
+        <li><span class="ui">Board name</span>: “Act II”, “Family relationships”.</li>
+        <li><span class="ui">Purpose (subplots, relationships…)</span>: a line that shows below the name and reminds you why you created it.</li>
+      </ul>
+      <p>If the section is empty: “No boards in this project yet”.</p>
+
+      <h2>Opening and closing</h2>
+      <p>It opens by clicking its row: the board takes over the work area, with its name and purpose on top. The ✕ button closes it and returns you to the document you were looking at.</p>
+      <p>There's one board at a time. Opening a document closes the board; opening another board closes the previous one. The application remembers which was the last board of each project and what position the canvas was in.</p>
+      <p>If you haven't opened any yet, the work area says: “Select or create a board in the project tree”.</p>
+
+      <h2>Putting cards on the canvas</h2>
+      <p>There's no “add card” menu. You drag from the project tree and drop onto the canvas: while you drag, the board says <span class="ui">Drop to add the card to the board</span>.</p>
+      <p>You can drag anything from the tree: <strong>scenes</strong>, <strong>chapters</strong>, <strong>cards</strong> of characters and places, <strong>notes</strong>, <strong>glossary terms</strong> and <strong>timeline events</strong>.</p>
+      <p>The same card can't appear twice on the same board: if you drag it twice, nothing happens.</p>
+
+      <h3>What a card shows</h3>
+      <ul>
+        <li>Its type (Scene, Chapter, Card, Note, Term, Event) and its word count.</li>
+        <li>The title.</li>
+        <li>Its tags.</li>
+        <li>Its synopsis, editable right there, when the zoom is close.</li>
+      </ul>
+      <p>A <strong>double click</strong> opens the item: the scene opens in its tab, the card in its own. The card's <span class="ui">×</span> only removes it from the board: the document isn't touched.</p>
+
+      <h2>Sticky notes</h2>
+      <p>The <span class="ui">+ Sticky note</span> button puts a little yellow paper on the canvas. You write inside it, with the placeholder text “What if…?”.</p>
+      <p>Each note can be rotated (<span class="ui">Rotate the note</span>) and recolored among five tones (<span class="ui">Change the color</span>). It's deleted with its <span class="ui">×</span>.</p>
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>A sticky note has no document behind it: it lives only on the board. Delete it, and it's gone. If what you wrote matters, move it to a research note.</p>
+      </div>
+
+      <h2>Groupings</h2>
+      <p>A named rectangle that encloses a set of cards: “Act I”, “The family”, “Pending decision”. It's created with <span class="ui">+ Grouping</span> and starts out called <span class="ui">Grouping</span>; rename it with a double click.</p>
+      <ul>
+        <li>It shows how many cards it holds: <code>6 cards</code>.</li>
+        <li>It's resized by dragging its corner (<span class="ui">Resize</span>) and recolored with the same control as the notes.</li>
+        <li>When you move the grouping, its cards move with it, all together.</li>
+        <li>If you take a card out of the rectangle, it stops belonging to the group.</li>
+        <li>Deleting the grouping warns you: <span class="ui">Delete the grouping (the cards stay)</span>.</li>
+      </ul>
+      <p>To put a card in a group, drop it inside the rectangle. Groupings change nothing in the manuscript: they're geography of the canvas.</p>
+
+      <h2>Connections</h2>
+      <p>To join two cards, drag from the edge of one to the other: the card's edge carries the handle <span class="ui">Drag to another card to connect them</span>.</p>
+      <p>The connection is drawn as a line with a label in the middle. Double-clicking the label lets you write what it means: “causes”, “reveals”, “betrays”, “happens earlier”. Its <span class="ui">×</span> deletes it.</p>
+      <p>A connection without a label says nothing: it's half the job. Write it.</p>
+
+      <h2>Moving the view</h2>
+      <p>The <span class="ui">−</span> and <span class="ui">+</span> buttons zoom out and in, with the zoom percentage beside them. The mouse wheel also zooms on the point under the cursor, and dragging over the empty background pans the canvas.</p>
+      <p>If the canvas looks empty and you think you lost everything: try zooming out. It's the most common cause.</p>
+
+      <h2>Renaming and deleting a board</h2>
+      <p>The row's menu has <span class="ui">Rename</span> and <span class="ui">Delete</span>. The confirmation is explicit: “The board and everything placed on it will be deleted. The project's documents are not touched.”</p>
+      <p>That last part is the important reassurance: the cards, the scenes and the notes keep existing. What gets lost are the positions, the connections, the groupings and the sticky notes.</p>
+
+      <h2>What a board doesn't do</h2>
+      <ul>
+        <li>It doesn't export to image or PDF.</li>
+        <li>It doesn't filter by tag.</li>
+        <li>It doesn't sync with the manuscript's order: moving a card here doesn't move the scene in the tree.</li>
+        <li>There are no kanban-style columns or templates: the canvas is free.</li>
+      </ul>
+      <p>If you need an ordered table of the manuscript, that's the <a href="13-esquema.html">Project outline</a>.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="11-bibliografia.html"><span class="dir">Previous</span>Bibliography and citations</a>
+      <a class="next" href="13-esquema.html"><span class="dir">Next</span>Project outline</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes and glossary — Corpustory Manual</title>
+<meta name="description" content="Research notes and the glossary of terms in Corpustory: what each one stores and how they become bibliographic sources.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Project materials</p>
+      <h1>Notes and glossary</h1>
+      <p class="lead">These are the two sections for everything that isn't manuscript and isn't a card: loose research and the short definitions you want always at hand.</p>
+
+      <h2>Research notes</h2>
+      <p>A note is just another document: it has a name, tags and a <code>.md</code> file where you write. The difference is where it lives: in the <strong>Notes</strong> section, kept apart from the manuscript so it doesn't get confused with the book.</p>
+      <p>It's created with <span class="ui">New note</span>. The form is the usual one. If the section is empty, it says “No research notes”.</p>
+
+      <h3>What they're for</h3>
+      <ul>
+        <li>Background documentation: what you read, what you found out, what people told you.</li>
+        <li>Interviews and transcriptions.</li>
+        <li>Clippings of ideas that aren't a scene yet.</li>
+        <li>Material on a topic that appears in several chapters.</li>
+      </ul>
+      <p>Notes aren't exported with the manuscript: they're working material, not part of the book. If something in a note has to reach the reader, it's written in the manuscript.</p>
+
+      <h3>Turning a note into a source</h3>
+      <p>When a note turns out to be a citable source —an interview, a document, a web page— its menu offers <span class="ui">Convert to source</span>. It creates the bibliographic source and links it with the note, so you know where it came from.</p>
+      <p>It's the short path: you don't have to load the source by hand and then find the note. Explained in <a href="11-bibliografia.html">Bibliography and citations</a>.</p>
+
+      <h3>Deleting a note</h3>
+      <p><span class="ui">Delete</span> asks “Delete the note “name”?”. The file stays on disk and the linked source, if there was one, keeps existing.</p>
+
+      <h2>Glossary</h2>
+      <p>A term is a name and a definition: “Law of the frontier: the rule that forbids crossing the river without permission”. Nothing more. It's the section for your own vocabulary, invented names and concepts that always need to mean the same thing.</p>
+      <p>It's created with <span class="ui">New term</span>. If the section is empty: “No glossary terms”.</p>
+
+      <h3>The definition lives inside the application</h3>
+      <p>This is what sets the glossary apart from everything else: the definition is <strong>not</strong> a file. It's saved inside the project, in the database, and you write it in the <span class="ui">Definition</span> field of the form.</p>
+      <p>It can have Markdown formatting (bold, lists, links), but it doesn't open as a document: you edit it in the form.</p>
+
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>When you edit a term, the definition doesn't appear in the form: the application says “The definition is edited in its own tab”. The term opens as a document, and the definition is corrected there.</p>
+      </div>
+
+      <h3>The document attached to a term</h3>
+      <p>A term can also have a long document of its own: the full history of a concept, not the two-line definition. That's optional, and it's handled from the row's menu:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Option</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Open linked document</td><td>Opens the long document in its own tab. Appears only if the term has one.</td></tr>
+            <tr><td>Link document… / Change file…</td><td>Chooses the <code>.md</code> file that accompanies the term.</td></tr>
+            <tr><td>Unlink document</td><td>Removes the document from the term. The file isn't deleted from disk and the definition keeps existing.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The document's tab is named after the term and is independent of the definition: they're two different texts, not copies of each other.</p>
+
+      <h3>When to use the glossary and when a note</h3>
+      <div class="split two">
+        <div>
+          <h3>Glossary</h3>
+          <p>Vocabulary the reader might need, or that you need not to slip away from you: proper names, technical terms, rules of the world. Short, stable definitions.</p>
+        </div>
+        <div>
+          <h3>Notes</h3>
+          <p>Working material that grows, with sources, quotes and doubts. None of it gets published; all of it serves you while you write.</p>
+        </div>
+      </div>
+
+      <h2>The two sections in the tree</h2>
+      <p>Each row shows the name and its tags, like the rest of the project, and has the same three-dot menu with <span class="ui">Edit</span> and <span class="ui">Delete</span>. The order is changed by dragging with the handle.</p>
+      <p>The project search (<kbd>Ctrl</kbd>+<kbd>K</kbd>) finds both things: the text of the notes and the text of the glossary's definitions.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="08-fichas.html"><span class="dir">Previous</span>Cards: characters and places</a>
+      <a class="next" href="10-cronologia.html"><span class="dir">Next</span>Timeline</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

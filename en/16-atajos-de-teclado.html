@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyboard shortcuts — Corpustory Manual</title>
+<meta name="description" content="The keyboard shortcuts that work in Corpustory today, separated by where they work and with their macOS equivalent.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Finishing and settings</p>
+      <h1>Keyboard shortcuts</h1>
+      <p class="lead">There are few, and they do the important things. On Windows and Linux you use <kbd>Ctrl</kbd>; on macOS, the <kbd>⌘</kbd> key does the same job.</p>
+
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>The <span class="path"><span>Help</span><span class="sep">›</span><span>Keyboard shortcuts</span></span> menu item is still disabled. This page is the reference list.</p>
+      </div>
+
+      <h2>In the whole application</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Shortcut</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>Save the open document to disk.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>Search in the current document.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>H</kbd></td><td>Find and replace in the current document.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td><td>Search in all the open tabs.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>Search in the whole project.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>While writing, in both views</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Shortcut</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>B</kbd></td><td>Bold.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td><td>Italic.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>Insert or edit a link.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Undo.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td>Redo.</td></tr>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Redo (the other usual form).</td></tr>
+            <tr><td><kbd>Tab</kbd></td><td>Promote a list item.</td></tr>
+            <tr><td><kbd>Shift</kbd>+<kbd>Tab</kbd></td><td>Demote a list item.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Only in the visual view</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Shortcut</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd></td><td>Open the <strong>Insert citation</strong> window.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In the Markdown view, the <span class="ui">Insert citation</span> button on the bar isn't available: switch to visual, insert the citation and switch back. Or add it by hand and fix it afterwards with a click.</p>
+
+      <h2>Two honest warnings</h2>
+      <ul>
+        <li><strong>Closing a tab doesn't ask from the keyboard.</strong> Closing with the ✕ does ask when there are changes; there's no shortcut for closing tabs, precisely so nothing gets lost by reflex.</li>
+        <li><strong>The ☰ button announces “Ctrl+B” in its tooltip, but that shortcut is bold.</strong> The sidebar is shown and hidden from the button or from the View menu. If you expected Ctrl+B to hide it, that's not a problem on your end: it's the tooltip that's wrong.</li>
+      </ul>
+
+      <h2>What has no shortcut</h2>
+      <p>So you stop trying combinations:</p>
+      <ul>
+        <li>Going to the previous or next document: use the ‹ › arrows in the header.</li>
+        <li>Creating a chapter, a scene or a card: use the section's <span class="ui">+</span>.</li>
+        <li>Switching views Visual/Markdown: the switch in the header.</li>
+        <li>Opening the project outline: the View menu.</li>
+        <li>Moving between tabs: click the tab.</li>
+      </ul>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="15-apariencia-e-idioma.html"><span class="dir">Previous</span>Appearance and language</a>
+      <a class="next" href="17-problemas-frecuentes.html"><span class="dir">Next</span>Common problems</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

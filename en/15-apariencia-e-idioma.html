@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appearance and language — Corpustory Manual</title>
+<meta name="description" content="Corpustory's six appearance profiles, the interface language and the editor's working width.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Finishing and settings</p>
+      <h1>Appearance and language</h1>
+      <p class="lead">There's no preferences window: everything that can be adjusted lives in three places of the menu and in the document's header. It's little, and it's on purpose.</p>
+
+      <h2>The six appearance profiles</h2>
+      <p>They're in <span class="path"><span>Appearance</span></span>. It's a list with a checkmark on the active one, and each option has its description on hover:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Profile</th><th>What it looks like</th><th>When it's best</th></tr></thead>
+          <tbody>
+            <tr><td>Light</td><td>The classic look: warm paper, dark text, blue accents.</td><td>Daytime work, well-lit screens.</td></tr>
+            <tr><td>Dark</td><td>A warm dark background; bold text is written in orange.</td><td>Night, or lots of artificial light.</td></tr>
+            <tr><td>Sepia</td><td>Warm paper and brown ink.</td><td>Long reading sessions.</td></tr>
+            <tr><td>High contrast</td><td>Black text on white, black borders, marked focus.</td><td>Tired eyes or contrast sensitivity.</td></tr>
+            <tr><td>Nord</td><td>Cool dark, ice-blue accents, bold in light blue.</td><td>For whom the warm dark is too warm.</td></tr>
+            <tr><td>System</td><td>Follows the operating system's light or dark setting.</td><td>Switching themes by hour without touching the application.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The change is immediate and doesn't affect the document: it's only how things look. The choice is remembered when you open it again.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Tip</span>
+        <p>“System” is the most comfortable option in the long run: if your computer already switches to dark mode at night, Corpustory follows along automatically, live.</p>
+      </div>
+
+      <h2>The interface language</h2>
+      <p>The <span class="path"><span>Language</span></span> menu has three options: <span class="ui">Spanish</span> (“The whole interface in Spanish”), <span class="ui">English</span> and <span class="ui">Deutsch</span>.</p>
+      <p>It changes the application's texts —menus, buttons, notices— not your manuscript or your cards. Your text stays exactly as you wrote it, whatever the language.</p>
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>The translations belong to the program, not to your work. If you write in Spanish and switch the interface to English, the spell checker you use afterwards has nothing to do with this option.</p>
+      </div>
+
+      <h2>The working width</h2>
+      <p>It's in each document's header, under the name <span class="ui">Working width</span>, with three values: <span class="ui">Wide</span>, <span class="ui">Comfortable</span> and <span class="ui">Page</span>.</p>
+      <p>It isn't a hidden global preference: it's where you need it, while you write. The choice holds across documents and sessions.</p>
+
+      <h2>The sidebar</h2>
+      <p>It's shown and hidden from the ☰ button on the top bar or from <span class="path"><span>View</span><span class="sep">›</span><span>Show sidebar</span></span>. The application remembers how you left it.</p>
+      <p>Hiding it is the fastest way to gain writing space while the “distraction-free mode” of the View menu doesn't exist yet.</p>
+
+      <h2>What can't be adjusted</h2>
+      <p>So you don't go looking for it:</p>
+      <ul>
+        <li><strong>The editor's font size</strong>: there's no control. It's adjusted with the operating system's zoom.</li>
+        <li><strong>The editor's typeface</strong>: it isn't chosen, it comes with each profile.</li>
+        <li><strong>Keyboard shortcuts</strong>: they're not configurable.</li>
+        <li><strong>Per-project preferences</strong>: the appearance and the language belong to the application, not to each project.</li>
+      </ul>
+
+      <h2>Where all this is stored</h2>
+      <p>The preferences are saved on your computer, attached to the application, not inside the project's folder. That means two things:</p>
+      <ul>
+        <li>If you open the same project on another computer, you'll see the default appearance of that machine.</li>
+        <li>Copying the project's folder doesn't copy your preferences, and that's right: the project is the work, not the decoration.</li>
+      </ul>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="14-exportar.html"><span class="dir">Previous</span>Export</a>
+      <a class="next" href="16-atajos-de-teclado.html"><span class="dir">Next</span>Keyboard shortcuts</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

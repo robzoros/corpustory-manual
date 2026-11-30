@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossary of terms — Corpustory Manual</title>
+<meta name="description" content="The words Corpustory uses, explained in one line: document, Markdown, scale, locator, snapshot and everything else.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Finishing and settings</p>
+      <h1>Glossary of terms</h1>
+      <p class="lead">The words that appear in the application, in the manual and in the notices, explained in one or two lines. Grouped by the place you'll find them.</p>
+
+      <h2>The project and its files</h2>
+      <dl>
+        <dt>Project</dt>
+        <dd>A folder on your computer that gathers all the materials of one work: texts, cards, notes, timeline, bibliography and the index that orders them. One project per work.</dd>
+
+        <dt>Module</dt>
+        <dd>A section of the project that can be switched on or off: Manuscript, Boards, Characters, Places, Notes, Glossary, Timeline, Bibliography. Switching it off hides its block; it deletes nothing.</dd>
+
+        <dt>Document</dt>
+        <dd>Anything that opens in a tab and can be written in: a scene, a chapter with text, a card, a note, a term with a document, the generated bibliography.</dd>
+
+        <dt>Markdown</dt>
+        <dd>The way your texts are stored: plain text with a few marks for headings, bold and lists. It reads without special programs and locks you into no proprietary format. Files have the <code>.md</code> extension.</dd>
+
+        <dt>Draft (in-memory copy)</dt>
+        <dd>What you wrote that isn't on disk yet. It lives while the tab is open. It's lost when you close the tab without saving.</dd>
+
+        <dt><code>project.db</code></dt>
+        <dd>The project's index: names, order, links and tags. It doesn't store the text of your documents, which lives in the <code>.md</code> files. It's the file that makes a folder a project.</dd>
+
+        <dt><code>assets/</code></dt>
+        <dd>The folder where the images you insert are copied, so the project stays complete in itself.</dd>
+
+        <dt>Snapshot</dt>
+        <dd>A frozen copy of a document at a moment in time. In this version it's announced as “coming soon” and doesn't work yet.</dd>
+      </dl>
+
+      <h2>The text and the editor</h2>
+      <dl>
+        <dt>Visual view</dt>
+        <dd>The document with the formatting applied: big headings, bold, lists. The view for writing.</dd>
+
+        <dt>Markdown view</dt>
+        <dd>The same document, shown as it's saved, with its marks. The view for reviewing and correcting.</dd>
+
+        <dt>Callout</dt>
+        <dd>A highlighted box inside the text, with a label, for warnings and margin notes. Not to be confused with the application's error notices, which are the floating cards.</dd>
+
+        <dt>Scene break</dt>
+        <dd>A horizontal line separating two moments inside the same document.</dd>
+
+        <dt>Comment</dt>
+        <dd>An invisible note inside the paragraph, for you. It isn't exported and reads where it's written.</dd>
+
+        <dt>Footnote</dt>
+        <dd>A numbered clarification that goes at the end of the document, with its reference in the text. The numbering is worked out automatically.</dd>
+
+        <dt>Working width</dt>
+        <dd>How much width the text takes on screen: <span class="ui">Wide</span>, <span class="ui">Comfortable</span> or <span class="ui">Page</span>.</dd>
+
+        <dt>Tab</dt>
+        <dd>Each open document has its own, above the work area. Closing a tab without saving discards its in-memory changes.</dd>
+      </dl>
+
+      <h2>The manuscript</h2>
+      <dl>
+        <dt>Chapter</dt>
+        <dd>The top level of the manuscript. It can have its own text or be only a grouping device.</dd>
+
+        <dt>Container chapter</dt>
+        <dd>A chapter without its own file: you don't write inside it, it only groups scenes. It can be converted to a container or back.</dd>
+
+        <dt>Scene / Section</dt>
+        <dd>The unit inside a chapter. It's called a scene in a novel and a section in a thesis, a manual or an article. It always has its own file.</dd>
+
+        <dt>Synopsis</dt>
+        <dd>The short summary of a card or a scene. It's what shows in the outline and on the boards, and what can be edited on a board card.</dd>
+
+        <dt>Project outline</dt>
+        <dd>The table with all the rows of the manuscript: words, sources, tags and notices. A control view, not editable.</dd>
+      </dl>
+
+      <h2>Materials</h2>
+      <dl>
+        <dt>Card</dt>
+        <dd>The document of a character or a place, with a name, synopsis, tags and links with other cards.</dd>
+
+        <dt>Link</dt>
+        <dd>A two-way relationship between two cards (“Ana is Bruno's sister”). Also used to join a source with a note, a card, a term or an event.</dd>
+
+        <dt>Term (glossary)</dt>
+        <dd>A name and a definition. The definition lives inside the application, not in a file, and can also have a long document attached.</dd>
+
+        <dt>Research note</dt>
+        <dd>A working document kept apart from the manuscript: documentation, interviews, ideas. It isn't exported with the book.</dd>
+
+        <dt>Timeline</dt>
+        <dd>A line of time with events and a calendar of its own. A project can have several.</dd>
+
+        <dt>Scale</dt>
+        <dd>A timeline's calendar: a staircase of levels (era, year, month, day) with its units and durations.</dd>
+
+        <dt>Thread</dt>
+        <dd>Each of the timelines shown in parallel in the timeline's threads view.</dd>
+
+        <dt>Correspondence (relation)</dt>
+        <dd>The point that matches between two different timelines. It lets you see them aligned.</dd>
+
+        <dt>Board</dt>
+        <dd>A free canvas where cards dragged from the tree are placed, plus sticky notes, groupings and connections with a label. It isn't exported.</dd>
+      </dl>
+
+      <h2>Bibliography and citations</h2>
+      <dl>
+        <dt>Source</dt>
+        <dd>A book, article, page, interview or anything citable, loaded once into the project's library.</dd>
+
+        <dt>Citation</dt>
+        <dd>The mark inside the text that says “this source is cited here”. It renders formatted according to the active style. Inside, it's a Pandoc mark.</dd>
+
+        <dt>Citation key</dt>
+        <dd>A source's short name within the project: <code>garcia2021</code>. Changing it updates the citations that used it automatically.</dd>
+
+        <dt>Key / locator</dt>
+        <dd>The exact page or section of the source being cited: “p. 23”.</dd>
+
+        <dt>Citation style</dt>
+        <dd>The standard that decides how each citation is written and how the list is ordered: APA 7, Harvard, Chicago, MLA 9, IEEE, Vancouver, ISO 690 or simple format.</dd>
+
+        <dt>Final list</dt>
+        <dd>The bibliography chapter, generated only from the cited sources. You don't write it: you fix it by editing the sources.</dd>
+
+        <dt>DOI / ISBN</dt>
+        <dd>The international numbers of an article or a book. They serve to fill in a source's details automatically, with an internet connection.</dd>
+
+        <dt>Bibliography notice</dt>
+        <dd>A reminder about the library: broken citation, uncited source, missing field, possible duplicate. It can be silenced with “It's intentional”.</dd>
+      </dl>
+
+      <h2>Export and system</h2>
+      <dl>
+        <dt>Export</dt>
+        <dd>Turning the project into a file for another program: <code>.docx</code>, <code>.odt</code>, <code>.epub</code>, <code>.html</code>, <code>.tex</code> or <code>.icml</code>.</dd>
+
+        <dt>Scope</dt>
+        <dd>What part of the project gets exported: everything, one chapter, a chapter with its scenes, or only the open document.</dd>
+
+        <dt>Pandoc</dt>
+        <dd>The converter the application uses separately to generate the export formats. It isn't built into the program: it's invoked as an external tool.</dd>
+
+        <dt>Appearance profile</dt>
+        <dd>How the application looks: Light, Dark, Sepia, High contrast, Nord or System.</dd>
+
+        <dt>Notice (floating card)</dt>
+        <dd>The application's message in the bottom-right corner. Information ones go away by themselves; error ones wait and offer <span class="ui">Retry</span> when possible.</dd>
+      </dl>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="17-problemas-frecuentes.html"><span class="dir">Previous</span>Keyboard shortcuts</a>
+      <a class="next" href="index.html"><span class="dir">Back to the</span>Home</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

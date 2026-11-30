@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find and replace — Corpustory Manual</title>
+<meta name="description" content="Search in the document, in the open tabs or in the whole project, and replace without breaking anything.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Everyday work</p>
+      <h1>Find and replace</h1>
+      <p class="lead">One panel serves three different searches: in the document you're reading, in the open tabs, or in the whole project. The scope changes, not the tool.</p>
+
+      <h2>How to open it</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>To search…</th><th>Shortcut</th><th>Scope it opens with</th></tr></thead>
+          <tbody>
+            <tr><td>In the current document</td><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td><span class="ui">Current document</span></td></tr>
+            <tr><td>And replace in the document</td><td><kbd>Ctrl</kbd>+<kbd>H</kbd></td><td><span class="ui">Current document</span></td></tr>
+            <tr><td>In the open tabs</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td><td><span class="ui">Open tabs</span></td></tr>
+            <tr><td>In the whole project</td><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td><span class="ui">Whole project</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>It also opens from <span class="path"><span>Edit</span><span class="sep">›</span><span>Find and replace…</span></span>, from the sidebar search, and with <kbd>Ctrl</kbd>+<kbd>K</kbd> from any point.</p>
+
+      <h2>The panel</h2>
+      <p>It's called <strong>Find and replace</strong> and appears below the document's header.</p>
+      <ul>
+        <li><span class="ui">Search in</span>: the scope. Three options: <span class="ui">Current document</span>, <span class="ui">Open tabs</span> and <span class="ui">Whole project</span>.</li>
+        <li><span class="ui">Find</span>: the text box, with the example “Text to find”. It searches as you type; no need to press anything.</li>
+        <li>Arrows to go to the <strong>previous</strong> and <strong>next</strong> match.</li>
+        <li>The counter: <span class="ui">1 match</span>, <span class="ui">7 matches</span>, <span class="ui">No results</span> or the current position as <span class="ui">3 of 7</span>.</li>
+        <li>Two checkboxes: <span class="ui">Match case</span> and <span class="ui">Whole words only</span>.</li>
+        <li><span class="ui">Replace with</span>: the new text, and the buttons <span class="ui">Replace</span> and <span class="ui">Replace all</span>.</li>
+        <li>A ✕ button to <span class="ui">Close the search</span>.</li>
+      </ul>
+
+      <h3>The two checkboxes, with an example</h3>
+      <p>Searching for <code>luna</code> with “Match case” ticked, <em>luna</em> appears and <em>Luna</em> doesn't. Unticked, both appear.</p>
+      <p>Searching for <code>sol</code> with “Whole words only”, <em>sol</em> appears and <em>solo</em>, <em>consolar</em> or <em>Soledad</em> don't.</p>
+
+      <h2>What happens when you choose a match</h2>
+      <p>Clicking a result selects the text in the view you have open and the screen scrolls there. The result shows the line (<code>L84</code>) and the fragment with the word highlighted.</p>
+      <p>The selection appears in the text's normal selection color. There's no permanent highlighting of all matches at once: you see the one you're looking at.</p>
+
+      <h2>Replace</h2>
+      <p>With <span class="ui">Replace</span> you change the current match, one by one. With <span class="ui">Replace all</span>, all of them in that document at once.</p>
+      <p>After replacing, the panel says how many it changed: “Replaced 1 match”, “Replaced 12 matches” or “There are no matches to replace”.</p>
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>If the document changed for another reason while you were searching, the application detects it and refreshes the results before showing a position that no longer exists: “The document changed: the search results were updated”.</p>
+      </div>
+
+      <h2>Replace in the whole project</h2>
+      <p>The <span class="ui">Replace in the project…</span> button opens a separate window, titled <strong>Replace in the whole project</strong>. It doesn't replace right away: first it reads every document and shows what's going to happen.</p>
+      <ol class="steps">
+        <li>While reading, it says <span class="ui">Reading the documents…</span>.</li>
+        <li>Then it summarizes: ““old” will be replaced with “new”” and “12 match(es) in 5 document(s)”.</li>
+        <li>If there's nothing to change, it says so: “No document changes: the matches are no longer there”.</li>
+        <li>If there are open documents with unsaved changes, it warns they'll be saved: “1 open document will be saved with the text you see now”.</li>
+        <li>Confirm with <span class="ui">Replace in the project</span> or close with <span class="ui">Cancel</span>.</li>
+      </ol>
+
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>Replace in the whole project is the most dangerous operation in the program after deleting: it touches files you aren't looking at. Read the summary before confirming, and keep a copy of the project folder if the change is big. There's no global undo.</p>
+      </div>
+
+      <h2>Truncated searches</h2>
+      <p>If a project is huge and there are hundreds of matches, the result list is cut off with a “(list truncated)” notice. The replacement still reaches all of them: the cut is only in the view.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="06-capitulos-y-escenas.html"><span class="dir">Previous</span>Chapters and scenes</a>
+      <a class="next" href="08-fichas.html"><span class="dir">Next</span>Cards: characters and places</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

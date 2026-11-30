@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buscar y reemplazar — Manual de Corpustory</title>
 <meta name="description" content="Buscar en el documento, en las pestañas abiertas o en todo el proyecto, y reemplazar sin romper nada.">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="topbar">
   <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
-  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
   <div class="topbar-actions">
     <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
     <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
@@ -50,7 +50,7 @@
       <p>Se llama <strong>Buscar y reemplazar</strong> y aparece debajo de la cabecera del documento.</p>
       <ul>
         <li><span class="ui">Buscar en</span>: el alcance. Tres opciones: <span class="ui">Documento actual</span>, <span class="ui">Pestañas abiertas</span> y <span class="ui">Todo el proyecto</span>.</li>
-        <li><span class="ui">Buscar</span>: la caja de texto, con el ejemplo «Texto a buscar». Busca mientras escribís; no hace falta presionar nada.</li>
+        <li><span class="ui">Buscar</span>: la caja de texto, con el ejemplo «Texto a buscar». Busca mientras escribes; no hace falta presionar nada.</li>
         <li>Flechas para ir a la coincidencia <strong>anterior</strong> y <strong>siguiente</strong>.</li>
         <li>El contador: <span class="ui">1 coincidencia</span>, <span class="ui">7 coincidencias</span>, <span class="ui">Sin resultados</span> o la posición actual como <span class="ui">3 de 7</span>.</li>
         <li>Dos casillas: <span class="ui">Distinguir mayúsculas y minúsculas</span> y <span class="ui">Solo palabras completas</span>.</li>
@@ -62,12 +62,12 @@
       <p>Buscando <code>luna</code> con «Distinguir mayúsculas y minúsculas» tildado, <em>luna</em> aparece y <em>Luna</em> no. Destildada, aparecen las dos.</p>
       <p>Buscando <code>sol</code> con «Solo palabras completas», <em>sol</em> aparece y <em>solo</em>, <em>consolar</em> o <em>Soledad</em> no.</p>
 
-      <h2>Qué pasa cuando elegís una coincidencia</h2>
+      <h2>Qué pasa cuando eliges una coincidencia</h2>
       <p>Al hacer clic en un resultado, el texto se selecciona en la vista que tengas abierta y la pantalla se desplaza hasta ahí. El resultado muestra la línea (<code>L84</code>) y el fragmento con la palabra resaltada.</p>
       <p>La selección se ve con el color de selección normal del texto. No hay un resaltado permanente de todas las coincidencias a la vez: se ve la que estás mirando.</p>
 
       <h2>Reemplazar</h2>
-      <p>Con <span class="ui">Reemplazar</span> cambiás la coincidencia actual, una por una. Con <span class="ui">Reemplazar todo</span>, todas las de ese documento de una vez.</p>
+      <p>Con <span class="ui">Reemplazar</span> cambias la coincidencia actual, una por una. Con <span class="ui">Reemplazar todo</span>, todas las de ese documento de una vez.</p>
       <p>Después de reemplazar, el panel avisa cuántas cambió: «Se reemplazó 1 coincidencia», «Se reemplazaron 12 coincidencias» o «No hay ninguna coincidencia que reemplazar».</p>
       <div class="callout">
         <span class="callout-title">Nota</span>
@@ -81,12 +81,12 @@
         <li>Después resume: «Se reemplazará «viejo» por «nuevo»» y «12 coincidencia(s) en 5 documento(s)».</li>
         <li>Si no hay nada que cambiar, lo dice: «Ningún documento cambia: las coincidencias ya no están».</li>
         <li>Si hay documentos abiertos con cambios sin guardar, avisa que se van a guardar: «1 documento abierto se guardará con el texto que ves ahora».</li>
-        <li>Confirmás con <span class="ui">Reemplazar en el proyecto</span> o cerrás con <span class="ui">Cancelar</span>.</li>
+        <li>Confirmas con <span class="ui">Reemplazar en el proyecto</span> o cierras con <span class="ui">Cancelar</span>.</li>
       </ol>
 
       <div class="callout warn">
         <span class="callout-title">Cuidado</span>
-        <p>Reemplazar en todo el proyecto es la operación más peligrosa del programa después de eliminar: toca archivos que no estás mirando. Leé el resumen antes de confirmar, y tené una copia de la carpeta del proyecto si el cambio es grande. No hay deshacer global.</p>
+        <p>Reemplazar en todo el proyecto es la operación más peligrosa del programa después de eliminar: toca archivos que no estás mirando. Lee el resumen antes de confirmar, y ten una copia de la carpeta del proyecto si el cambio es grande. No hay deshacer global.</p>
       </div>
 
       <h2>Búsquedas truncadas</h2>
@@ -107,7 +107,7 @@
     <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
     <button class="btn" id="searchClose" type="button">Esc</button>
   </div>
-  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <p class="search-hint" id="searchStatus">Escribe al menos dos letras.</p>
   <ul class="search-results" id="searchResults"></ul>
 </dialog>
 
@@ -116,7 +116,7 @@
   <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
 </footer>
 
-<script src="assets/nav.js"></script>
-<script src="assets/app.js"></script>
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
 </body>
 </html>

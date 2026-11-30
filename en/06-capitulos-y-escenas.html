@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapters and scenes — Corpustory Manual</title>
+<meta name="description" content="How the manuscript is organized in Corpustory: chapters, container chapters, scenes or sections, order and files.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Everyday work</p>
+      <h1>Chapters and scenes</h1>
+      <p class="lead">The manuscript is a two-step ladder: chapters on top, scenes inside. Both are documents that open and get written the same way; what changes is how they're ordered.</p>
+
+      <h2>Two levels, and nothing more</h2>
+      <p>There are no parts, no volumes, no acts inside the manuscript. There are chapters, and inside each chapter, smaller units. If you need to group in a different way, it's done with tags or with a board.</p>
+      <p>The inner unit has a different name depending on the project's class:</p>
+      <ul>
+        <li><strong>Scene</strong> in a novel or an RPG campaign.</li>
+        <li><strong>Section</strong> in a thesis, a game manual, an article or an essay.</li>
+      </ul>
+      <p>It's the same thing with two names. The buttons will say <span class="ui">New scene</span> or <span class="ui">New section</span> as appropriate, and this manual explains the novel case.</p>
+
+      <h2>Creating a chapter</h2>
+      <p>The <span class="ui">+</span> on the Manuscript section is called <span class="ui">New chapter</span>. The form asks for the usual —name, description, tags— plus one important decision: <span class="ui">Content</span>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Option</th><th>What it means</th></tr></thead>
+          <tbody>
+            <tr><td>No content</td><td>The chapter is only a grouping device: it has no file of its own, you can't write inside it. This is what you'd normally choose for a novel's chapter.</td></tr>
+            <tr><td>Blank</td><td>Creates a new empty file to write directly in the chapter. Useful for a thesis, where the chapter carries the text.</td></tr>
+            <tr><td>From a file…</td><td>Uses a <code>.md</code> file you already have on your computer, without having to retype it.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>When editing a chapter, the form shows a badge stating its situation: <span class="ui">With linked file</span> or <span class="ui">No content (container chapter)</span>.</p>
+
+      <h3>Converting a chapter into a container</h3>
+      <p>If a chapter has its own file and you want it to become just a grouping device, its menu offers <span class="ui">Convert to container</span>. It asks first, and the confirm button says <span class="ui">Yes, convert chapter</span>.</p>
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>Before converting, save whatever text is inside: the chapter will stop having its own file. If the text was valuable, move it to a scene or keep it in a separate file.</p>
+      </div>
+
+      <h2>Creating a scene</h2>
+      <p>Inside a chapter, the <span class="ui">+ scenes</span> button adds a scene at the end. A scene always has its own file: that's where the text goes.</p>
+      <p>A chapter without scenes shows: “This chapter has no scenes”. A manuscript with nothing shows: “No chapters. Create the first one”.</p>
+      <p>If a scene feels too small for you and you'd rather write a whole chapter in one document, there are three ways: write in a chapter with a file, create the scene and not think of it as a scene, or split the chapter into several scenes. The structure is flexible, but it's best to pick one and stick with it: the outline and the export respect it.</p>
+
+      <h2>The order</h2>
+      <p>The tree's order is the manuscript's order. It's changed by dragging with the <span class="ui">⠿</span> handle:</p>
+      <ul>
+        <li>Drag a chapter above or below another to rearrange the work.</li>
+        <li>Drag a scene within its chapter to change the order of the scenes.</li>
+        <li>Drag a scene onto another chapter to move it there; it's added at the end.</li>
+      </ul>
+      <p>While you drag, a line shows where it will land. To move a scene with the menu instead of the mouse, there's <span class="ui">Move to chapter…</span>.</p>
+      <p>The order matters in three places: navigating with the ‹ › arrows in the header, the project outline and the export.</p>
+
+      <h2>What each row shows</h2>
+      <div class="split two">
+        <div>
+          <h3>A chapter</h3>
+          <ul>
+            <li>Its name and its tags.</li>
+            <li>The number of sources cited in its scenes: <code>3 source(s)</code>, if there are any.</li>
+            <li>The number of words in the whole chapter.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>A scene</h3>
+          <ul>
+            <li>Its name and its tags.</li>
+            <li>The sources it cites: <code>2 sources</code>.</li>
+            <li>Its word count.</li>
+          </ul>
+        </div>
+      </div>
+      <p>The Manuscript section's counter sums it all: <code>12 ch. · 48,320</code> means twelve chapters and forty-eight thousand three hundred and twenty words.</p>
+
+      <h2>Changing a document's file</h2>
+      <p>When a chapter or a scene already exists but you want it to use a different file, the menu has <span class="ui">Change file</span> (or <span class="ui">Link document</span> if it doesn't have one yet).</p>
+      <p>If the document has unsaved changes, the application asks: “This document has unsaved changes. Do you want to continue? The changes will be saved to the file you choose.” Cancelling is the safe option.</p>
+      <p>This also works for recovering a deleted document: you create the chapter or the scene again and link the <code>.md</code> that was left in the folder.</p>
+
+      <h2>Deleting chapters and scenes</h2>
+      <p>Each row's menu has <span class="ui">Delete</span>, with confirmation by name. The <code>.md</code> file is not deleted from disk. What does go are the links: the bibliography citations in that document stop counting, and the timeline events that mentioned it lose the link.</p>
+
+      <h2>The status mark</h2>
+      <p>A document's header can show a status mark (for example, “draft” or “reviewed”) and the tree row can show it too. Today there's no field in the application to write it: it shows only if the data exists by another route. In practice, you won't see it, and you don't need to look for it.</p>
+
+      <h2>The bibliography inside the manuscript</h2>
+      <p>If the project has the bibliography active and hasn't generated its list yet, at the end of the chapter list the <span class="ui">Add bibliography</span> button appears. It creates a special chapter, with its own name, that has no file: its content is generated automatically from the cited sources.</p>
+      <p>That document opens like any other, but you don't write in it: you fix it by editing the sources. Its position in the tree decides where the list appears in the exported book.</p>
+      <p>The details are in <a href="11-bibliografia.html">Bibliography and citations</a>.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="05-escribir.html"><span class="dir">Previous</span>Writing</a>
+      <a class="next" href="07-buscar-y-reemplazar.html"><span class="dir">Next</span>Find and replace</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

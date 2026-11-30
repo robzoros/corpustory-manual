@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before you start — Corpustory Manual</title>
+<meta name="description" content="What you need to use Corpustory, how to open it, and what a project is before creating the first one.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Getting started</p>
+      <h1>Before you start</h1>
+      <p class="lead">Corpustory is a desktop application: a program that installs on your computer and works offline, like any other. Before you create your first project, there are four things worth understanding.</p>
+
+      <h2>1. What you need to open it</h2>
+      <p>It runs on Windows, macOS and Linux. If you received it as an installer, it installs like any program: double-click, next, next, done. If you received it as a standalone executable file, you open it with a double click without installing anything.</p>
+      <p>You don't need internet, an account, or to register anything. The application doesn't send your texts to any server: they stay on your disk.</p>
+
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>On Windows, the first time you open it, the system may ask whether you trust the program because it doesn't come from a store. This is normal for programs distributed outside official stores: choose “More info” and “Run anyway” if the file came from a source you trust.</p>
+      </div>
+
+      <h2>2. What a “project” is</h2>
+      <p>Everything in Corpustory revolves around a project. A project is a <strong>folder</strong> on your computer that brings together everything for one work: the texts, the characters, the notes, the timeline, the bibliography and an internal index the application uses to keep it organized.</p>
+      <p>One project per work. A novel is one project; a thesis is another; a game manual is another. You can have as many as you like and open them one at a time.</p>
+
+      <div class="schematic" role="img" aria-label="A project folder scheme with its files">
+        <div class="sch-bar"><span class="sch-dots"><i></i><i></i><i></i></span> My-novel.corpustory</div>
+        <div class="sch-body" style="grid-template-columns: 1fr; min-height: 0;">
+          <div class="sch-main" style="font-family: var(--font-mono); font-size: 0.76rem; gap: 4px;">
+            <div>📁 <strong>My-novel.corpustory/</strong></div>
+            <div style="padding-left: 14px;">📄 chapter-01.md &nbsp;<span class="muted">← the text of one document</span></div>
+            <div style="padding-left: 14px;">📄 scene-01-01.md</div>
+            <div style="padding-left: 14px;">📄 character-ana.md</div>
+            <div style="padding-left: 14px;">📁 assets/ &nbsp;<span class="muted">← the images you inserted</span></div>
+            <div style="padding-left: 14px;">📁 bibliography/ &nbsp;<span class="muted">← the mirror of the library</span></div>
+            <div style="padding-left: 14px;">🗄 project.db &nbsp;<span class="muted">← the index: who is who, what order, which relations</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="font-size: 0.9rem;">Each document's content is a text file. The index stores only the organization: names, order, links and tags.</p>
+
+      <h2>3. Your texts can be read without Corpustory</h2>
+      <p>Each document is saved as a <code>.md</code> file, which is plain text with a few marks for bold, headings and lists. That format is called <strong>Markdown</strong>.</p>
+      <p>This means three good things:</p>
+      <ul>
+        <li>Your texts will keep existing even if the program disappears.</li>
+        <li>They can be opened with any text editor, on any computer.</li>
+        <li>A copy of the project folder is a complete and sufficient backup.</li>
+      </ul>
+      <p>You don't need to learn Markdown to work. The application has a visual view that shows the formatted text and a Markdown view for anyone who wants to see the marks. Both write to the same file.</p>
+
+      <h2>4. What Corpustory does not do</h2>
+      <p>So you don't waste time looking for what isn't there:</p>
+      <ul>
+        <li><strong>It is not a classic word processor.</strong> There are no columns, no floating text boxes, no fine typography control. Formatting aims to make the text look good and export well.</li>
+        <li><strong>It doesn't work in the cloud.</strong> There is no online sync or versions: the project lives on your disk (or in your cloud folder, if you put it there).</li>
+        <li><strong>It doesn't check spelling automatically.</strong> You can paste the text into your favorite spell checker whenever you like.</li>
+        <li><strong>It doesn't manage changes between authors.</strong> One person per project at a time; if you need to split the work, each person uses their own folder.</li>
+      </ul>
+
+      <h2>Where to go next</h2>
+      <p>That's all you need. The next step is creating the project:</p>
+      <p><a href="02-tu-primer-proyecto.html">Your first project →</a></p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="index.html"><span class="dir">Previous</span>Home</a>
+      <a class="next" href="02-tu-primer-proyecto.html"><span class="dir">Next</span>Your first project</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common problems — Corpustory Manual</title>
+<meta name="description" content="What to do when Corpustory doesn't save, won't open a project, can't find an image or won't export. Symptom, cause and solution.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Finishing and settings</p>
+      <h1>Common problems</h1>
+      <p class="lead">Almost everything that looks like an error has a simple explanation. These are the situations that happen most often, with what to do in each one.</p>
+
+      <div class="callout danger">
+        <span class="callout-title">First of all</span>
+        <p>If you're afraid you've lost work, don't close the application. Copy the text you see on screen somewhere else, and then check this page. Closing is the only thing that can't be undone.</p>
+      </div>
+
+      <h2>“I wrote, switched documents, and when I came back it was all empty”</h2>
+      <p>It shouldn't happen: the application saves every keystroke in memory and restores the document when you open it. If it happens, check whether you closed the tab instead of switching documents. Closing a tab discards the in-memory draft, though you can open the document again and, if it was saved to disk, the last save appears.</p>
+      <p>If the text wasn't saved and the tab closed, it can't be recovered from the application. It may still be in the file: open the <code>.md</code> in the project's folder with any text editor.</p>
+
+      <h2>“I close the window and it asks me about unsaved changes”</h2>
+      <p>That's the notice working. It means there's written text that isn't on disk yet. Your options are:</p>
+      <ul>
+        <li><strong>Cancel</strong>, go back to the application, press <kbd>Ctrl</kbd>+<kbd>S</kbd>, and then close.</li>
+        <li>Accept, and lose whatever was written since the last save.</li>
+      </ul>
+
+      <h2>“I can't find where to turn on autosave”</h2>
+      <p>It doesn't exist. The application doesn't save on its own. The way to lose nothing is to save often with <kbd>Ctrl</kbd>+<kbd>S</kbd>. It's the most important limitation of this version.</p>
+
+      <h2>“The document could not be saved” appears</h2>
+      <p>The file could not be written. The usual causes:</p>
+      <ul>
+        <li>The project's folder was moved, renamed or disconnected (a USB stick you pulled out).</li>
+        <li>The disk is full.</li>
+        <li>The file is open in another program that has it locked.</li>
+      </ul>
+      <p>What to do: try <span class="ui">Retry</span> on the notice; copy the text somewhere else just in case; check the folder is still where it was; close the other program. The text isn't lost: it's still on screen.</p>
+
+      <h2>“The project could not be opened”</h2>
+      <p>The folder you chose isn't a project. It has to be the one containing the <code>project.db</code> file. If you chose the folder above (the one containing the project folder), or a subfolder inside it, the application won't recognize it.</p>
+
+      <h2>“A section of the tree is missing”</h2>
+      <p>The module is switched off. It's turned on in <span class="path"><span>File</span><span class="sep">›</span><span>Project modules…</span></span>. Switching a module off deletes nothing: the content is still there.</p>
+
+      <h2>“The sidebar disappeared”</h2>
+      <p>It got hidden. Bring it back with the ☰ button on the top bar or in <span class="path"><span>View</span><span class="sep">›</span><span>Show sidebar</span></span>.</p>
+
+      <h2>“Image not found”</h2>
+      <p>The image file is no longer in the project's <code>assets/</code> folder: it was moved, renamed or deleted. The text isn't lost. To fix it, choose the image again from the document (it gets copied again) or correct the path in the Markdown view.</p>
+      <p>Remember that images are copied into the project: moving the original image doesn't break anything, because the one being used is the copy.</p>
+
+      <h2>“The image cannot be inserted”</h2>
+      <p>There's no open project. Images can only be inserted inside a project, because they're saved next to the documents. Open or create a project and try again.</p>
+
+      <h2>“The comment cannot contain “--””</h2>
+      <p>Comments use a Markdown mark that closes with two hyphens. If the text has two hyphens in a row, the mark would break. Write “a hyphen and another one” or replace <code>--</code> with <code>—</code> (an em dash).</p>
+
+      <h2>“A citation appears as a broken citation”</h2>
+      <p>The source that citation used no longer exists: it was deleted, or its citation key changed. Click the citation and choose another source, or recreate the missing source with the same key. The <strong>Broken citations</strong> notice on the bibliography panel takes you straight to the document where the problem is.</p>
+
+      <h2>“Fields missing for “title”: Publisher, Year”</h2>
+      <p>It's not an error: it's a notice. The source can still be saved, but the citation will come out incomplete according to the standard you chose. Fill in those fields when you can.</p>
+
+      <h2>“The bibliography list is empty”</h2>
+      <p>It can be one of three things: there are no cited sources in the manuscript; the <span class="ui">Final list</span> setting is on “Cited sources only” and you haven't cited anything yet; or a profile and style haven't been chosen on the bibliography panel. The document itself tells you which of the three it is.</p>
+
+      <h2>“The project's CSL file doesn't match the library”</h2>
+      <p>Someone edited the project folder's <code>sources.json</code> file by hand. The application doesn't overwrite your edit. If you want it to match the library again, use <span class="ui">Regenerate the file</span>; if the manual edit was the right one, do nothing and keep working in the application.</p>
+
+      <h2>“A button is gray and does nothing”</h2>
+      <p>There are four options that don't exist yet and so are disabled: the document snapshots (top right and on the format bar), <span class="ui">Undo</span> and <span class="ui">Redo</span> on the Edit menu, the <span class="ui">Distraction-free mode</span> and the two Help menu items. They aren't broken: they aren't built yet.</p>
+      <p>Undo and redo do work inside the editor, with <kbd>Ctrl</kbd>+<kbd>Z</kbd> and <kbd>Ctrl</kbd>+<kbd>Y</kbd>.</p>
+
+      <h2>“In the Markdown view I see HTML tags”</h2>
+      <p>Those are complex tables the application saves as HTML so they don't get deformed. They look fine in the visual view and export fine. There's nothing to fix.</p>
+
+      <h2>“The board looks empty”</h2>
+      <p>You're probably zoomed way in. Use the <span class="ui">−</span> button to zoom out, or the mouse wheel. The cards are still where you left them.</p>
+
+      <h2>“It can't find a word I know is there”</h2>
+      <p>Check, in this order:</p>
+      <ol class="steps">
+        <li>The scope: <span class="ui">Current document</span> doesn't search the rest of the project.</li>
+        <li>The <span class="ui">Whole words only</span> checkbox: if you search for “house” and the word is “houses”, it won't appear.</li>
+        <li>The <span class="ui">Match case</span> checkbox.</li>
+        <li>If the text is in a document you never saved, it's still searchable: the search looks at what's in memory.</li>
+      </ol>
+
+      <h2>“The export fails or comes out incomplete”</h2>
+      <ul>
+        <li>Save everything before exporting (<kbd>Ctrl</kbd>+<kbd>S</kbd>).</li>
+        <li>Check the chosen scope: “The open document only” exports one scene, not the book.</li>
+        <li>Images broken on screen also come out broken in the file.</li>
+        <li>If there's an error notice, use <span class="ui">Copy details</span> to keep the exact message: that's what's needed to diagnose it.</li>
+      </ul>
+
+      <h2>“I want a backup”</h2>
+      <p>Copy the whole project folder somewhere else, with the application closed. That's it: it includes the texts, the images, the library and the index. To go back, open the copy with <span class="ui">Open project</span>.</p>
+      <div class="callout tip">
+        <span class="callout-title">Tip</span>
+        <p>Before a big operation —replace in the whole project, converting chapters to containers, deleting a timeline— copy the folder with the date in the name. It costs ten seconds and saves you a bad moment.</p>
+      </div>
+
+      <h2>“Can I open the same project in two windows?”</h2>
+      <p>Not a good idea. Two instances writing to the same files and the same index can overwrite each other, and the result is lost content without warning. One project, one window.</p>
+
+      <h2>“I work in a cloud folder”</h2>
+      <p>You can, and it's comfortable for automatic backup. Keep in mind that the cloud service may be slow to sync, and that two computers opening the same project at once create the same problem as two windows. To work on two machines, copy the folder when you finish.</p>
+
+      <h2>If none of this solves the problem</h2>
+      <p>Before reporting it, gather three pieces of information:</p>
+      <ol class="steps">
+        <li>The notice's exact message, with <span class="ui">Copy details</span> if available.</li>
+        <li>What you were doing right before.</li>
+        <li>Whether the problem happens in all projects or only in one.</li>
+      </ol>
+      <p>With that, anyone who knows the application can diagnose it in minutes.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="16-atajos-de-teclado.html"><span class="dir">Previous</span>Keyboard shortcuts</a>
+      <a class="next" href="18-glosario.html"><span class="dir">Next</span>Glossary of terms</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
