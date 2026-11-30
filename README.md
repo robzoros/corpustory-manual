@@ -67,13 +67,13 @@ En Windows, `py -m http.server 8000` si `python` no está en el PATH.
 1. Sube el repositorio a GitHub.
 2. *Settings → Pages*.
 3. En *Build and deployment*, *Source*: **Deploy from a branch**.
-4. Rama **main** y carpeta **/ (root)**. Guardar.
+4. Rama **master** y carpeta **/ (root)**. Guardar.
 5. En un minuto el sitio está en `https://<usuario>.github.io/corpustory-manual/`.
 
 **Opción B — con el workflow incluido:**
 
 El repositorio trae `.github/workflows/pages.yml`, que publica en cada push a
-`main`. Para usarlo, en *Settings → Pages* elige *Source*: **GitHub Actions** y
+`master`. Para usarlo, en *Settings → Pages* elige *Source*: **GitHub Actions** y
 haz un push. La opción A no necesita el workflow; las dos funcionan.
 
 Los enlaces son relativos, así que el sitio funciona igual en la raíz de un
