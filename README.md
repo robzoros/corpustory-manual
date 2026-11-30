@@ -8,7 +8,20 @@ GitHub Pages lo publica tal cual, desde la raíz del repositorio.
 
 ## Contenido
 
-| Archivo | Capítulo |
+El manual está en dos idiomas, con la misma estructura de páginas:
+
+| Carpeta | Idioma | Nota |
+| --- | --- | --- |
+| `es/` | Español de España | Las 19 páginas del manual + `nav.js` |
+| `en/` | English | Misma estructura, traducida |
+| `assets/` | — | Estilos (`site.css`), comportamiento (`app.js`) y logo, compartidos por los dos idiomas |
+
+La raíz contiene solo `index.html` (redirige al idioma preferido: guardado en
+localStorage o idioma del navegador) y `404.html` para GitHub Pages.
+
+### Páginas del manual
+
+| Archivo (`es/…` y `en/…`) | Capítulo |
 | --- | --- |
 | `index.html` | Portada y mapa del manual |
 | `01-antes-de-empezar.html` | Qué es un proyecto y qué hace falta para abrirlo |
@@ -30,10 +43,11 @@ GitHub Pages lo publica tal cual, desde la raíz del repositorio.
 | `17-problemas-frecuentes.html` | Síntoma, causa y solución |
 | `18-glosario.html` | Los términos de la aplicación |
 
-`assets/` contiene la hoja de estilos (`site.css`), el comportamiento del sitio
-(`app.js`), el índice de capítulos (`nav.js`) y el logo.
+Cada idioma tiene su propio `nav.js` (la única lista de páginas: alimenta la
+navegación lateral y el buscador). El botón **EN/ES** de la barra superior lleva
+a la página equivalente del otro idioma.
 
-## Ver el sitio en tu computadora
+## Ver el sitio en tu ordenador
 
 Con el doble clic en `index.html` alcanza para leer, pero la búsqueda necesita un
 servidor (los navegadores no leen archivos locales con `fetch`). Para probarlo
@@ -50,7 +64,7 @@ En Windows, `py -m http.server 8000` si `python` no está en el PATH.
 
 **Opción A — sin configuración, desde la rama:**
 
-1. Subí el repositorio a GitHub.
+1. Sube el repositorio a GitHub.
 2. *Settings → Pages*.
 3. En *Build and deployment*, *Source*: **Deploy from a branch**.
 4. Rama **main** y carpeta **/ (root)**. Guardar.
@@ -59,29 +73,28 @@ En Windows, `py -m http.server 8000` si `python` no está en el PATH.
 **Opción B — con el workflow incluido:**
 
 El repositorio trae `.github/workflows/pages.yml`, que publica en cada push a
-`main`. Para usarlo, en *Settings → Pages* elegí *Source*: **GitHub Actions** y
-hacé un push. La opción A no necesita el workflow; las dos funcionan.
+`main`. Para usarlo, en *Settings → Pages* elige *Source*: **GitHub Actions** y
+haz un push. La opción A no necesita el workflow; las dos funcionan.
 
 Los enlaces son relativos, así que el sitio funciona igual en la raíz de un
 dominio propio o en un subdirectorio como `/corpustory-manual/`.
 
 ## Cómo agregar o cambiar un capítulo
 
-1. Copiá cualquier página `.html` de la raíz y renombrala con el número que le
+1. Copia cualquier página `.html` de `es/` y renómbrala con el número que le
    toca: `19-mi-capitulo.html`.
-2. Cambiá el `<title>`, la descripción, la miga (`class="eyebrow"`), el `<h1>` y
+2. Cambia el `<title>`, la descripción, la miga (`class="eyebrow"`), el `<h1>` y
    el contenido.
-3. Agregá el capítulo en `assets/nav.js`: es la única lista de páginas, y de ahí
-   salen la navegación lateral y el buscador.
-4. Actualizá los enlaces `Anterior` y `Siguiente` de las páginas vecinas y el
-   mapa de la portada.
+3. Añade el capítulo en `es/nav.js` (y su equivalente en `en/nav.js`).
+4. Actualiza los enlaces `Anterior` y `Siguiente` de las páginas vecinas y el
+   mapa de la portada (en los dos idiomas).
 
 El JS del sitio genera la navegación, el índice lateral de cada página, los
 anclajes de los títulos y el buscador. No hay nada más que mantener.
 
 ## Convenciones de escritura
 
-- **Español rioplatense**, con voseo («hacé», «abrí», «elegí»), como en la
+- **Español de España**, con tuteo («haz», «abre», «elige»), como en la
   interfaz de la aplicación.
 - Las etiquetas de la interfaz se escriben con `<span class="ui">Guardado</span>`:
   son las mismas palabras que el lector ve en pantalla.
