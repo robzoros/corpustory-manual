@@ -3,13 +3,72 @@
 (function () {
   "use strict";
 
+  var LANG = document.documentElement.lang === "en" ? "en" : "es";
+
+  var STRINGS = {
+    es: {
+      themeToLight: "Cambiar al tema claro",
+      themeToDark: "Cambiar al tema oscuro",
+      anchor: "Enlace a esta sección",
+      tocTitle: "En esta página",
+      searchShort: "Escribe al menos dos letras. Busca por nombre de opción o por lo que quieres hacer.",
+      searchFail: "No se pudo leer el manual para buscar. Abre el sitio desde un servidor (por ejemplo, GitHub Pages) o usa el índice de la izquierda.",
+      searching: "Buscando…",
+      noResults: "Sin resultados para «{q}».",
+      oneResult: "1 resultado",
+      manyResults: "{n} resultados",
+      switchLabel: "Cambiar al inglés",
+      switchChip: "EN"
+    },
+    en: {
+      themeToLight: "Switch to the light theme",
+      themeToDark: "Switch to the dark theme",
+      anchor: "Link to this section",
+      tocTitle: "On this page",
+      searchShort: "Type at least two letters. Search by option name, or by what you want to do.",
+      searchFail: "The manual could not be read for searching. Open the site from a server (for example, GitHub Pages) or use the index on the left.",
+      searching: "Searching…",
+      noResults: "No results for “{q}”.",
+      oneResult: "1 result",
+      manyResults: "{n} results",
+      switchLabel: "Switch to Spanish",
+      switchChip: "ES"
+    }
+  };
+
+  var S = STRINGS[LANG];
+  var OTHER = LANG === "en" ? "es" : "en";
+  var LANG_KEY = "corpustory-manual-lang";
+
+  function fill(template, values) {
+    return template.replace(/\{(\w+)\}/g, function (_, key) {
+      return values[key] != null ? String(values[key]) : "";
+    });
+  }
+
   var PAGES = (window.CORPUSTORY_MANUAL || []).reduce(function (all, group) {
     return all.concat(group.pages);
   }, []);
 
   function here() {
     var parts = location.pathname.split("/");
-    return parts[parts.length - 1] || "index.html";
+    var last = parts[parts.length - 1] || "";
+    // URLs de directorio (p. ej. /es/): la página servida es index.html
+    if (!/\.html?$/i.test(last)) return "index.html";
+    return last;
+  }
+
+  function initLangSwitch() {
+    try { localStorage.setItem(LANG_KEY, LANG); } catch (error) { /* sin almacenamiento */ }
+    var actions = document.querySelector(".topbar-actions");
+    if (!actions) return;
+    var link = document.createElement("a");
+    link.className = "lang-btn";
+    link.href = "../" + OTHER + "/" + here();
+    link.textContent = S.switchChip;
+    link.setAttribute("aria-label", S.switchLabel);
+    link.title = S.switchLabel;
+    actions.insertBefore(link, actions.firstChild);
   }
 
   /* ------------------------------------------------------------ navegación */
@@ -94,7 +153,7 @@
       var isDark = theme === "dark" ||
         (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
       btn.textContent = isDark ? "☀" : "☾";
-      btn.setAttribute("aria-label", isDark ? "Cambiar al tema claro" : "Cambiar al tema oscuro");
+      btn.setAttribute("aria-label", isDark ? S.themeToLight : S.themeToDark);
       btn.setAttribute("aria-pressed", isDark ? "true" : "false");
     }
   }
@@ -136,7 +195,7 @@
 
     Array.prototype.forEach.call(headings, function (heading) {
       if (!heading.id) {
-        var base = slugify(heading.textContent) || "seccion";
+        var base = slugify(heading.textContent) || "section";
         var id = base;
         var n = 2;
         while (used[id] || document.getElementById(id)) { id = base + "-" + n++; }
@@ -147,7 +206,7 @@
       var link = document.createElement("a");
       link.className = "anchor";
       link.href = "#" + heading.id;
-      link.setAttribute("aria-label", "Enlace a esta sección");
+      link.setAttribute("aria-label", S.anchor);
       link.textContent = "#";
       heading.appendChild(link);
     });
@@ -166,7 +225,7 @@
 
     var title = document.createElement("p");
     title.className = "toc-title";
-    title.textContent = "En esta página";
+    title.textContent = S.tocTitle;
 
     var list = document.createElement("ol");
     var links = {};
@@ -207,7 +266,7 @@
 
   /* ------------------------------------------------------------- búsqueda */
 
-  var SEARCH_CACHE = "corpustory-manual-index-v1";
+  var SEARCH_CACHE = "corpustory-manual-index-" + LANG + "-v1";
   var indexPromise = null;
   var results = [];
   var activeResult = -1;
@@ -314,14 +373,14 @@
 
     var trimmed = query.trim();
     if (trimmed.length < 2) {
-      status.textContent = "Escribí al menos dos letras. Buscá por nombre de opción o por lo que querés hacer.";
+      status.textContent = S.searchShort;
       return;
     }
 
-    status.textContent = "Buscando…";
+    status.textContent = S.searching;
     buildIndex().then(function (index) {
       if (!index.length) {
-        status.textContent = "No se pudo leer el manual para buscar. Abrí el sitio desde un servidor (por ejemplo, GitHub Pages) o usá el índice de la izquierda.";
+        status.textContent = S.searchFail;
         return;
       }
       var needle = normalize(trimmed);
@@ -340,13 +399,13 @@
       results = hits.slice(0, 14);
 
       if (!results.length) {
-        status.textContent = "Sin resultados para «" + trimmed + "».";
+        status.textContent = fill(S.noResults, { q: trimmed });
         return;
       }
 
       status.textContent = results.length === 1
-        ? "1 resultado"
-        : results.length + " resultados";
+        ? S.oneResult
+        : fill(S.manyResults, { n: results.length });
 
       results.forEach(function (hit, position) {
         var item = document.createElement("li");
@@ -455,6 +514,7 @@
 
   function start() {
     initTheme();
+    initLangSwitch();
     renderNav();
     initDrawer();
     initHeadings();

@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cronología — Manual de Corpustory</title>
 <meta name="description" content="La cronología de Corpustory: escalas de niveles y unidades, eventos con fechas, hilos paralelos y correspondencias entre cronologías.">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="topbar">
   <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
-  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
   <div class="topbar-actions">
     <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
     <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
@@ -30,11 +30,11 @@
     <article>
       <p class="eyebrow">Materiales del proyecto</p>
       <h1>Cronología</h1>
-      <p class="lead">Una cronología es una línea de tiempo con eventos. Sirve para una saga de novelas, para la historia de un mundo inventado o para ordenar los hechos de una tesis. Lo que la distingue es la <strong>escala</strong>: el calendario que usás para decir cuándo pasa cada cosa.</p>
+      <p class="lead">Una cronología es una línea de tiempo con eventos. Sirve para una saga de novelas, para la historia de un mundo inventado o para ordenar los hechos de una tesis. Lo que la distingue es la <strong>escala</strong>: el calendario que usas para decir cuándo pasa cada cosa.</p>
 
       <h2>Crear una cronología</h2>
       <p>El <span class="ui">+</span> de la sección Cronología se llama <span class="ui">Nueva cronología</span> y pide una sola cosa: <span class="ui">Nombre de la cronología</span>. Si queda vacío, avisa «Escribe un nombre».</p>
-      <p>Podés tener varias en el mismo proyecto: la historia del mundo, la vida de un personaje, los hechos de la trama. Se cuenta cuántas hay y cuántos eventos suman: <code>2 cron. · 14</code>.</p>
+      <p>Puedes tener varias en el mismo proyecto: la historia del mundo, la vida de un personaje, los hechos de la trama. Se cuenta cuántas hay y cuántos eventos suman: <code>2 cron. · 14</code>.</p>
       <p>La fila de cada cronología muestra <span class="ui">Sin escala</span> o la cantidad de niveles (<code>3 niveles</code>), y al desplegarla aparecen sus eventos, cada uno con su fecha o con <span class="ui">Sin fecha</span>.</p>
 
       <h2>La escala: cómo se cuenta el tiempo</h2>
@@ -47,9 +47,9 @@
           <thead><tr><th>Campo</th><th>Qué significa</th></tr></thead>
           <tbody>
             <tr><td>Nivel n</td><td>El número del nivel en la escalera, contado desde arriba.</td></tr>
-            <tr><td>Tipo de unidad</td><td><span class="ui">Numerado</span> (1, 2, 3…), <span class="ui">Con nombre</span> (un nombre propio por unidad) o <span class="ui">Lista predefinida</span> (una lista cerrada que definís vos).</td></tr>
+            <tr><td>Tipo de unidad</td><td><span class="ui">Numerado</span> (1, 2, 3…), <span class="ui">Con nombre</span> (un nombre propio por unidad) o <span class="ui">Lista predefinida</span> (una lista cerrada que defines tú).</td></tr>
             <tr><td>Numeración</td><td><span class="ui">Reinicia en cada unidad superior</span> (el 1 vuelve a empezar en cada era) o <span class="ui">Continúa desde el inicio</span> (los números no se reinician nunca).</td></tr>
-            <tr><td>Unidades del nivel inferior por unidad</td><td>Cuántas unidades del nivel de abajo entran en una de este nivel. Si un año tiene doce meses, acá va 12.</td></tr>
+            <tr><td>Unidades del nivel inferior por unidad</td><td>Cuántas unidades del nivel de abajo entran en una de este nivel. Si un año tiene doce meses, aquí va 12.</td></tr>
             <tr><td>Duración</td><td>Cuánto dura una unidad, en la unidad del nivel inferior.</td></tr>
             <tr><td>Duración en «nivel superior»</td><td>La misma duración expresada más arriba. Dejarla vacía significa <span class="ui">Abierta</span>.</td></tr>
           </tbody>
@@ -60,7 +60,7 @@
 
       <div class="callout tip">
         <span class="callout-title">Truco</span>
-        <p>Empezá con dos niveles y crecé cuando haga falta. Una escala de dos niveles (<em>Año › Mes</em>) cubre casi todo; los niveles extra se agregan cuando la historia se mueve también en siglos o en horas.</p>
+        <p>Empieza con dos niveles y crece cuando haga falta. Una escala de dos niveles (<em>Año › Mes</em>) cubre casi todo; los niveles extra se agregan cuando la historia se mueve también en siglos o en horas.</p>
       </div>
 
       <h2>Los eventos</h2>
@@ -81,7 +81,7 @@
       </div>
 
       <h3>El selector de fecha</h3>
-      <p>Se arma con la escala de la cronología: elegís nivel por nivel. Los botones <span class="ui">Aproximada</span> marcan una fecha dudosa y <span class="ui">Sin fecha</span> la borra. Se agrega con <span class="ui">Añadir fecha</span>.</p>
+      <p>Se arma con la escala de la cronología: eliges nivel por nivel. Los botones <span class="ui">Aproximada</span> marcan una fecha dudosa y <span class="ui">Sin fecha</span> la borra. Se agrega con <span class="ui">Añadir fecha</span>.</p>
       <p>Si la cronología todavía no tiene escala, el selector lo dice: «Esta cronología todavía no tiene una escala definida». En ese caso se puede escribir la fecha como texto libre y dejar la fecha fina para más adelante.</p>
 
       <h3>Editar y eliminar eventos</h3>
@@ -118,7 +118,7 @@
       <p>Pregunta con el detalle completo: «¿Eliminar la cronología «nombre»? Se eliminarán también sus 14 eventos y las fichas dejarán de aparecer en esta cronología.»</p>
       <div class="callout warn">
         <span class="callout-title">Cuidado</span>
-        <p>Los eventos se van con la cronología y no se pueden recuperar. Las fichas quedan enteras: solo pierden la pertenencia a esa línea de tiempo. Si los eventos importaban, exportá antes una copia del proyecto.</p>
+        <p>Los eventos se van con la cronología y no se pueden recuperar. Las fichas quedan enteras: solo pierden la pertenencia a esa línea de tiempo. Si los eventos importaban, exporta antes una copia del proyecto.</p>
       </div>
     </article>
 
@@ -136,7 +136,7 @@
     <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
     <button class="btn" id="searchClose" type="button">Esc</button>
   </div>
-  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <p class="search-hint" id="searchStatus">Escribe al menos dos letras.</p>
   <ul class="search-results" id="searchResults"></ul>
 </dialog>
 
@@ -145,7 +145,7 @@
   <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
 </footer>
 
-<script src="assets/nav.js"></script>
-<script src="assets/app.js"></script>
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
 </body>
 </html>

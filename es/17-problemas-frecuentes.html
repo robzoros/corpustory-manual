@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Problemas frecuentes — Manual de Corpustory</title>
 <meta name="description" content="Qué hacer cuando Corpustory no guarda, no abre un proyecto, no encuentra una imagen o no exporta. Síntoma, causa y solución.">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="topbar">
   <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Mostrar el índice del manual">☰</button>
-  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
   <div class="topbar-actions">
     <button class="btn" id="searchBtn" aria-haspopup="dialog">Buscar <kbd>Ctrl K</kbd></button>
     <button class="btn btn-icon" id="themeBtn" aria-label="Cambiar el tema">☾</button>
@@ -34,12 +34,12 @@
 
       <div class="callout danger">
         <span class="callout-title">Antes que nada</span>
-        <p>Si tenés miedo de haber perdido trabajo, no cierres la aplicación. Copiá el texto que veas en pantalla a otro lado, y después revisá esta página. Cerrar es lo único que no tiene vuelta atrás.</p>
+        <p>Si tienes miedo de haber perdido trabajo, no cierres la aplicación. Copia el texto que veas en pantalla a otro lugar, y después revisa esta página. Cerrar es lo único que no tiene vuelta atrás.</p>
       </div>
 
-      <h2>«Escribí, cambié de documento y al volver estaba todo vacío»</h2>
-      <p>No debería pasar: la aplicación guarda cada tecla en memoria y restaura el documento al abrirlo. Si pasa, revisá si cerraste la pestaña en lugar de cambiar de documento. Cerrar una pestaña descarta el borrador en memoria, aunque se puede volver a abrir el documento y, si estaba guardado en disco, aparece lo último guardado.</p>
-      <p>Si el texto no estaba guardado y la pestaña se cerró, no hay forma de recuperarlo desde la aplicación. Sí puede estar en el archivo: abrí el <code>.md</code> de la carpeta del proyecto con cualquier editor de texto.</p>
+      <h2>«Escribo, cambio de documento y al volver está todo vacío»</h2>
+      <p>No debería pasar: la aplicación guarda cada tecla en memoria y restaura el documento al abrirlo. Si pasa, revisa si cerraste la pestaña en lugar de cambiar de documento. Cerrar una pestaña descarta el borrador en memoria, aunque se puede volver a abrir el documento y, si estaba guardado en disco, aparece lo último guardado.</p>
+      <p>Si el texto no estaba guardado y la pestaña se cerró, no hay forma de recuperarlo desde la aplicación. Sí puede estar en el archivo: abre el <code>.md</code> de la carpeta del proyecto con cualquier editor de texto.</p>
 
       <h2>«Cierro la ventana y me pregunta por cambios sin guardar»</h2>
       <p>Es el aviso funcionando. Significa que hay texto escrito que todavía no está en el disco. Las opciones son:</p>
@@ -54,14 +54,14 @@
       <h2>«Aparece No se pudo guardar el documento»</h2>
       <p>El archivo no se pudo escribir. Las causas habituales:</p>
       <ul>
-        <li>La carpeta del proyecto se movió, se renombró o está desconectada (un pendrive que sacaste).</li>
+        <li>La carpeta del proyecto se movió, se renombró o está desconectada (una memoria USB que desconectaste).</li>
         <li>El disco está lleno.</li>
         <li>El archivo está abierto por otro programa que lo bloquea.</li>
       </ul>
-      <p>Qué hacer: probar <span class="ui">Reintentar</span> en el aviso; copiar el texto a otro lado por las dudas; revisar que la carpeta siga donde estaba; cerrar el otro programa. El texto no se perdió: sigue en pantalla.</p>
+      <p>Qué hacer: probar <span class="ui">Reintentar</span> en el aviso; copiar el texto a otro lugar por las dudas; revisar que la carpeta siga donde estaba; cerrar el otro programa. El texto no se perdió: sigue en pantalla.</p>
 
       <h2>«No se pudo abrir el proyecto»</h2>
-      <p>La carpeta elegida no es un proyecto. Tiene que ser la que contiene el archivo <code>project.db</code>. Si elegiste la carpeta de arriba (la que contiene a la del proyecto), o una subcarpeta de adentro, la aplicación no la reconoce.</p>
+      <p>La carpeta elegida no es un proyecto. Tiene que ser la que contiene el archivo <code>project.db</code>. Si elegiste la carpeta de arriba (la que contiene la del proyecto), o una subcarpeta situada dentro, la aplicación no la reconoce.</p>
 
       <h2>«Falta una sección del árbol»</h2>
       <p>El módulo está apagado. Se activa en <span class="path"><span>Archivo</span><span class="sep">›</span><span>Módulos del proyecto…</span></span>. Apagar un módulo no borra nada: el contenido sigue ahí.</p>
@@ -70,26 +70,26 @@
       <p>Se ocultó. Se recupera con el botón ☰ de la barra superior o en <span class="path"><span>Ver</span><span class="sep">›</span><span>Mostrar barra lateral</span></span>.</p>
 
       <h2>«No se encuentra la imagen»</h2>
-      <p>El archivo de la imagen ya no está en la carpeta <code>assets/</code> del proyecto: se movió, se renombró o se borró. El texto no se perdió. Para arreglarlo, elegí de nuevo la imagen desde el documento (se vuelve a copiar) o corregí la ruta en la vista Markdown.</p>
-      <p>Recordá que las imágenes se copian adentro del proyecto: mover la imagen original de lugar no rompe nada, porque la que se usa es la copia.</p>
+      <p>El archivo de la imagen ya no está en la carpeta <code>assets/</code> del proyecto: se movió, se renombró o se borró. El texto no se perdió. Para arreglarlo, elige de nuevo la imagen desde el documento (se vuelve a copiar) o corrige la ruta en la vista Markdown.</p>
+      <p>Recuerda que las imágenes se copian dentro del proyecto: mover la imagen original de sitio no rompe nada, porque la que se usa es la copia.</p>
 
       <h2>«No se puede insertar la imagen»</h2>
-      <p>No hay un proyecto abierto. Las imágenes solo se pueden insertar dentro de un proyecto, porque se guardan junto a los documentos. Abrí o creá un proyecto y volvé a intentar.</p>
+      <p>No hay un proyecto abierto. Las imágenes solo se pueden insertar dentro de un proyecto, porque se guardan junto a los documentos. Abre o crea un proyecto y vuelve a intentar.</p>
 
       <h2>«El comentario no puede contener «--»»</h2>
-      <p>Los comentarios usan una marca de Markdown que se cierra con dos guiones. Si el texto tiene dos guiones seguidos, la marca se rompería. Escribí «un guion y otro» o reemplazá <code>--</code> por <code>—</code> (un guion largo).</p>
+      <p>Los comentarios usan una marca de Markdown que se cierra con dos guiones. Si el texto tiene dos guiones seguidos, la marca se rompería. Escribe «un guion y otro» o reemplaza <code>--</code> por <code>—</code> (un guion largo).</p>
 
       <h2>«Una cita aparece como cita rota»</h2>
-      <p>La fuente que esa cita usaba ya no existe: se eliminó, o se cambió su clave de cita. Hacé clic en la cita y elegí otra fuente, o volvé a crear la fuente que faltaba con la misma clave. El aviso <strong>Citas rotas</strong> del panel de bibliografía lleva directo al documento donde está el problema.</p>
+      <p>La fuente que esa cita usaba ya no existe: se eliminó, o se cambió su clave de cita. Haz clic en la cita y elige otra fuente, o vuelve a crear la fuente que faltaba con la misma clave. El aviso <strong>Citas rotas</strong> del panel de bibliografía lleva directo al documento donde está el problema.</p>
 
       <h2>«Faltan campos para «título»: Editorial, Año»</h2>
-      <p>No es un error: es un aviso. La fuente se puede guardar igual, pero la cita va a salir incompleta según la norma que elegiste. Completá esos campos cuando puedas.</p>
+      <p>No es un error: es un aviso. La fuente se puede guardar igual, pero la cita va a salir incompleta según la norma que elegiste. Completa esos campos cuando puedas.</p>
 
       <h2>«La lista de bibliografía está vacía»</h2>
       <p>Puede ser una de tres cosas: no hay fuentes citadas en el manuscrito; el ajuste <span class="ui">Lista final</span> está en «Solo fuentes citadas» y todavía no citaste nada; o falta elegir perfil y estilo en el panel de bibliografía. El propio documento dice cuál de las tres es.</p>
 
       <h2>«El archivo CSL del proyecto no coincide con la biblioteca»</h2>
-      <p>Alguien editó a mano el archivo <code>sources.json</code> de la carpeta del proyecto. La aplicación no pisa tu edición. Si querés que vuelva a coincidir con la biblioteca, usá <span class="ui">Regenerar el archivo</span>; si la edición a mano era la buena, no hagas nada y seguí trabajando en la aplicación.</p>
+      <p>Alguien editó a mano el archivo <code>sources.json</code> de la carpeta del proyecto. La aplicación no pisa tu edición. Si quieres que vuelva a coincidir con la biblioteca, usa <span class="ui">Regenerar el archivo</span>; si la edición a mano era la buena, no hagas nada y sigue trabajando en la aplicación.</p>
 
       <h2>«Un botón está en gris y no hace nada»</h2>
       <p>Hay cuatro opciones que todavía no existen y por eso están deshabilitadas: las instantáneas del documento (arriba a la derecha y en la barra de formato), <span class="ui">Deshacer</span> y <span class="ui">Rehacer</span> del menú Editar, el <span class="ui">Modo sin distracciones</span> y las dos ayudas del menú Ayuda. No están rotas: no están hechas.</p>
@@ -99,40 +99,40 @@
       <p>Son tablas complejas que la aplicación guarda como HTML para que no se deformen. Se ven bien en la vista visual y se exportan bien. No hay nada que arreglar.</p>
 
       <h2>«El tablero se ve vacío»</h2>
-      <p>Probablemente estás con mucho zoom. Usá el botón <span class="ui">−</span> para alejar, o la rueda del mouse. Las fichas siguen donde las dejaste.</p>
+      <p>Probablemente estás con mucho zoom. Usa el botón <span class="ui">−</span> para alejar, o la rueda del ratón. Las fichas siguen donde las dejaste.</p>
 
       <h2>«No encuentra una palabra que sé que está»</h2>
-      <p>Revisá, en este orden:</p>
+      <p>Revisa, en este orden:</p>
       <ol class="steps">
         <li>El alcance: <span class="ui">Documento actual</span> no busca en el resto del proyecto.</li>
-        <li>La casilla <span class="ui">Solo palabras completas</span>: si buscás «casa» y la palabra es «casas», no aparece.</li>
+        <li>La casilla <span class="ui">Solo palabras completas</span>: si buscas «casa» y la palabra es «casas», no aparece.</li>
         <li>La casilla <span class="ui">Distinguir mayúsculas y minúsculas</span>.</li>
         <li>Si el texto está en un documento que nunca guardaste, igual se busca: la búsqueda mira lo que hay en memoria.</li>
       </ol>
 
       <h2>«La exportación falla o sale incompleta»</h2>
       <ul>
-        <li>Guardá todo antes de exportar (<kbd>Ctrl</kbd>+<kbd>S</kbd>).</li>
-        <li>Revisá el alcance elegido: «Solo el documento abierto» exporta una escena, no el libro.</li>
+        <li>Guarda todo antes de exportar (<kbd>Ctrl</kbd>+<kbd>S</kbd>).</li>
+        <li>Revisa el alcance elegido: «Solo el documento abierto» exporta una escena, no el libro.</li>
         <li>Las imágenes rotas en pantalla también salen rotas en el archivo.</li>
-        <li>Si hay un aviso de error, usá <span class="ui">Copiar detalle</span> para guardar el mensaje exacto: es lo que hace falta para diagnosticarlo.</li>
+        <li>Si hay un aviso de error, usa <span class="ui">Copiar detalle</span> para guardar el mensaje exacto: es lo que hace falta para diagnosticarlo.</li>
       </ul>
 
       <h2>«Quiero una copia de seguridad»</h2>
-      <p>Copiá la carpeta del proyecto completa a otro lado, con la aplicación cerrada. Eso es todo: incluye los textos, las imágenes, la biblioteca y el índice. Para volver atrás, abrí la copia con <span class="ui">Abrir proyecto</span>.</p>
+      <p>Copia la carpeta del proyecto completa a otro lugar, con la aplicación cerrada. Eso es todo: incluye los textos, las imágenes, la biblioteca y el índice. Para volver atrás, abre la copia con <span class="ui">Abrir proyecto</span>.</p>
       <div class="callout tip">
         <span class="callout-title">Truco</span>
-        <p>Antes de una operación grande —reemplazar en todo el proyecto, convertir capítulos en contenedores, eliminar una cronología— copiá la carpeta con la fecha en el nombre. Cuesta diez segundos y evita un mal rato.</p>
+        <p>Antes de una operación grande —reemplazar en todo el proyecto, convertir capítulos en contenedores, eliminar una cronología— copia la carpeta con la fecha en el nombre. Cuesta diez segundos y evita un mal rato.</p>
       </div>
 
       <h2>«¿Puedo abrir el mismo proyecto en dos ventanas?»</h2>
       <p>No conviene. Dos instancias escribiendo sobre los mismos archivos y el mismo índice pueden pisarse, y el resultado es contenido perdido sin aviso. Un proyecto, una ventana.</p>
 
       <h2>«Trabajo en una carpeta de nube»</h2>
-      <p>Se puede, y es cómodo para tener respaldo automático. Tené en cuenta que el servicio de nube puede tardar en sincronizar y que dos computadoras abriendo el mismo proyecto a la vez generan el mismo problema que dos ventanas. Para trabajar en dos máquinas, copiá la carpeta cuando termines.</p>
+      <p>Se puede, y es cómodo para tener respaldo automático. Ten en cuenta que el servicio de nube puede tardar en sincronizar y que dos ordenadores abriendo el mismo proyecto a la vez generan el mismo problema que dos ventanas. Para trabajar en dos ordenadores, copia la carpeta cuando termines.</p>
 
       <h2>Si nada de esto resuelve el problema</h2>
-      <p>Antes de reportarlo, reuní tres datos:</p>
+      <p>Antes de reportarlo, reúne tres datos:</p>
       <ol class="steps">
         <li>El mensaje exacto del aviso, con <span class="ui">Copiar detalle</span> si está disponible.</li>
         <li>Qué estabas haciendo justo antes.</li>
@@ -155,7 +155,7 @@
     <input id="searchInput" type="search" placeholder="Buscar una opción, un botón, un problema…" aria-label="Texto a buscar">
     <button class="btn" id="searchClose" type="button">Esc</button>
   </div>
-  <p class="search-hint" id="searchStatus">Escribí al menos dos letras.</p>
+  <p class="search-hint" id="searchStatus">Escribe al menos dos letras.</p>
   <ul class="search-results" id="searchResults"></ul>
 </dialog>
 
@@ -164,7 +164,7 @@
   <p>Sitio estático, sin rastreo y sin conexiones externas.</p>
 </footer>
 
-<script src="assets/nav.js"></script>
-<script src="assets/app.js"></script>
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
 </body>
 </html>
