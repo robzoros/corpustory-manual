@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corpustory Manual</title>
+<meta name="description" content="The Corpustory user manual for non-technical people: every option in the application explained step by step.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">User manual</p>
+      <h1>All of Corpustory, explained without jargon</h1>
+      <p class="lead">This manual walks through the whole application: every menu, every button, every window. It is written for someone who wants to write and organize their work, not for programmers. If something isn't here, it's because the application doesn't have it either.</p>
+
+      <h2>What Corpustory is and what it's for</h2>
+      <p>Corpustory is a desktop program for carrying long writing projects: a novel, a thesis, a tabletop game manual. Its strength isn't the text itself, but the organization.</p>
+      <p>All of the project's material lives together, close at hand:</p>
+      <ul>
+        <li>The <strong>manuscript</strong>, divided into chapters and scenes.</li>
+        <li>The <strong>cards</strong> for characters and places.</li>
+        <li>The research <strong>notes</strong> and the <strong>glossary</strong> of terms.</li>
+        <li>The <strong>timeline</strong> of events, with their dates and their crossings.</li>
+        <li>The <strong>bibliography</strong> with its sources and its citations.</li>
+        <li>The <strong>boards</strong>, for thinking with the pieces on the table.</li>
+      </ul>
+      <p>And at the end, the export: the complete manuscript goes out to Word, EPUB, a reading PDF (HTML), LaTeX or InDesign, with the index and the bibliography included.</p>
+
+      <h2>Three things worth knowing from day one</h2>
+      <div class="cards two">
+        <div class="card">
+          <span class="tag">Save</span>
+          <h3>Saving is up to you</h3>
+          <p>The application <strong>does not save to disk on its own</strong>. While you write, your text stays in memory and survives switching documents, but for it to end up in a file you have to save: <kbd>Ctrl</kbd> + <kbd>S</kbd> or <span class="path"><span>File</span><span class="sep">›</span><span>Save</span></span>.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Files</span>
+          <h3>Your texts are ordinary files</h3>
+          <p>Each document is a Markdown text file (<code>.md</code>). It can be opened with any editor and is readable even without Corpustory. Nobody locks you into a strange format.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Backup</span>
+          <h3>Everything lives in one folder</h3>
+          <p>The whole project fits in a single folder. Copying it to a USB stick is a complete backup. Once moved, it opens from the new location.</p>
+        </div>
+        <div class="card">
+          <span class="tag">No internet</span>
+          <h3>Works offline</h3>
+          <p>Writing, organizing and exporting need no internet. Only one thing uses it: filling in the details of a bibliographic source from its DOI, ISBN or web address.</p>
+        </div>
+      </div>
+
+      <h2>How to read this manual</h2>
+      <p>Words framed like this — <span class="ui">Saved</span>, <span class="ui">New chapter</span> — are exactly the ones you'll see on screen. When the manual says “the <span class="ui">+</span> button on Manuscript”, look for that button with that name.</p>
+      <p>Menu paths are shown as a chain: <span class="path"><span>File</span><span class="sep">›</span><span>Export…</span></span> means “open the File menu and choose Export”.</p>
+      <p>Colored boxes point out things you shouldn't skip:</p>
+      <div class="callout tip">
+        <span class="callout-title">Tip</span>
+        <p>A shortcut or a faster way to do the same thing.</p>
+      </div>
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>Something that could make you lose work or give you a result you didn't expect.</p>
+      </div>
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>A detail that explains how the application works on the inside, without jargon.</p>
+      </div>
+
+      <h2>Map of the manual</h2>
+      <ol class="steps">
+        <li><a href="01-antes-de-empezar.html">Before you start</a> — what a project is, what you need to open one, and what you don't need to know.</li>
+        <li><a href="02-tu-primer-proyecto.html">Your first project</a> — creating the project, choosing its class and its modules, understanding the folder it generates.</li>
+        <li><a href="03-la-pantalla.html">The screen</a> — the parts of the window, the six menus, the save indicator and the notices.</li>
+        <li><a href="04-el-arbol.html">The project tree</a> — the left column: create, edit, reorder, tag and delete.</li>
+        <li><a href="05-escribir.html">Writing</a> — tabs, the visual and Markdown views, the whole format bar and what each button does.</li>
+        <li><a href="06-capitulos-y-escenas.html">Chapters and scenes</a> — the structure of the manuscript, container chapters and ordering.</li>
+        <li><a href="07-buscar-y-reemplazar.html">Find and replace</a> — searching in a document, in open tabs or in the whole project.</li>
+        <li><a href="08-fichas.html">Cards: characters and places</a> — what a card stores, how it links to others and to the timeline.</li>
+        <li><a href="09-notas-y-glosario.html">Notes and glossary</a> — loose research and terms with a definition and a document of their own.</li>
+        <li><a href="10-cronologia.html">Timeline</a> — scales, events, parallel threads and how two timelines relate.</li>
+        <li><a href="11-bibliografia.html">Bibliography and citations</a> — sources, citation styles, notices and the generated final list.</li>
+        <li><a href="12-tableros.html">Boards</a> — thinking through the project with cards, sticky notes and connections.</li>
+        <li><a href="13-esquema.html">Project outline</a> — the table that shows the whole manuscript at a glance.</li>
+        <li><a href="14-exportar.html">Export</a> — the six formats, the options and the scope of each export.</li>
+        <li><a href="15-apariencia-e-idioma.html">Appearance and language</a> — six visual profiles, three languages and the working width.</li>
+        <li><a href="16-atajos-de-teclado.html">Keyboard shortcuts</a> — the complete list, separated by where each one works.</li>
+        <li><a href="17-problemas-frecuentes.html">Common problems</a> — what to do when something doesn't appear, doesn't save or won't export.</li>
+        <li><a href="18-glosario.html">Glossary of terms</a> — the words the application uses, explained.</li>
+      </ol>
+
+      <h2>What doesn't exist yet</h2>
+      <p>The application shows some options that aren't finished yet and appear in gray or with the word “coming soon”. This manual mentions them where relevant, but doesn't explain them as if they worked:</p>
+      <ul>
+        <li>The <strong>snapshot</strong> history for documents.</li>
+        <li>The <span class="ui">Undo</span> and <span class="ui">Redo</span> commands on the Edit menu (the editor's own ones do work).</li>
+        <li>The <strong>distraction-free mode</strong>.</li>
+        <li>The <span class="ui">Keyboard shortcuts</span> and <span class="ui">About</span> items on the Help menu.</li>
+      </ul>
+
+      <h2>An honest warning</h2>
+      <p>This manual describes one specific version of the application. If a new button shows up within a month, the button wins: the application is the source of truth, and this text follows along.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a class="next" href="01-antes-de-empezar.html"><span class="dir">Next</span>Before you start</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

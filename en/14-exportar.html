@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export — Corpustory Manual</title>
+<meta name="description" content="The Corpustory export window: six formats, cover, index, paper size, styles and the scope of the export.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Finishing and settings</p>
+      <h1>Export</h1>
+      <p class="lead">Exporting means turning the project into a file that can open in another program or be sent to someone: Word, EPUB, HTML, LaTeX or InDesign. It all comes out of the <strong>Export</strong> window.</p>
+
+      <h2>Before exporting</h2>
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>Save first with <kbd>Ctrl</kbd>+<kbd>S</kbd>. What gets exported is the manuscript; if your last stretch of changes isn't on disk, it may not appear in the exported file.</p>
+      </div>
+      <p>It opens from <span class="path"><span>File</span><span class="sep">›</span><span>Export…</span></span>. It's disabled when there's no open project.</p>
+
+      <h2>The six formats</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Format</th><th>File</th><th>What it's for</th></tr></thead>
+          <tbody>
+            <tr><td>Word</td><td><code>.docx</code></td><td>Handing it to an editor, a publishing house or a committee that asks for Word.</td></tr>
+            <tr><td>OpenDocument</td><td><code>.odt</code></td><td>The same, for LibreOffice and other free suites.</td></tr>
+            <tr><td>EPUB</td><td><code>.epub</code></td><td>An e-book: it opens on readers, tablets and Kindle with conversion.</td></tr>
+            <tr><td>Web page</td><td><code>.html</code></td><td>A file that opens in any browser, no programs needed.</td></tr>
+            <tr><td>LaTeX</td><td><code>.tex</code></td><td>For whoever typesets in LaTeX, or for a journal that asks for it.</td></tr>
+            <tr><td>InDesign</td><td><code>.icml</code></td><td>For entering editorial design work in InDesign.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>You choose by clicking the format's card. The active card stays marked; each card's description says who it's for.</p>
+
+      <h2>The options</h2>
+
+      <h3>Cover</h3>
+      <p>Two options: <span class="ui">Generate a cover with title and author</span> or <span class="ui">No cover</span>. A generated cover is just a title and an author, no design: fine for a draft or a reading PDF, not for publishing.</p>
+
+      <h3>Index</h3>
+      <p>Where the table of contents goes, with four answers: <span class="ui">At the end</span>, <span class="ui">At the start of the book</span>, <span class="ui">At the start of the page</span> or <span class="ui">At the start of the document</span>, and <span class="ui">No index</span>.</p>
+      <p>The index is built from the headings you used in the text. If a document has no headings, it contributes no lines to the index: that's why it's best to use <strong>Heading 1</strong> and <strong>Heading 2</strong> instead of bold for headers.</p>
+
+      <h3>Author in the metadata</h3>
+      <p>Stores the author's name inside the file, where e-book readers and management programs read it. It isn't visible in the text.</p>
+
+      <h3>Paper size</h3>
+      <p><span class="ui">A4</span>, <span class="ui">Letter</span> or <span class="ui">Legal</span>. It affects the exported document, not the application's screen.</p>
+
+      <h3>Styles</h3>
+      <p><span class="ui">Included in the file</span> or <span class="ui">Separate styles file</span>. Included is the normal case; separate serves when a designer will apply their own template.</p>
+
+      <h3>Bibliography</h3>
+      <p>The checkbox <span class="ui">Generate the bibliography with the project's citation style</span> builds the final list with the active style (APA 7, IEEE, etc.) and places it where the bibliography chapter is.</p>
+      <p>If you leave it unticked, the exported text keeps the in-text citations but doesn't add the list.</p>
+
+      <h2>The scope</h2>
+      <p>The part people forget the most: <strong>what</strong> gets exported.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Option</th><th>What it exports</th></tr></thead>
+          <tbody>
+            <tr><td>Whole project</td><td>The complete manuscript, in the tree's order.</td></tr>
+            <tr><td>One chapter only</td><td>A chapter, with its own text file.</td></tr>
+            <tr><td>A chapter and its scenes</td><td>The chapter and all the scenes it contains, in order.</td></tr>
+            <tr><td>The open document only</td><td>Only the document you have on screen. Ideal for sending a scene out for review.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>The side summary</h2>
+      <p>On one side, the window shows a <span class="ui">What's included</span> summary with three lines: the <strong>content</strong> (how many documents), the <strong>bibliography</strong> (whether it goes or not) and the <strong>destination</strong> (the chosen format). It's the last chance to notice you're not exporting the wrong chapter.</p>
+
+      <h2>Export and wait</h2>
+      <p>The <span class="ui">Export</span> button turns into <span class="ui">Exporting…</span> while it converts. Don't close the window during that time.</p>
+      <p>Afterwards it asks where to save the file. If something fails, an error notice appears in the bottom-right corner with the details: <span class="ui">Copy details</span> is for pasting into a message if you need help. <span class="ui">Cancel</span> closes the window without exporting.</p>
+
+      <h2>What to check in the exported file</h2>
+      <ol class="steps">
+        <li>That the index has all the entries and none it shouldn't.</li>
+        <li>That the images are there: a broken image in the application also comes out broken in the export.</li>
+        <li>That the bibliography is complete and ordered the way you expect.</li>
+        <li>That the in-text citations read well, with their parentheses and pages.</li>
+        <li>That the order is the tree's order: if a chapter ended up at the end by accident, it's fixed in the manuscript and exported again.</li>
+      </ol>
+
+      <h2>Indexes on their own</h2>
+      <p>If you only want a list of headings to paste somewhere else, no export is needed: <span class="path"><span>File</span><span class="sep">›</span><span>Document index</span></span> or <span class="path"><span>File</span><span class="sep">›</span><span>Project index</span></span> build that list and copy it to the clipboard.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="13-esquema.html"><span class="dir">Previous</span>Project outline</a>
+      <a class="next" href="15-apariencia-e-idioma.html"><span class="dir">Next</span>Appearance and language</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibliography and citations — Corpustory Manual</title>
+<meta name="description" content="The Corpustory source library: citation styles, source types, citations in the text, notices and the generated final list.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Project materials</p>
+      <h1>Bibliography and citations</h1>
+      <p class="lead">The application stores the sources once and builds the citations, the final list and the format of each one by itself, according to the style you choose. You write the text; you don't touch the syntax.</p>
+
+      <h2>The three pieces</h2>
+      <div class="cards two">
+        <div class="card">
+          <span class="tag">Library</span>
+          <h3>The sources</h3>
+          <p>Each book, article, page or interview you're going to cite. They're loaded once and reused.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Text</span>
+          <h3>The citations</h3>
+          <p>Marks inside the manuscript that say “this source is cited here”. They're inserted from the editor.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Result</span>
+          <h3>The final list</h3>
+          <p>The bibliography chapter, generated from the citations. You don't write it: you fix it by editing the sources.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Rules</span>
+          <h3>The style</h3>
+          <p>APA, Harvard, Chicago, MLA, IEEE, Vancouver… It decides how each citation is written and how the list is ordered.</p>
+        </div>
+      </div>
+
+      <h2>Library settings</h2>
+      <p>Above the bibliography panel there are four settings. They change how all the project's citations are formatted.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Setting</th><th>Options</th><th>What it decides</th></tr></thead>
+          <tbody>
+            <tr><td>Profile</td><td>Academic · General</td><td>The starting point of the rules: stricter for academic work, more flexible for a general book.</td></tr>
+            <tr><td>Citation style</td><td>APA 7 · Harvard · Chicago (author-date) · MLA 9 · IEEE · Vancouver · Chicago (notes-bibliography) · ISO 690 · Simple format</td><td>How each citation is written in the text and in the list.</td></tr>
+            <tr><td>Final list</td><td>Cited sources only · Cited and consulted</td><td>Which sources enter the list: the ones you cited, or also the ones you read without citing.</td></tr>
+            <tr><td>Document language</td><td>Spanish · English</td><td>The words the norm itself translates: “and”, “et al.”, “p.” / “pp.”.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>There's also a checkbox: <span class="ui">Include the bibliography in the word count</span>. It's there so the project's count tells the truth when the list is part of the submitted document.</p>
+
+      <h3>Before saving the settings</h3>
+      <p>Until you confirm, the application shows a proposal and says so: “Proposal according to the project's class; it hasn't been saved yet”. The <span class="ui">Use these settings</span> button fixes it.</p>
+      <p>If you change style family (say, from APA 7 to IEEE), a confirmation appears comparing <span class="ui">Current style</span> and <span class="ui">New style</span>: <span class="ui">Apply style</span> or <span class="ui">Cancel</span>. It's a change that touches every citation in the project, so it's best decided early.</p>
+
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>The application applies the citation standard and its general rules, not every exception of the standard or each journal's variants. If your institution demands something very particular, review the list before submitting. The panel warns you about this too.</p>
+      </div>
+
+      <h2>Adding a source</h2>
+      <p>The <span class="ui">+</span> on the Bibliography section is called <span class="ui">New source</span>. The form changes with the type, but it almost always has these parts:</p>
+
+      <h3>The details</h3>
+      <ul>
+        <li><span class="ui">Source type</span>: Book, Book chapter, Journal article, Thesis or academic work, Web page, Report, Other, Newspaper article, Conference paper, Blog post, Interview, Film or video, Legal or normative work, Archive or manuscript.</li>
+        <li><span class="ui">Title</span>. It's the only really essential thing.</li>
+        <li><span class="ui">Authorship</span>: you add a person with <span class="ui">Add author</span> or an institution with <span class="ui">Add literal authorship</span>. Each author has their own remove button.</li>
+        <li><span class="ui">Year or date</span>, <span class="ui">Language</span>, <span class="ui">DOI</span>, <span class="ui">ISBN</span>, <span class="ui">URL</span>.</li>
+        <li><span class="ui">“Type” fields</span>: the ones that type needs (publisher, volume, pages, conference, jurisdiction…). They change with the chosen type.</li>
+        <li><span class="ui">Your own notes</span>: for you, they aren't cited.</li>
+      </ul>
+
+      <h3>The citation key</h3>
+      <p>It's the short name the application uses internally: <code>garcia2021</code>. It's proposed automatically from the author and the year (<span class="ui">Generated preview: garcia2021</span>) and can be typed by hand. Letters and numbers are allowed, no accents, spaces or symbols.</p>
+      <p>If you change it, the application says how many existing citations were updated: “The key “garcia2021” was changed to “garcia2022”. Citations updated: 7 in 3 document(s)”, or “No citation used it”.</p>
+
+      <h3>The two previews</h3>
+      <p>The form shows how it's going to look: <span class="ui">Citation in the text · APA 7</span> and <span class="ui">Reference in the list</span>. You see the result before saving, with the active style.</p>
+      <p>If something the standard needs is missing, it warns without blocking: “Fields missing for “title”: Publisher, Year. You can still save.”</p>
+
+      <h3>Autocomplete</h3>
+      <p>Above the form there's a field: <span class="ui">Complete from a DOI, an ISBN or a web address</span>. You paste the data and choose:</p>
+      <ul>
+        <li><span class="ui">Search in Crossref</span> for DOIs of articles and academic books.</li>
+        <li><span class="ui">Search in Open Library</span> for ISBNs of books.</li>
+        <li><span class="ui">Use this address</span> for a web page.</li>
+      </ul>
+      <p>While it checks, it says <span class="ui">Looking it up…</span>. This <strong>uses the internet</strong>: the application sends the data you pasted to the corresponding service. If you have no connection, fill in the fields by hand.</p>
+
+      <h2>Organizing the library</h2>
+      <p>Rows show <code>Author (year) · Title</code>, with <span class="ui">Author unknown</span> or <span class="ui">n. d.</span> when the date is missing, plus their colored tags, a dot if the source has notices and the number of citations.</p>
+
+      <h3>Collections</h3>
+      <p>They're folders inside the library: “theoretical framework”, “interviews”, “primary sources”. They're created by typing the name and pressing <span class="ui">Create</span>. If there are none: “No collections yet”.</p>
+      <p>Deleting a collection asks for confirmation and makes it clear: “Delete this collection? The sources will remain in the library.”</p>
+
+      <h3>Attachments and links</h3>
+      <p>When editing a source, two more parts appear:</p>
+      <ul>
+        <li><span class="ui">Attachments</span>: the PDF or photocopy of the source, with <span class="ui">Add attachment…</span> and <span class="ui">Unlink</span>.</li>
+        <li><span class="ui">Linked with</span>: research notes, cards, glossary terms and timeline events, with <span class="ui">Link</span> and <span class="ui">Remove link</span>.</li>
+      </ul>
+      <p>Besides that, each source lists where it's cited, in the <span class="ui">Cited in</span> section. If it isn't cited yet: “Not cited in the manuscript yet”.</p>
+
+      <h2>The bibliography notices</h2>
+      <p>The application reviews the library and warns when something doesn't add up. The notice groups are:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Notice</th><th>What it detects</th></tr></thead>
+          <tbody>
+            <tr><td>Broken citations</td><td>A citation in the text pointing to a source that no longer exists. The notice takes you to the document.</td></tr>
+            <tr><td>Uncited sources</td><td>Sources in the library that aren't cited in any document.</td></tr>
+            <tr><td>Missing fields</td><td>Data the style needs and that isn't there.</td></tr>
+            <tr><td>Possible duplicates</td><td>Two sources that look like the same work.</td></tr>
+            <tr><td>Inconsistent authors</td><td>The same author written two ways.</td></tr>
+            <tr><td>Citations without a locator</td><td>Citations without a page or section, when the standard asks for one.</td></tr>
+            <tr><td>No access date</td><td>Web pages cited without the date you consulted them.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If there's nothing: “No notices for now”.</p>
+
+      <h3>Silencing a notice</h3>
+      <p>Each notice has the <span class="ui">It's intentional</span> button. It silences it forever, only for that source and that notice. It's the way to say “I know, I left it like that on purpose” without the reminder coming back every session.</p>
+
+      <h2>Inserting a citation in the text</h2>
+      <p>In the editor, with the cursor where the citation goes: <span class="ui">Insert citation</span> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>. The <strong>Insert citation</strong> window opens.</p>
+      <ol class="steps">
+        <li>Find the source with <span class="ui">Search sources</span>: by author, title, year or key. If the library is empty it says so, and there's a <span class="ui">Create new source</span> button so you don't have to leave.</li>
+        <li>For each chosen source, adjust the <span class="ui">Mode</span>: <span class="ui">Parenthetical</span>, <span class="ui">Narrative</span> (the author as the subject of the sentence) or <span class="ui">Year only</span>.</li>
+        <li>Fill in <span class="ui">Locator</span> (the page), <span class="ui">Prefix</span> and <span class="ui">Suffix</span> if needed.</li>
+        <li><span class="ui">Insert citation</span>.</li>
+      </ol>
+      <p>In the text it appears as a chip with the citation already formatted: “(García, 2021, p. 23)”. Clicking it opens <strong>Edit citation</strong>, where you change the mode, the locator or the source, or choose <span class="ui">Delete citation</span>.</p>
+      <p>If the source of a citation disappears, the chip is marked as a <strong>broken citation</strong> and shows the raw text. It's fixed by editing the citation and choosing another source, or restoring the missing one.</p>
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>You can't insert a citation inside a table cell that has several paragraphs: the application forbids it with a notice. If you need to cite there, keep the cell down to one paragraph.</p>
+      </div>
+
+      <h2>The final list</h2>
+      <p>The bibliography chapter appears in the manuscript when you add it with <span class="ui">Add bibliography</span> (see <a href="06-capitulos-y-escenas.html">Chapters and scenes</a>). It opens like a document, but behaves differently:</p>
+      <ul>
+        <li>Its content is generated by itself, from the cited sources.</li>
+        <li>You don't write over it: if something is wrong, you fix it in the source.</li>
+        <li>Its position in the tree decides where it appears in the export.</li>
+      </ul>
+      <p>If there's still nothing to show, the document says so: “No sources cited in the manuscript yet” or “Choose a profile and a citation style in the library to see the list”.</p>
+
+      <h2>The mirror file</h2>
+      <p>The library copies itself to a <code>sources.json</code> file inside the project's folder. That file isn't the truth: it's a copy so you can take your data to another program (Zotero, for example).</p>
+      <p>If someone edits that file by hand, the application detects it and warns: “The project's CSL file doesn't match the library; neither has been modified”. It's resolved with <span class="ui">Regenerate the file</span>, which rewrites it from the library.</p>
+
+      <h2>Deleting a source</h2>
+      <p>It asks with the data that matters: “Cited in 4 places. Delete “title”?”. If you accept, those citations break and have to be repaired.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="10-cronologia.html"><span class="dir">Previous</span>Timeline</a>
+      <a class="next" href="12-tableros.html"><span class="dir">Next</span>Boards</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

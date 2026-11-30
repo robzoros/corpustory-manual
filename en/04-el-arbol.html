@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The project tree — Corpustory Manual</title>
+<meta name="description" content="The Corpustory sidebar: sections, counters, creating, editing, reordering, tagging and deleting project items.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Everyday work</p>
+      <h1>The project tree</h1>
+      <p class="lead">It's the left column: the index of everything the project contains. Almost everything you create starts here, with a <span class="ui">+</span> button.</p>
+
+      <h2>What's at the very top</h2>
+      <p>The project search: <span class="ui">Search the project…</span>. Type and press <kbd>Enter</kbd>, or use <kbd>Ctrl</kbd> + <kbd>K</kbd> from anywhere. It searches all the documents at once and shows you the result with the line where it is, ready to open. It's explained in <a href="07-buscar-y-reemplazar.html">Find and replace</a>.</p>
+
+      <h2>The sections and their counters</h2>
+      <p>Each active module is a collapsible section. They always appear in the same order:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>Counter on the right</th><th>What it contains</th></tr></thead>
+          <tbody>
+            <tr><td>Boards</td><td>—</td><td>The project's boards.</td></tr>
+            <tr><td>Manuscript (or Thesis, Manual, Article)</td><td><code>3 ch. · 4,210</code></td><td>Chapters, their scenes, and the total word count.</td></tr>
+            <tr><td>Characters</td><td>number</td><td>Character cards.</td></tr>
+            <tr><td>Places</td><td>number</td><td>Place cards.</td></tr>
+            <tr><td>Notes</td><td>number</td><td>Research notes.</td></tr>
+            <tr><td>Glossary</td><td>number</td><td>Terms and their definitions.</td></tr>
+            <tr><td>Timeline</td><td><code>2 timel. · 14</code></td><td>Timelines and their number of events.</td></tr>
+            <tr><td>Bibliography</td><td><code>23 · 4 notices</code></td><td>Sources and pending notices (notices only appear when there are some).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Above each section there's a <span class="ui">+</span>. Hovering over it tells you what it creates: <span class="ui">New chapter</span>, <span class="ui">New scene</span>, <span class="ui">New character</span>, <span class="ui">New note</span>, <span class="ui">New term</span>, <span class="ui">New timeline</span>, <span class="ui">New source</span> or <span class="ui">New board</span>.</p>
+
+      <h3>Collapse and expand</h3>
+      <p>The little arrow next to the section's name collapses it. Collapsing deletes nothing and doesn't close half-filled forms: if you were creating a note and collapse the section, the note is still there when you expand it again.</p>
+
+      <h2>Create and edit: the same form</h2>
+      <p>When you create or edit any item in the tree, a form appears with these fields, depending on the type:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Field</th><th>What it is</th></tr></thead>
+          <tbody>
+            <tr><td><span class="ui">Name</span></td><td>The title you'll see in the tree. It's required.</td></tr>
+            <tr><td><span class="ui">Description</span></td><td>A short line, for you.</td></tr>
+            <tr><td><span class="ui">Card synopsis</span></td><td>A longer summary, shown in the outline and on the boards. Only when editing.</td></tr>
+            <tr><td><span class="ui">Tags</span></td><td>Words for grouping: “protagonist”, “act II”, “pending”.</td></tr>
+            <tr><td><span class="ui">Content</span></td><td>Three options: <span class="ui">No content</span>, <span class="ui">Blank</span> (creates a new empty file) or <span class="ui">From a file…</span> (uses a <code>.md</code> you already have).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The button confirms with <span class="ui">Create</span> or <span class="ui">Save</span>; while it works it says <span class="ui">Saving…</span>. <span class="ui">Cancel</span> closes without changes.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Tip</span>
+        <p>Tags are entered as chips: you type the word, press <kbd>Enter</kbd>, and it sticks. The application suggests the ones you already used in the project, so you don't end up with “protagonist” and “Protagonist” as two different things.</p>
+      </div>
+
+      <h2>The menu on each row</h2>
+      <p>Every row of the tree has a three-dot button announced as “Actions for “name””. All the operations for that item live there. There's no right-click menu: it's this little arrow.</p>
+      <p>What appears depends on the type:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Options</th></tr></thead>
+          <tbody>
+            <tr><td>Chapter</td><td>Edit · Change file (or Link document if it has none) · Convert to container · Delete</td></tr>
+            <tr><td>Scene</td><td>Edit · Change file · Move to chapter… · Delete</td></tr>
+            <tr><td>Card</td><td>Edit · Delete</td></tr>
+            <tr><td>Note</td><td>Edit · Convert to source · Delete</td></tr>
+            <tr><td>Glossary term</td><td>Edit · Open linked document · Change/Link document · Unlink document · Delete</td></tr>
+            <tr><td>Timeline</td><td>Edit scale · Rename · Delete</td></tr>
+            <tr><td>Bibliographic source</td><td>Edit · Delete</td></tr>
+            <tr><td>Board</td><td>Rename · Delete</td></tr>
+            <tr><td>Bibliography notice</td><td>It's intentional (stops reminding you)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Move, reorder and drag</h2>
+      <p>The little dot on the left of each row (<span class="ui">⠿</span>) is a handle: drag it to change the order.</p>
+      <ul>
+        <li>Chapters reorder among themselves.</li>
+        <li>Scenes reorder within their chapter, and can be dropped onto another chapter to move them there.</li>
+        <li>While you drag, a line marks where it will land.</li>
+      </ul>
+      <p>To move a scene without dragging: <span class="ui">Move to chapter…</span> in its menu. The window asks to “Move the scene “name” to the end of the destination chapter” and has a <span class="ui">Destination chapter</span> dropdown. The option is disabled when there's only one chapter: there would be nowhere to move it.</p>
+      <p>Rows can also be dragged onto an open board, to turn them into cards. That's covered in <a href="12-tableros.html">Boards</a>.</p>
+
+      <h2>Tags in the tree</h2>
+      <p>Rows show up to three colored dots, one per tag, plus a <code>+2</code> when there are more. The colors are assigned automatically and can repeat across different tags; the color means nothing by itself.</p>
+
+      <h2>Deleting: what it asks and what it takes</h2>
+      <p>Nothing is deleted with a single click. Each deletion asks for confirmation with the item's name:</p>
+      <ul>
+        <li><strong>Delete chapter</strong> / “Delete the scene “name”?”</li>
+        <li><strong>Delete card</strong> / “Delete the card “name”?”</li>
+        <li><strong>Delete note</strong> / “Delete the note “name”?”</li>
+        <li><strong>Delete term</strong> / “Delete the term “name”?”</li>
+        <li><strong>Delete source</strong> — also tells you how many places it's cited: “Cited in 4 places. Delete “title”?”</li>
+        <li><strong>Delete timeline</strong> — warns that its events go too, and that cards stop appearing in it.</li>
+      </ul>
+
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>Deleting an item from the tree removes it from the project. The <code>.md</code> file of that card or chapter is not deleted from your disk: it stays in the project's folder. If you change your mind, you can re-link it with <span class="ui">Change file</span> on a new item.</p>
+      </div>
+
+      <p>The only deletions that can't be undone in any way are those of content that only existed inside the application: glossary definitions, timeline events, source details and a board's sticky notes.</p>
+
+      <h2>Empty sections</h2>
+      <p>Each section explains what to do when it has nothing yet, with a short sentence: “No chapters. Create the first one”, “No characters”, “No research notes”, “No glossary terms”, “No bibliographic sources”, “No boards in this project yet”.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="03-la-pantalla.html"><span class="dir">Previous</span>The screen</a>
+      <a class="next" href="05-escribir.html"><span class="dir">Next</span>Writing</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

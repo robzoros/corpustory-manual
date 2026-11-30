@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first project — Corpustory Manual</title>
+<meta name="description" content="How to create a project in Corpustory: name, class, modules and folder. And how to open it again later.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Getting started</p>
+      <h1>Your first project</h1>
+      <p class="lead">Corpustory's first screen, when nothing is open yet, has the logo, one line of text and two buttons: <span class="ui">New project</span> and <span class="ui">Open project</span>. Everything starts there.</p>
+
+      <h2>Opening the application for the first time</h2>
+      <p>If it's your first time, you'll see that welcome screen and nothing more. No wizards, no tutorials, no accounts: the application opens and waits.</p>
+      <p>Once you've worked before, opening it will return automatically to the last project, exactly where you left it. To switch projects, use <span class="path"><span>File</span><span class="sep">›</span><span>Open project</span></span>.</p>
+
+      <h2>Creating a project: the “New project” window</h2>
+      <p>It opens from <span class="ui">New project</span> on the start screen, or from <span class="path"><span>File</span><span class="sep">›</span><span>New project</span></span>. It has five parts.</p>
+
+      <h3>Name and description</h3>
+      <p><span class="ui">Name</span> is the name you'll see on the top bar and in the tree. Accents and spaces are fine: “The House of the Tides” works perfectly.</p>
+      <p><span class="ui">Description (optional)</span> is a line for you: what the work is about, what stage it's at. It doesn't appear in the manuscript or in the export.</p>
+
+      <h3>Project class</h3>
+      <p>The class isn't a decorative label: it changes what the main section of the tree is called, what the units inside a chapter are called, and which bibliography profile is proposed.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Class</th><th>What it's for</th><th>The main section is called</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Novel</td><td>Long fiction</td><td>Manuscript, with <strong>scenes</strong></td></tr>
+            <tr><td>Thesis</td><td>Long academic work</td><td>Thesis, with <strong>sections</strong></td></tr>
+            <tr><td>Game manual</td><td>Tabletop game manuals</td><td>Manual, with <strong>sections</strong></td></tr>
+            <tr><td>Scientific article</td><td>Short publication with a bibliography</td><td>Article, with <strong>sections</strong></td></tr>
+            <tr><td>Essay</td><td>An argumentative text</td><td>Manuscript, with <strong>sections</strong></td></tr>
+            <tr><td>RPG campaign / World building</td><td>Materials for a world or a campaign</td><td>Manuscript, with <strong>scenes</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="font-size: 0.9rem;">The word “scene” or “section” is the one you'll see on the buttons: <span class="ui">New scene</span> or <span class="ui">New section</span>. It's chosen automatically based on the class.</p>
+
+      <h3>Modules</h3>
+      <p>Each module is one section of the tree: <strong>Manuscript</strong> (always on, it can't be switched off), <strong>Boards</strong>, <strong>Characters</strong>, <strong>Places</strong>, <strong>Notes</strong>, <strong>Glossary</strong>, <strong>Timeline</strong> and <strong>Bibliography</strong>.</p>
+      <p>Tick the ones you'll use. If in doubt, leave everything on: it doesn't get in the way, and you can always switch off whatever you don't use.</p>
+
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>Switching a module off only hides its block in the tree. Its content is not deleted, and it comes back when you switch it on again. The application says it in these words: “Turning off a module only hides its block: its content is not deleted and reappears if you turn it back on”.</p>
+      </div>
+
+      <h3>Where it's saved</h3>
+      <p><span class="ui">Folder</span> shows <span class="ui">Nothing selected</span> until you choose where to create the project with <span class="ui">Choose folder…</span>. Then the question <strong>Where do you want to create the project?</strong> appears, with two answers:</p>
+      <ul>
+        <li><strong>In a subfolder</strong> — creates a new folder inside the chosen one, named with whatever you type in <span class="ui">Subfolder name</span>. This is the recommended option: each project in its own folder.</li>
+        <li><strong>In the selected folder</strong> — uses that folder as is. Only a good idea if the folder is empty and used exclusively by this project.</li>
+      </ul>
+      <p>The subfolder name is suggested automatically as <code>my-novel.corpustory</code>. You can change it, but leaving it as is has one advantage: at a glance you can see that the folder is a project and not just any folder.</p>
+
+      <h3>Create</h3>
+      <p>The <span class="ui">Create project</span> button shows <span class="ui">Creating…</span> while it works. If something is missing, it creates nothing and tells you: “Write a name for the project” or “Select a folder where the project will be created”.</p>
+      <p><span class="ui">Cancel</span> closes the window without creating anything.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Tip</span>
+        <p>Save the project in a folder you already back up: the desktop, a documents folder you copy, or a cloud folder. Since the whole project is one folder, backing it up just means copying it.</p>
+      </div>
+
+      <h2>Opening a project that already exists</h2>
+      <p><span class="ui">Open project</span> — on the start screen or in <span class="path"><span>File</span><span class="sep">›</span><span>Open project</span></span> — opens your system's folder picker. Choose the project folder (the one containing <code>project.db</code>) and that's it.</p>
+      <p>If you choose a folder that isn't a project, the application won't open it and shows the notice <strong>The project could not be opened</strong> in the bottom-right corner.</p>
+
+      <h2>Changing the modules later</h2>
+      <p>At any time: <span class="path"><span>File</span><span class="sep">›</span><span>Project modules…</span></span>. It's the same checklist as at setup, with the same reminder that switching off doesn't delete anything. Confirm with <span class="ui">Save modules</span> and the tree is rebuilt instantly; <span class="ui">Cancel</span> changes nothing.</p>
+
+      <h2>What to check once the project is created</h2>
+      <ol class="steps">
+        <li>In the top left, the project's name next to “Corpustory”. If it doesn't match, you opened a different project.</li>
+        <li>On the left, the tree with the sections you ticked. If one is missing, check <span class="path"><span>File</span><span class="sep">›</span><span>Project modules…</span></span>.</li>
+        <li>In the center, an empty space with a notice. There's nothing to read yet: the first chapter is created from the tree.</li>
+      </ol>
+      <p>And with that you're ready to write. The next chapter explains the full screen; the project tree is the left column.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="01-antes-de-empezar.html"><span class="dir">Previous</span>Before you start</a>
+      <a class="next" href="03-la-pantalla.html"><span class="dir">Next</span>The screen</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

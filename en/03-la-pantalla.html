@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The screen — Corpustory Manual</title>
+<meta name="description" content="A map of the Corpustory window: top bar, menus, sidebar, tabs, document header, status bar and notices.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Getting started</p>
+      <h1>The screen</h1>
+      <p class="lead">The window always has the same zones, even as what they show changes. Recognizing them is half the work: you know where to look without hunting for it.</p>
+
+      <h2>Map of the window</h2>
+      <div class="schematic" role="img" aria-label="A scheme of the window with its six numbered zones">
+        <div class="sch-bar">
+          <span class="sch-dots"><i></i><i></i><i></i></span>
+          <span style="margin-left: 6px;">☰ &nbsp; <strong>Corpustory</strong> · My novel</span>
+          <span style="margin-left: auto;">File &nbsp; Edit &nbsp; View &nbsp; Appearance &nbsp; Language &nbsp; Help</span>
+          <span style="margin-left: 10px; border: 1px solid var(--line-2); border-radius: 999px; padding: 1px 7px;">Saved</span>
+        </div>
+        <div class="sch-body">
+          <div class="sch-side">
+            <div class="sch-slot">Search the project…</div>
+            <div class="sch-line short"></div>
+            <div class="sch-line mid"></div>
+            <div class="sch-line"></div>
+            <div class="sch-line mid"></div>
+            <div class="sch-line short"></div>
+          </div>
+          <div class="sch-main">
+            <div class="sch-tabs">
+              <span class="sch-slot" style="padding: 3px 8px;">Chapter 1 ×</span>
+              <span class="sch-slot" style="padding: 3px 8px;">Ana ×</span>
+              <span class="sch-slot" style="padding: 3px 8px;">Outline</span>
+            </div>
+            <div class="sch-slot"><strong>Chapter 1</strong> &nbsp; · &nbsp; ‹ › &nbsp; · &nbsp; Visual | Markdown</div>
+            <div class="sch-slot" style="font-size: 0.72rem;">Paragraph · B I S Code · Lists · Quote · Table · Insert</div>
+            <div class="sch-line head"></div>
+            <div class="sch-line"></div>
+            <div class="sch-line mid"></div>
+            <div class="sch-line"></div>
+            <div class="sch-line short"></div>
+          </div>
+        </div>
+        <div class="sch-foot"><span>1,240 words · ≈ 6 min read</span><span>Spanish · Markdown</span></div>
+      </div>
+      <figcaption>From top to bottom: top bar with menus and the save state; sidebar; the document's tabs, header and format bar; status bar.</figcaption>
+
+      <h2>The top bar</h2>
+      <p>It runs from left to right:</p>
+      <ul>
+        <li>The <strong>☰</strong> button that shows or hides the sidebar.</li>
+        <li>The name <strong>Corpustory</strong> and, next to it, the name of the open project. If you see a project you didn't expect, that's the problem.</li>
+        <li>The six menus: <strong>File</strong>, <strong>Edit</strong>, <strong>View</strong>, <strong>Appearance</strong>, <strong>Language</strong> and <strong>Help</strong>.</li>
+        <li>The save indicator: <span class="ui">Saved</span> or <span class="ui">Unsaved</span>, with a colored dot. Hovering over it tells you whether there are pending changes.</li>
+        <li>A <strong>snapshots</strong> button, which is disabled for now and shows “Snapshots (coming soon)”.</li>
+      </ul>
+
+      <h2>The six menus, one by one</h2>
+
+      <h3>File</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>New project</td><td>Opens the new-project window.</td></tr>
+            <tr><td>Open project</td><td>Folder picker for opening an existing project.</td></tr>
+            <tr><td>Project modules…</td><td>Checkboxes to show or hide sections of the tree. Disabled when there's no project.</td></tr>
+            <tr><td>Save</td><td>Writes the open document to disk. Same as <kbd>Ctrl</kbd> + <kbd>S</kbd>.</td></tr>
+            <tr><td>Export…</td><td>Opens the export window (Word, EPUB, HTML, LaTeX, InDesign, OpenDocument).</td></tr>
+            <tr><td>Document index</td><td>Builds an index from the headings of the open document and leaves it ready to copy. Enabled when a document is open.</td></tr>
+            <tr><td>Project index</td><td>The same, but with the headings of every document in the project.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The two indexes show how many headings they found (<span class="ui">12 heading(s)</span>), let you <span class="ui">Copy</span> the result, and warn you if a file could not be read.</p>
+
+      <h3>Edit</h3>
+      <p>It has <span class="ui">Undo</span>, <span class="ui">Redo</span> and <span class="ui">Find and replace…</span>. The first two are disabled on purpose (they say “Coming soon”): undo and redo work inside the editor, with <kbd>Ctrl</kbd> + <kbd>Z</kbd> and <kbd>Ctrl</kbd> + <kbd>Y</kbd>, and from the buttons on the format bar.</p>
+
+      <h3>View</h3>
+      <ul>
+        <li><span class="ui">Project outline</span> — opens the table of the complete manuscript in a fixed tab.</li>
+        <li><span class="ui">Distraction-free mode</span> — disabled, “Coming soon”. In the meantime, hide the sidebar.</li>
+        <li><span class="ui">Show sidebar</span> / <span class="ui">Hide sidebar</span> — the same ☰ button as above.</li>
+      </ul>
+
+      <h3>Appearance</h3>
+      <p>Six visual profiles, with a checkmark on the active one: <strong>Light</strong>, <strong>Dark</strong>, <strong>Sepia</strong>, <strong>High contrast</strong>, <strong>Nord</strong> and <strong>System</strong>. Each has a description; they're explained in <a href="15-apariencia-e-idioma.html">Appearance and language</a>.</p>
+
+      <h3>Language</h3>
+      <p><strong>Spanish</strong>, <strong>English</strong> or <strong>Deutsch</strong>. Changes the language of the interface, not the language of your text.</p>
+
+      <h3>Help</h3>
+      <p><span class="ui">Keyboard shortcuts</span> and <span class="ui">About</span> are disabled for now. The shortcuts that work are in <a href="16-atajos-de-teclado.html">Keyboard shortcuts</a>.</p>
+
+      <h2>The sidebar</h2>
+      <p>It's the left column. At the top is the project search; below it, the project's sections with their counters. It hides with the ☰ button or from the View menu, and the application remembers how you left it.</p>
+      <p>It's explained in full in <a href="04-el-arbol.html">The project tree</a>.</p>
+
+      <h2>The work area</h2>
+      <p>It's the whole center. It can show three things:</p>
+      <ul>
+        <li><strong>A document</strong>, with its tabs on top, its header and its editor.</li>
+        <li><strong>A board</strong>, when you open one from the sidebar.</li>
+        <li><strong>An empty screen</strong>, with the logo and the notice that nothing is open.</li>
+      </ul>
+
+      <h3>The tabs</h3>
+      <p>Each document you open gets a tab. The tab shows the name; a dot indicates <span class="ui">Unsaved changes</span>. On the right of each tab there's a little arrow with three options: <span class="ui">Close</span>, <span class="ui">Close other tabs</span> and <span class="ui">Close all tabs</span>.</p>
+      <p>The last tab, the <span class="ui">Outline</span> one, is special: it doesn't close with the others and is always at the end. Its close button says “Close Outline”.</p>
+
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>Closing a tab with unsaved changes asks first: “This document has unsaved changes. Do you want to close it and discard them?”. If you accept, whatever was written since the last save is lost. Save before closing.</p>
+      </div>
+
+      <h3>The document header</h3>
+      <p>Below the tabs, from left to right:</p>
+      <ul>
+        <li>The path: <strong>Project › section</strong>.</li>
+        <li>Arrows <strong>‹</strong> and <strong>›</strong> to go to the previous or next document. Hovering over them tells you which one it is.</li>
+        <li>The tag and, in scenes, the name of the chapter it belongs to.</li>
+        <li>The <strong>working width</strong> selector: <span class="ui">Wide</span>, <span class="ui">Comfortable</span> or <span class="ui">Page</span>.</li>
+        <li>The <span class="ui">Visual</span> / <span class="ui">Markdown</span> switch.</li>
+      </ul>
+
+      <h3>The status bar</h3>
+      <p>At the very bottom, in gray: the document's <strong>word count</strong>, the estimated <strong>reading time</strong> and, on the right, the language (<span class="ui">Spanish</span>) and the format (<span class="ui">Markdown</span>). If the bibliography has pending notices, a <span class="ui">unresolved</span> counter also appears.</p>
+
+      <h2>Notices: the application's messages</h2>
+      <p>Errors and confirmations appear in the bottom-right corner, stacked like floating cards. Each one says what happened, carries the label <span class="ui">Done</span> or <span class="ui">Error</span>, and can be closed with its ✕ button.</p>
+      <ul>
+        <li>Good news goes away on its own after a few seconds.</li>
+        <li>Errors wait for you to close them. When the operation can be retried, they carry a <span class="ui">Retry</span> button.</li>
+        <li>When the technical message helps you ask for help, they carry <span class="ui">Copy details</span>.</li>
+      </ul>
+      <p>Notices don't block: you can keep writing with an error on screen.</p>
+
+      <h2>When it asks before doing something</h2>
+      <p>Three situations show a confirmation window, with the option to cancel:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Situation</th><th>What it asks</th></tr></thead>
+          <tbody>
+            <tr><td>Closing the window with changes</td><td>“There are unsaved changes. Do you want to close and discard them?”</td></tr>
+            <tr><td>Leaving the project or replacing work</td><td>“There are unsaved changes. Do you want to continue and discard them?”</td></tr>
+            <tr><td>Changing a document's file when it has changes</td><td>“This document has unsaved changes. Do you want to continue? The changes will be saved to the file you choose.”</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Cancelling is always the safe option: nothing is lost and you go back to where you were.</p>
+
+      <h2>The size of the window</h2>
+      <p>It opens at 1200 × 800 pixels, centered, and cannot shrink below 800 × 600. If you work on a small screen, hide the sidebar: the writing area gets wider.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="02-tu-primer-proyecto.html"><span class="dir">Previous</span>Your first project</a>
+      <a class="next" href="04-el-arbol.html"><span class="dir">Next</span>The project tree</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

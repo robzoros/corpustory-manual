@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project outline — Corpustory Manual</title>
+<meta name="description" content="The table of the whole manuscript in Corpustory: scenes, words, sources, tags and notices, in a single view.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Finishing and settings</p>
+      <h1>Project outline</h1>
+      <p class="lead">It's the whole manuscript in one table: chapters and scenes, with their words, tags, sources and notices. It's for seeing the whole without opening anything.</p>
+
+      <h2>How it opens</h2>
+      <p>From <span class="path"><span>View</span><span class="sep">›</span><span>Project outline</span></span>. It appears as a fixed tab at the end of the tab bar, named <span class="ui">Outline</span>.</p>
+      <p>That tab is special: it doesn't close with <span class="ui">Close other tabs</span> and can't be dragged anywhere else. Its close button says <span class="ui">Close Outline</span> and returns the work area to the document you were looking at.</p>
+
+      <h2>What it shows</h2>
+      <p>One numbered row per chapter, and below it that chapter's scenes, indented:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Column</th><th>What it contains</th></tr></thead>
+          <tbody>
+            <tr><td>Scene</td><td>The name of the chapter or scene, with the indentation telling you who it belongs to.</td></tr>
+            <tr><td>Words</td><td>Each document's count. An empty scene says <span class="ui">not written</span>.</td></tr>
+            <tr><td>Sources</td><td>How many different bibliographic sources are cited there.</td></tr>
+            <tr><td>Tags</td><td>The colored dots of the tags, just like in the tree.</td></tr>
+            <tr><td>Notices</td><td>The pending bibliography notices in that document.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The footer sums up the project: <code>Total — 48 scenes · 12 chapters</code>, with the total words, the rows that cite sources and the pending notices.</p>
+
+      <h2>What it's used for</h2>
+      <ul>
+        <li><strong>Finding the gap.</strong> Looking for the scene that says “not written” and the chapter with four hundred words where there should be four thousand.</li>
+        <li><strong>Checking the balance.</strong> Comparing the length of the chapters at a glance, instead of one by one.</li>
+        <li><strong>Reviewing the bibliography.</strong> Seeing which scenes have citations and which don't. Combined with the notices, that's enough for one review pass.</li>
+        <li><strong>Seeing the tags together.</strong> Knowing whether one plot thread ended up unevenly spread.</li>
+      </ul>
+
+      <h2>What you can do from here</h2>
+      <p>One thing only, and it's the important one: <strong>clicking a row</strong> opens that document. The tab opens to the left of the outline, in the background, and the view stays on the outline so you can keep looking at the table.</p>
+      <p>If the row is the bibliography chapter, it opens the generated list, not an editable document.</p>
+
+      <h2>What it isn't</h2>
+      <p>The outline is a view, not a spreadsheet:</p>
+      <ul>
+        <li>You don't edit in the table: to change a name or a text, open the document.</li>
+        <li>It doesn't sort by columns or filter.</li>
+        <li>Columns can't be hidden.</li>
+        <li>There's no status column: the structure isn't marked from here.</li>
+      </ul>
+      <p>If the project is empty, the outline says so: “No chapters. Create the first one from the project tree”.</p>
+
+      <h2>Outline versus board</h2>
+      <div class="split two">
+        <div>
+          <h3>Outline</h3>
+          <p>Data, order and quantities. A control view for knowing how the manuscript stands. It isn't touched: it's read.</p>
+        </div>
+        <div>
+          <h3>Board</h3>
+          <p>Cards that move, connections and notes. A thinking view for trying out structures that don't exist yet.</p>
+        </div>
+      </div>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="12-tableros.html"><span class="dir">Previous</span>Boards</a>
+      <a class="next" href="14-exportar.html"><span class="dir">Next</span>Export</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

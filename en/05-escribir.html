@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing — Corpustory Manual</title>
+<meta name="description" content="The Corpustory editor: saving, the visual and Markdown views, the whole format bar, images, footnotes, comments, tables and links.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Everyday work</p>
+      <h1>Writing</h1>
+      <p class="lead">To write, click any document in the tree. It opens in a tab and the editor appears. This is the screen where you'll spend most of your time, so it's worth knowing it whole.</p>
+
+      <h2>First thing: when it saves</h2>
+      <p>This isn't a small detail, and it's the only thing in this manual that will sting if you forget it.</p>
+      <p>While you write, every keystroke is saved at once to the application's <strong>memory</strong>. That protects your work if you switch documents, open a card and come back, or get distracted. But memory is not the disk: if you close the application, that goes away.</p>
+      <p>For the text to end up in the file, you have to save for real:</p>
+      <ul>
+        <li><kbd>Ctrl</kbd> + <kbd>S</kbd> (on macOS, <kbd>⌘</kbd> + <kbd>S</kbd>).</li>
+        <li>Or <span class="path"><span>File</span><span class="sep">›</span><span>Save</span></span>.</li>
+      </ul>
+      <p>The indicator on the top bar tells you which situation you're in: <span class="ui">Saved</span> when nothing is pending, <span class="ui">Unsaved</span> when you wrote and haven't saved yet. Each tab also shows a dot when it has unsaved changes.</p>
+
+      <div class="callout danger">
+        <span class="callout-title">Watch out</span>
+        <p>The application <strong>does not save on its own</strong> every so often. There's no timed autosave. Save often: <kbd>Ctrl</kbd> + <kbd>S</kbd> after each stretch of work, and always before closing.</p>
+      </div>
+
+      <p>If the save fails, the notice <strong>The document could not be saved</strong> appears in the bottom-right corner, with a <span class="ui">Retry</span> button. The text is still in memory: you haven't lost it, but it isn't on disk either. Retry, or copy the text before closing.</p>
+
+      <h3>What happens when you close a tab</h3>
+      <p>Closing a tab with unsaved changes asks first. If you accept discarding them, whatever was written since the last save is lost and <em>can't be recovered</em>. Closing a tab also discards the copy in memory.</p>
+      <p>Switching documents, on the other hand, loses nothing: when you open it again, you find exactly what you left, saved or not.</p>
+
+      <h2>Visual view and Markdown view</h2>
+      <p>At the top right of the header there's a two-position switch: <span class="ui">Visual</span> and <span class="ui">Markdown</span>.</p>
+      <div class="cards two">
+        <div class="card">
+          <span class="tag">Visual</span>
+          <h3>The formatted text</h3>
+          <p>Shows the document as it will be read: big headings, bold, bulleted lists, images. This is the view for writing.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Markdown</span>
+          <h3>The marks in plain sight</h3>
+          <p>Shows the file exactly as it's saved, with its marks (<code>##</code> for a heading, <code>**</code> for bold). This is the view for reviewing and for fixing odd things.</p>
+        </div>
+      </div>
+      <p>Both views edit the same document. You can switch from one to the other without losing anything: even the cursor stays where it was. Each document remembers which view you left it in.</p>
+
+      <div class="callout">
+        <span class="callout-title">Note</span>
+        <p>Some complex tables are saved as HTML blocks so they don't get deformed when switching views. They look fine and export fine; if you open the Markdown view, you'll see them with tags. It's not an error.</p>
+      </div>
+
+      <h2>The format bar, group by group</h2>
+      <p>It sits above the text, in the Visual view. The buttons are grouped by task, and each group has a visible name: <strong>Style</strong>, <strong>Emphasis</strong>, <strong>Structure</strong>, <strong>Insert</strong>, <strong>History</strong> and <strong>Document</strong>.</p>
+
+      <h3>Style</h3>
+      <p>A dropdown, <span class="ui">Paragraph style</span>, with seven options: <strong>Paragraph</strong> (normal text) and <strong>Heading 1</strong> through <strong>Heading 6</strong>. Headings build the document's structure: they're what later appear in the outline, in the indexes and in the export's table of contents. Text without headings exports as one big mass.</p>
+
+      <h3>Emphasis</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Button</th><th>What it does</th><th>Shortcut</th></tr></thead>
+          <tbody>
+            <tr><td>Bold</td><td>Highlights what matters.</td><td><kbd>Ctrl</kbd>+<kbd>B</kbd></td></tr>
+            <tr><td>Italic</td><td>Titles of works, words in another language, gentle emphasis.</td><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td></tr>
+            <tr><td>Strikethrough</td><td>Struck-through text, for what you've discarded without deleting.</td><td>—</td></tr>
+            <tr><td>Inline code</td><td>Technical snippets with typewriter type.</td><td>—</td></tr>
+            <tr><td>Highlight</td><td>Marker-style yellow background (it's under “More emphasis”).</td><td>—</td></tr>
+            <tr><td>Subscript / Superscript</td><td>H<sub>2</sub>O, squared footnotes. Under “More emphasis”.</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Structure</h3>
+      <ul>
+        <li><strong>Bulleted list</strong>, <strong>Numbered list</strong> and, under “More structure”, <strong>Task list</strong> (with checkable boxes).</li>
+        <li><strong>Blockquote</strong>: quote indentation, for epigraphs and quoted fragments.</li>
+        <li><strong>Code block</strong>: a box with fixed-width type, under “More structure”.</li>
+        <li><strong>Table</strong>: its button opens a menu with <span class="ui">Insert table (2×2)</span>, a <strong>Row</strong> submenu (insert above, insert below, delete), a <strong>Column</strong> submenu (insert before, insert after, delete), <span class="ui">Header row</span>, <span class="ui">Header cell</span> and <span class="ui">Delete table</span>.</li>
+      </ul>
+      <p>Some buttons are disabled when they make no sense, and the tooltip explains why: “Not available inside a list”, “Not available in this block”, “Not available inside a table”.</p>
+
+      <h3>Insert</h3>
+      <p>Each item is explained below, in <a href="#insertar-cosas">Inserting things into the text</a>.</p>
+
+      <h3>History</h3>
+      <p><span class="ui">Undo</span> and <span class="ui">Redo</span>, with <kbd>Ctrl</kbd>+<kbd>Z</kbd>, <kbd>Ctrl</kbd>+<kbd>Y</kbd> and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>. The history is per document and stores about 200 steps: more than enough to undo a whole session of work.</p>
+
+      <h3>Document</h3>
+      <p>The <span class="ui">Snapshots</span> button is disabled (“Coming soon”). The version history doesn't exist yet.</p>
+
+      <h2 id="insertar-cosas">Inserting things into the text</h2>
+
+      <h3>Callout</h3>
+      <p>A highlighted box with a label, for warnings and margin notes inside the text. It's inserted at the cursor and you write inside it. In the Markdown view it looks like a quote starting with <code>[!NOTE]</code>.</p>
+      <p>Today the application always inserts the same type of callout. The other types of this format exist, but there's no button to choose them yet.</p>
+
+      <h3>Scene break</h3>
+      <p>The horizontal line that separates two moments inside the same document. If you'd rather split into different scenes, each scene is its own file (see <a href="06-capitulos-y-escenas.html">Chapters and scenes</a>).</p>
+
+      <h3>Image</h3>
+      <p><span class="ui">Insert image</span> opens the file picker under the title <strong>Select an image</strong> and accepts <code>png</code>, <code>jpg</code>, <code>jpeg</code>, <code>gif</code>, <code>webp</code> and <code>bmp</code>.</p>
+      <p>The image is <strong>copied into the project</strong>, into an <code>assets/</code> folder next to the document, and the text stores a relative reference. That has two good consequences: the project remains complete in itself, and you can move the folder without breaking the images. If you choose an image that's already in that folder, it reuses it instead of duplicating it.</p>
+      <p>It needs an open project: outside a project, the notice says <strong>The image cannot be inserted</strong> and explains that a project is required.</p>
+      <p>If you later move or delete the image file, the text <strong>Image not found</strong> appears in its place, with the path. The image is lost; the rest of the document isn't.</p>
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>The dialog doesn't ask for alternative text. If the document will be published in HTML, it's best to write it by hand in the Markdown view, between brackets, so that whoever can't see the image knows what it is.</p>
+      </div>
+
+      <h3>Footnote</h3>
+      <p>Inserts the reference at the cursor and the definition at the end of the document. The numbering is worked out automatically: it looks for the first free number, so the same one is never repeated. You write the note in the line added at the end.</p>
+
+      <h3>Comment</h3>
+      <p>It asks for the text in a small window (<strong>Comment text</strong>) and stores it in an invisible mark inside the paragraph. In the visual view it appears as a chip “Comment: …”.</p>
+      <p>Three things worth knowing:</p>
+      <ul>
+        <li>There's no list of comments and no way to mark them as resolved: you read them where they're written.</li>
+        <li>They're not exported: they're for you, not for the reader.</li>
+        <li>They can't contain two hyphens in a row. If they do, the application warns: “The comment cannot contain “--” because Markdown comments could not be parsed correctly”.</li>
+      </ul>
+
+      <h3>Link</h3>
+      <p>With text selected, the button opens a balloon with <span class="ui">Link address</span>. It accepts addresses starting with <code>http</code>, <code>https</code>, <code>mailto:</code> or <code>tel:</code>. If you type anything else, it says “Enter a valid URL” and doesn't apply it. The buttons are <span class="ui">Apply</span> and <span class="ui">Remove link</span>.</p>
+      <p>In the visual view, <kbd>Ctrl</kbd> + <kbd>K</kbd> opens the same balloon. Links don't open with a click: they open from the exported text.</p>
+
+      <h3>Citation</h3>
+      <p><span class="ui">Insert citation</span> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>. In the text it appears as a chip with the citation already formatted; clicking it lets you edit. Explained in full in <a href="11-bibliografia.html">Bibliography and citations</a>.</p>
+
+      <h2>Working width</h2>
+      <p>In the header, the <span class="ui">Working width</span> selector has three values:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Option</th><th>What it does</th><th>When it's best</th></tr></thead>
+          <tbody>
+            <tr><td>Wide</td><td>Uses all the available width.</td><td>Large screens, wide tables.</td></tr>
+            <tr><td>Comfortable</td><td>Balances working space and line length.</td><td>Everyday use.</td></tr>
+            <tr><td>Page</td><td>Imitates the width of a reading page.</td><td>Checking how it will read.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The choice is remembered between sessions and is the same for every document.</p>
+
+      <h2>What the status bar says</h2>
+      <p>Below the document: the <strong>word count</strong>, the estimated <strong>reading time</strong> (at an average reading pace), the interface language and the format. The word count updates as you write and is also used in the tree and in the outline.</p>
+      <p>If the bibliography has pending notices, a <span class="ui">unresolved</span> counter appears, serving as a reminder.</p>
+
+      <h2>Writing in a loose file</h2>
+      <p>If you open a <code>.md</code> file from your system's file explorer, Corpustory opens it in a simpler mode: the file name, a <span class="ui">Save</span> button, an <span class="ui">Open project</span> button and the same editor with its two views.</p>
+      <p>In that mode there's no tree, no cards, no tags, no project search. If the file isn't Markdown, the application rejects it with the notice “The selected file is not a Markdown file (.md)”.</p>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="04-el-arbol.html"><span class="dir">Previous</span>The project tree</a>
+      <a class="next" href="06-capitulos-y-escenas.html"><span class="dir">Next</span>Chapters and scenes</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

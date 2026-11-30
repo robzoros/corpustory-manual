@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline — Corpustory Manual</title>
+<meta name="description" content="The Corpustory timeline: scales of levels and units, events with dates, parallel threads and correspondences between timelines.">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="topbar">
+  <button class="btn btn-icon" id="menuBtn" aria-expanded="false" aria-controls="sidebar" aria-label="Show the manual contents">☰</button>
+  <a class="brand" href="index.html"><img src="../assets/logo.svg" alt="">Corpustory<em>Manual</em></a>
+  <div class="topbar-actions">
+    <button class="btn" id="searchBtn" aria-haspopup="dialog">Search <kbd>Ctrl K</kbd></button>
+    <button class="btn btn-icon" id="themeBtn" aria-label="Change the theme">☾</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Manual contents">
+    <button class="btn sidebar-close" id="sidebarClose">Close</button>
+    <div id="navMount"></div>
+  </nav>
+
+  <main id="contenido">
+    <article>
+      <p class="eyebrow">Project materials</p>
+      <h1>Timeline</h1>
+      <p class="lead">A timeline is a line of time with events. It serves a saga of novels, the history of an invented world, or ordering the facts of a thesis. What sets it apart is the <strong>scale</strong>: the calendar you use to say when each thing happens.</p>
+
+      <h2>Creating a timeline</h2>
+      <p>The <span class="ui">+</span> on the Timeline section is called <span class="ui">New timeline</span> and asks for one thing only: <span class="ui">Timeline name</span>. If left empty, it says “Write a name”.</p>
+      <p>You can have several in the same project: the history of the world, a character's life, the facts of the plot. It counts how many there are and how many events they add up to: <code>2 timel. · 14</code>.</p>
+      <p>Each timeline's row shows <span class="ui">No scale</span> or the number of levels (<code>3 levels</code>), and expanding it reveals its events, each with its date or with <span class="ui">No date</span>.</p>
+
+      <h2>The scale: how time is counted</h2>
+      <p>It opens from the row's menu: <span class="ui">Edit scale</span>. The window is called <strong>Scale of “name”</strong>.</p>
+      <p>A scale is a staircase of levels, from top to bottom: for example <em>Era › Year › Month › Day</em>, or <em>Cycle › Season › Week</em>. Each level has units, and each unit of the upper level contains a quantity of the level below.</p>
+
+      <h3>What's defined in each level</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Field</th><th>What it means</th></tr></thead>
+          <tbody>
+            <tr><td>Level n</td><td>The number of the level in the staircase, counted from the top.</td></tr>
+            <tr><td>Unit type</td><td><span class="ui">Numbered</span> (1, 2, 3…), <span class="ui">Named</span> (a proper name per unit) or <span class="ui">Predefined list</span> (a closed list you define).</td></tr>
+            <tr><td>Numbering</td><td><span class="ui">Restarts in each upper unit</span> (the 1 starts over in each era) or <span class="ui">Continues from the start</span> (the numbers never restart).</td></tr>
+            <tr><td>Lower-level units per unit</td><td>How many units of the level below fit into one of this level. If a year has twelve months, this is 12.</td></tr>
+            <tr><td>Duration</td><td>How long a unit lasts, in the lower level's unit.</td></tr>
+            <tr><td>Duration in “upper level”</td><td>The same duration expressed one level up. Leaving it empty means <span class="ui">Open</span>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The <span class="ui">+ Level</span> and <span class="ui">+ Unit</span> buttons add, and the arrows move each piece up and down. <span class="ui">Delete level</span> and <span class="ui">Delete unit</span> remove, asking with the name: <span class="ui">Remove “name” and what follows</span>.</p>
+      <p>When you save with <span class="ui">Save scale</span>, the application validates: “Each level needs a name”, “Each unit needs a name”, “Each numbered level needs how many lower-level units it contains”.</p>
+
+      <div class="callout tip">
+        <span class="callout-title">Tip</span>
+        <p>Start with two levels and grow when needed. A two-level scale (<em>Year › Month</em>) covers almost everything; the extra levels get added when the story also moves across centuries or hours.</p>
+      </div>
+
+      <h2>The events</h2>
+      <p>The <span class="ui">+ Event</span> button on the timeline adds one. The form has:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Field</th><th>What it is</th></tr></thead>
+          <tbody>
+            <tr><td>Title</td><td>The name of the fact: “The fall of the bridge”.</td></tr>
+            <tr><td>Date</td><td>Free text, for an old event or an imprecise date: “before the founding”.</td></tr>
+            <tr><td>Start</td><td>The concrete date on the scale, chosen with the picker.</td></tr>
+            <tr><td>End (optional)</td><td>If the event is an interval and not an instant.</td></tr>
+            <tr><td>Description</td><td>What happened, in a line or two.</td></tr>
+            <tr><td>Card synopsis</td><td>The summary used when the event appears on cards and boards.</td></tr>
+            <tr><td>Affects</td><td>Characters and places taking part in the event. They're chosen from the project's cards; chapters and scenes can also be linked.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>The date picker</h3>
+      <p>It's built from the timeline's scale: you choose level by level. The <span class="ui">Approximate</span> buttons mark a doubtful date and <span class="ui">No date</span> clears it. One is added with <span class="ui">Add date</span>.</p>
+      <p>If the timeline has no scale yet, the picker says so: “This timeline doesn't have a defined scale yet”. In that case you can write the date as free text and leave the precise date for later.</p>
+
+      <h3>Editing and deleting events</h3>
+      <p>Each event's menu has <span class="ui">Edit</span> and <span class="ui">Delete</span>. Events also reorder by dragging. If a timeline has no events: “No events in “name””.</p>
+
+      <h2>Viewing the timeline</h2>
+      <p>Clicking a timeline opens it in the work area, with the path <strong>Timeline › name</strong> and two ways to look at it, under <span class="ui">View mode</span>:</p>
+
+      <h3>Threads</h3>
+      <p>One column per aligned timeline. The events appear as cards over the line of time, with their date, their description and whether they are <span class="ui">Instant</span> or <span class="ui">Interval</span>. Rows are grouped with <span class="ui">Rows by</span>, which takes the scale's levels.</p>
+      <p>The footer says how many threads there are and reminds you that you can scroll horizontally to see the rest. If there are no events: “No events in these timelines yet”.</p>
+
+      <h3>Register</h3>
+      <p>A table ordered chronologically, with the columns <span class="ui">Date</span>, <span class="ui">Event</span>, <span class="ui">Description</span>, <span class="ui">Thread</span> and <span class="ui">Location</span>. At the top it says how many events there are: <code>14 events · chronological order</code>.</p>
+      <p>Choosing a row opens the <span class="ui">Event details</span> on the right, with its moment, its description, what happens <span class="ui">Before</span> and <span class="ui">After</span>, its linked location and the links to the chapter, the scene or the card, with an <span class="ui">Open</span> button.</p>
+
+      <p>In both modes, <span class="ui">Back to the document</span> returns you to the text and <span class="ui">Relate timelines</span> opens the window explained below.</p>
+
+      <h2>Relating two timelines</h2>
+      <p>When two calendars coexist in the same universe —the world's and a region's, or the before and after of an era shift— you have to say which point of one equals which point of the other.</p>
+      <p>The <strong>Relate timelines</strong> window asks for:</p>
+      <ul>
+        <li><span class="ui">Other timeline</span>: which one it relates to.</li>
+        <li><span class="ui">Point in “name”</span>: the moment of the other timeline it corresponds to.</li>
+        <li>The <span class="ui">Relate</span> button, which says <span class="ui">Saving…</span> while it works.</li>
+      </ul>
+      <p>Below it lists the <span class="ui">Existing relations</span>, with <span class="ui">Remove relation</span>. If there are none: “This timeline has no relations yet”. If the project has a single timeline: “There is no other timeline in this project”. If a point is no longer available, it warns <span class="ui">Point not available</span>.</p>
+      <p>With a relation made, both timelines can be viewed together: the <span class="ui">Aligned timelines</span> of the Threads mode are the ones that share a point.</p>
+
+      <h2>Timeline notices</h2>
+      <p>In the timeline panel a <span class="ui">Notices</span> block with a number can appear. Each notice carries a code and a <span class="ui">Go</span> button that takes you to the place of the problem: an impossible date, an event without a date, a broken relation.</p>
+
+      <h2>Deleting a timeline</h2>
+      <p>It asks with the full detail: “Delete the timeline “name”? Its 14 events will also be deleted, and the cards will stop appearing in this timeline.”</p>
+      <div class="callout warn">
+        <span class="callout-title">Watch out</span>
+        <p>The events go with the timeline and cannot be recovered. The cards stay whole: they only lose their membership in that line of time. If the events mattered, export a copy of the project first.</p>
+      </div>
+    </article>
+
+    <nav class="pager" aria-label="Manual pages">
+      <a href="09-notas-y-glosario.html"><span class="dir">Previous</span>Notes and glossary</a>
+      <a class="next" href="11-bibliografia.html"><span class="dir">Next</span>Bibliography and citations</a>
+    </nav>
+  </main>
+
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<dialog class="search-dialog" id="searchDialog" aria-label="Search the manual">
+  <div class="search-head">
+    <input id="searchInput" type="search" placeholder="Search for an option, a button, a problem…" aria-label="Text to search for">
+    <button class="btn" id="searchClose" type="button">Esc</button>
+  </div>
+  <p class="search-hint" id="searchStatus">Type at least two letters.</p>
+  <ul class="search-results" id="searchResults"></ul>
+</dialog>
+
+<footer class="footer">
+  <p>The Corpustory user manual. Labels framed like <span class="ui">Saved</span> are the exact words you'll see in the application.</p>
+  <p>A static site: no tracking and no external connections.</p>
+</footer>
+
+<script src="nav.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
