@@ -74,6 +74,22 @@
         <p>Algunas tablas complejas se guardan como bloques de HTML para no deformarse al pasar de una vista a otra. Se ven bien y se exportan bien; si abres la vista Markdown, las vas a ver con etiquetas. No es un error.</p>
       </div>
 
+      <h2>Dos clases de tabla</h2>
+      <p>El botón <strong>Tabla</strong> ofrece dos formas, y eliges una al insertarla:</p>
+      <ul>
+        <li><strong>Tabla simple</strong> (<span class="ui">Insertar tabla (2×2)</span>): la de siempre. Se guarda en el archivo como texto con barras <code>| a | b |</code>, es fácil de leer y de editar en la vista Markdown. Es la recomendada para el día a día.</li>
+        <li><strong>Tabla HTML</strong> (<span class="ui">Insertar tabla HTML (2×2)</span>): se guarda en el archivo como un bloque de HTML. Sirve cuando necesitas columnas de ancho fijo: arrastrando los bordes entre columnas se cambia su tamaño, y la tabla recuerda esos anchos al guardar y reabrir el documento.</li>
+      </ul>
+
+      <h3>Qué se puede hacer en cada una</h3>
+      <p><strong>En una tabla HTML</strong>, el contenido de las celdas admite todo lo de la barra: negrita, cursiva, listas, enlaces, notas, citas… igual que en el resto del texto. Lo que no se puede hacer ahí es cambiar la estructura: insertar o quitar filas y columnas ni cambiar los encabezados. Esos botones del menú Tabla quedan deshabilitados, y para hacerlo se pasa a la vista Markdown y se edita el HTML a mano.</p>
+      <p><strong>Entre las dos formas se puede convertir</strong>, desde el mismo menú Tabla con el cursor dentro de la tabla:</p>
+      <ul>
+        <li><span class="ui">Convertir a tabla HTML</span>: muestra un aviso informativo: la tabla pasará a guardarse como HTML y su estilo y estructura se cambian desde la vista Markdown.</li>
+        <li><span class="ui">Convertir a tabla simple</span>: muestra una advertencia antes de confirmar, porque pierde cosas: los anchos de columna que hubieras ajustado, y si una celda tiene algo que la tabla simple no puede representar, se guarda como HTML.</li>
+      </ul>
+      <p>En las dos conversiones el texto de las celdas y su formato se conservan.</p>
+
       <h2>La barra de formato, grupo por grupo</h2>
       <p>Está arriba del texto, en la vista Visual. Los botones se agrupan por tarea, y cada grupo tiene su nombre visible: <strong>Estilo</strong>, <strong>Énfasis</strong>, <strong>Estructura</strong>, <strong>Insertar</strong>, <strong>Historial</strong> y <strong>Documento</strong>.</p>
 
@@ -100,7 +116,7 @@
         <li><strong>Lista con viñetas</strong>, <strong>Lista numerada</strong> y, en «Más estructura», <strong>Lista de tareas</strong> (con casillas que se pueden tildar).</li>
         <li><strong>Cita en bloque</strong>: sangría de cita, para epígrafes y fragmentos citados.</li>
         <li><strong>Bloque de código</strong>: recuadro con tipografía fija, en «Más estructura».</li>
-        <li><strong>Tabla</strong>: su botón abre un menú con <span class="ui">Insertar tabla (2×2)</span>, un submenú <strong>Fila</strong> (insertar arriba, insertar abajo, eliminar), un submenú <strong>Columna</strong> (insertar antes, insertar después, eliminar), <span class="ui">Fila de encabezado</span>, <span class="ui">Celda de encabezado</span> y <span class="ui">Eliminar tabla</span>.</li>
+        <li><strong>Tabla</strong>: su botón abre un menú con <span class="ui">Insertar tabla (2×2)</span>, <span class="ui">Insertar tabla HTML (2×2)</span> y, con el cursor dentro de una tabla, <span class="ui">Convertir a tabla HTML</span> / <span class="ui">Convertir a tabla simple</span>, un submenú <strong>Fila</strong> (insertar arriba, insertar abajo, eliminar), un submenú <strong>Columna</strong> (insertar antes, insertar después, eliminar), <span class="ui">Fila de encabezado</span>, <span class="ui">Celda de encabezado</span> y <span class="ui">Eliminar tabla</span>.</li>
       </ul>
       <p>Algunos botones se deshabilitan cuando no tienen sentido, y el tooltip lo explica: «No disponible dentro de una lista», «No disponible en este bloque», «No disponible dentro de una tabla».</p>
 

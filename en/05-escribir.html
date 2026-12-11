@@ -74,6 +74,22 @@
         <p>Some complex tables are saved as HTML blocks so they don't get deformed when switching views. They look fine and export fine; if you open the Markdown view, you'll see them with tags. It's not an error.</p>
       </div>
 
+      <h2>Two kinds of table</h2>
+      <p>The <strong>Table</strong> button offers two forms, and you pick one when inserting:</p>
+      <ul>
+        <li><strong>Simple table</strong> (<span class="ui">Insert table (2×2)</span>): the usual one. It is stored in the file as pipe text <code>| a | b |</code>, easy to read and edit in the Markdown view. The recommended choice for everyday writing.</li>
+        <li><strong>HTML table</strong> (<span class="ui">Insert HTML table (2×2)</span>): stored in the file as an HTML block. Use it when you need fixed-width columns: dragging the borders between columns resizes them, and the table remembers those widths when you save and reopen the document.</li>
+      </ul>
+
+      <h3>What you can do in each one</h3>
+      <p><strong>In an HTML table</strong>, cell content accepts everything on the bar: bold, italic, lists, links, footnotes, citations… just like the rest of the text. What you cannot do there is change the structure: inserting or removing rows and columns, or changing the headers. Those table-menu buttons stay disabled; to do it, switch to the Markdown view and edit the HTML by hand.</p>
+      <p><strong>Both forms convert into each other</strong>, from the same Table menu with the cursor inside the table:</p>
+      <ul>
+        <li><span class="ui">Convert to HTML table</span>: shows an informational notice: the table will be stored as HTML and its style and structure are changed from the Markdown view.</li>
+        <li><span class="ui">Convert to simple table</span>: shows a warning before confirming, because it loses things: the column widths you adjusted, and if a cell holds something the simple table cannot represent, it is kept as HTML.</li>
+      </ul>
+      <p>In both conversions, the cell text and its formatting are preserved.</p>
+
       <h2>The format bar, group by group</h2>
       <p>It sits above the text, in the Visual view. The buttons are grouped by task, and each group has a visible name: <strong>Style</strong>, <strong>Emphasis</strong>, <strong>Structure</strong>, <strong>Insert</strong>, <strong>History</strong> and <strong>Document</strong>.</p>
 
@@ -100,7 +116,7 @@
         <li><strong>Bulleted list</strong>, <strong>Numbered list</strong> and, under “More structure”, <strong>Task list</strong> (with checkable boxes).</li>
         <li><strong>Blockquote</strong>: quote indentation, for epigraphs and quoted fragments.</li>
         <li><strong>Code block</strong>: a box with fixed-width type, under “More structure”.</li>
-        <li><strong>Table</strong>: its button opens a menu with <span class="ui">Insert table (2×2)</span>, a <strong>Row</strong> submenu (insert above, insert below, delete), a <strong>Column</strong> submenu (insert before, insert after, delete), <span class="ui">Header row</span>, <span class="ui">Header cell</span> and <span class="ui">Delete table</span>.</li>
+        <li><strong>Table</strong>: its button opens a menu with <span class="ui">Insert table (2×2)</span>, <span class="ui">Insert HTML table (2×2)</span> and, with the cursor inside a table, <span class="ui">Convert to HTML table</span> / <span class="ui">Convert to simple table</span>, a <strong>Row</strong> submenu (insert above, insert below, delete), a <strong>Column</strong> submenu (insert before, insert after, delete), <span class="ui">Header row</span>, <span class="ui">Header cell</span> and <span class="ui">Delete table</span>.</li>
       </ul>
       <p>Some buttons are disabled when they make no sense, and the tooltip explains why: “Not available inside a list”, “Not available in this block”, “Not available inside a table”.</p>
 
